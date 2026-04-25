@@ -1,0 +1,292 @@
+routineId,name,timeOfDay,description,skinFocus,targetConcerns
+1,Rutina mañana piel grasa (maria_gl),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+2,Rutina piel sensible PM (sofia_be),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+3,Rutina mañana piel seca (sofia_be),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+4,Rutina invierno hidratación (sofia_be),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+5,Rutina anti-manchas (valeria_),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+6,Rutina maquillaje natural (isabella),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+7,Rutina anti-edad completa (isabella),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+8,Rutina invierno hidratación (isabella),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+9,Rutina noche piel grasa (isabella),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+10,Rutina invierno hidratación (camila_g),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+11,Rutina anti-manchas (camila_g),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+12,Rutina acné hormonal (camila_g),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+13,Rutina coreana 7 pasos (camila_g),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+14,Rutina mañana piel grasa (camila_g),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+15,Rutina verano SPF (daniela_),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+16,Rutina iluminadora vitamina C (andrea_b),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+17,Rutina maquillaje natural (andrea_b),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+18,Rutina acné hormonal (andrea_b),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+19,Rutina mañana piel grasa (andrea_b),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+20,Rutina verano SPF (andrea_b),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+21,Rutina acné hormonal (fernanda),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+22,Rutina piel sensible PM (fernanda),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+23,Rutina coreana 7 pasos (lucia_gl),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+24,Rutina piel sensible PM (lucia_gl),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+25,Rutina anti-edad completa (paula_ca),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+26,Rutina maquillaje natural (paula_ca),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+27,Rutina mañana piel seca (paula_ca),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+28,Rutina anti-edad completa (gabriela),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+29,Rutina minimalista (gabriela),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+30,Rutina acné hormonal (gabriela),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+31,Rutina mañana piel grasa (gabriela),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+32,Rutina minimalista (adriana_),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+33,Rutina acné hormonal (adriana_),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+34,Rutina anti-edad completa (adriana_),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+35,Rutina acné hormonal (natalia_),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+36,Rutina coreana 7 pasos (natalia_),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+37,Rutina invierno hidratación (natalia_),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+38,Rutina anti-edad completa (carolina),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+39,Rutina iluminadora vitamina C (carolina),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+40,Rutina anti-manchas (carolina),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+41,Rutina verano SPF (carolina),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+42,Rutina piel sensible PM (carolina),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+43,Rutina mañana piel seca (alejandr),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+44,Rutina maquillaje natural (alejandr),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+45,Rutina iluminadora vitamina C (monica_c),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+46,Rutina piel sensible PM (monica_c),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+47,Rutina anti-edad completa (monica_c),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+48,Rutina verano SPF (monica_c),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+49,Rutina invierno hidratación (monica_c),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+50,Rutina noche piel grasa (cristina),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+51,Rutina mañana piel seca (cristina),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+52,Rutina invierno hidratación (cristina),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+53,Rutina piel sensible AM (jessica_),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+54,Rutina maquillaje natural (vanessa_),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+55,Rutina noche piel grasa (vanessa_),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+56,Rutina anti-manchas (vanessa_),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+57,Rutina verano SPF (vanessa_),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+58,Rutina acné hormonal (patricia),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+59,Rutina invierno hidratación (rosa_car),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+60,Rutina mañana piel seca (rosa_car),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+61,Rutina verano SPF (rosa_car),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+62,Rutina maquillaje natural (rosa_car),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+63,Rutina mañana piel grasa (elena_be),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+64,Rutina iluminadora vitamina C (elena_be),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+65,Rutina anti-manchas (elena_be),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+66,Rutina noche piel grasa (elena_be),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+67,Rutina piel sensible AM (diana_gl),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+68,Rutina anti-manchas (diana_gl),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+69,Rutina anti-edad completa (diana_gl),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+70,Rutina coreana 7 pasos (laura_sk),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+71,Rutina mañana piel seca (laura_sk),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+72,Rutina invierno hidratación (laura_sk),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+73,Rutina iluminadora vitamina C (laura_sk),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+74,Rutina maquillaje natural (marta_ca),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+75,Rutina anti-manchas (jennifer),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+76,Rutina noche piel grasa (jennifer),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+77,Rutina maquillaje natural (jennifer),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+78,Rutina invierno hidratación (claudia_),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+79,Rutina coreana 7 pasos (claudia_),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+80,Rutina iluminadora vitamina C (claudia_),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+81,Rutina verano SPF (claudia_),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+82,Rutina minimalista (silvia_s),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+83,Rutina mañana piel seca (silvia_s),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+84,Rutina iluminadora vitamina C (silvia_s),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+85,Rutina coreana 7 pasos (beatriz_),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+86,Rutina minimalista (beatriz_),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+87,Rutina mañana piel grasa (beatriz_),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+88,Rutina invierno hidratación (beatriz_),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+89,Rutina verano SPF (beatriz_),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+90,Rutina minimalista (ana_beau),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+91,Rutina anti-manchas (ana_beau),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+92,Rutina maquillaje natural (karla_gl),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+93,Rutina noche piel seca (ximena_s),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+94,Rutina maquillaje natural (ximena_s),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+95,Rutina mañana piel grasa (ximena_s),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+96,Rutina anti-edad completa (ximena_s),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+97,Rutina iluminadora vitamina C (ximena_s),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+98,Rutina piel sensible AM (priya_ca),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+99,Rutina minimalista (priya_ca),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+100,Rutina invierno hidratación (priya_ca),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+101,Rutina piel sensible AM (aisha_be),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+102,Rutina coreana 7 pasos (aisha_be),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+103,Rutina minimalista (yuki_glo),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+104,Rutina anti-manchas (yuki_glo),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+105,Rutina noche piel seca (yuki_glo),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+106,Rutina piel sensible PM (yuki_glo),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+107,Rutina verano SPF (yuki_glo),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+108,Rutina verano SPF (mei_skin),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+109,Rutina piel sensible PM (fatima_c),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+110,Rutina mañana piel grasa (fatima_c),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+111,Rutina noche piel seca (fatima_c),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+112,Rutina anti-manchas (fatima_c),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+113,Rutina mañana piel seca (amelia_b),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+114,Rutina mañana piel seca (olivia_g),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+115,Rutina noche piel grasa (olivia_g),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+116,Rutina piel sensible PM (olivia_g),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+117,Rutina noche piel seca (olivia_g),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+118,Rutina noche piel grasa (emma_ski),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+119,Rutina piel sensible AM (emma_ski),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+120,Rutina noche piel seca (emma_ski),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+121,Rutina minimalista (emma_ski),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+122,Rutina piel sensible PM (emma_ski),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+123,Rutina verano SPF (charlott),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+124,Rutina iluminadora vitamina C (charlott),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+125,Rutina acné hormonal (charlott),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+126,Rutina minimalista (charlott),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+127,Rutina maquillaje natural (mia_beau),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+128,Rutina piel sensible PM (mia_beau),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+129,Rutina acné hormonal (mia_beau),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+130,Rutina coreana 7 pasos (mia_beau),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+131,Rutina maquillaje natural (harper_g),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+132,Rutina anti-manchas (harper_g),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+133,Rutina invierno hidratación (evelyn_s),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+134,Rutina minimalista (evelyn_s),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+135,Rutina anti-edad completa (abigail_),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+136,Rutina noche piel grasa (abigail_),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+137,Rutina piel sensible AM (abigail_),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+138,Rutina mañana piel seca (abigail_),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+139,Rutina coreana 7 pasos (emily_be),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+140,Rutina anti-manchas (emily_be),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+141,Rutina mañana piel seca (emily_be),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+142,Rutina verano SPF (emily_be),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+143,Rutina noche piel seca (emily_be),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+144,Rutina mañana piel seca (ella_glo),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+145,Rutina noche piel grasa (ella_glo),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+146,Rutina piel sensible AM (scarlett),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+147,Rutina noche piel seca (luna_car),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+148,Rutina noche piel grasa (luna_car),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+149,Rutina anti-manchas (luna_car),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+150,Rutina anti-manchas (nora_bea),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+151,Rutina piel sensible AM (nora_bea),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+152,Rutina minimalista (nora_bea),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+153,Rutina iluminadora vitamina C (nora_bea),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+154,Rutina noche piel grasa (nora_bea),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+155,Rutina piel sensible AM (chloe_gl),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+156,Rutina piel sensible PM (chloe_gl),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+157,Rutina coreana 7 pasos (chloe_gl),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+158,Rutina mañana piel seca (chloe_gl),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+159,Rutina iluminadora vitamina C (chloe_gl),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+160,Rutina maquillaje natural (penelope),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+161,Rutina iluminadora vitamina C (penelope),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+162,Rutina mañana piel seca (penelope),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+163,Rutina invierno hidratación (penelope),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+164,Rutina piel sensible AM (leila_ca),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+165,Rutina maquillaje natural (zoe_beau),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+166,Rutina mañana piel grasa (zoe_beau),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+167,Rutina minimalista (zoe_beau),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+168,Rutina piel sensible AM (zoe_beau),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+169,Rutina coreana 7 pasos (zoe_beau),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+170,Rutina piel sensible PM (lily_glo),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+171,Rutina maquillaje natural (lily_glo),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+172,Rutina piel sensible AM (lily_glo),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+173,Rutina mañana piel grasa (grace_sk),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+174,Rutina noche piel seca (grace_sk),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+175,Rutina invierno hidratación (grace_sk),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+176,Rutina maquillaje natural (grace_sk),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+177,Rutina mañana piel grasa (victoria),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+178,Rutina noche piel grasa (victoria),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+179,Rutina acné hormonal (victoria),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+180,Rutina anti-manchas (victoria),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+181,Rutina noche piel seca (victoria),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+182,Rutina invierno hidratación (hannah_g),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+183,Rutina iluminadora vitamina C (alice_sk),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+184,Rutina verano SPF (user_gtm),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+185,Rutina noche piel grasa (user_gtm),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+186,Rutina anti-edad completa (user_gtm),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+187,Rutina coreana 7 pasos (user_gtm),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+188,Rutina mañana piel grasa (user_gtm),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+189,Rutina piel sensible AM (user_gtm),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+190,Rutina iluminadora vitamina C (user_gtm),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+191,Rutina anti-manchas (user_gtm),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+192,Rutina mañana piel seca (user_gtm),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+193,Rutina maquillaje natural (user_mex),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+194,Rutina verano SPF (user_mex),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+195,Rutina anti-edad completa (user_mex),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+196,Rutina mañana piel seca (user_mex),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+197,Rutina iluminadora vitamina C (user_mex),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+198,Rutina piel sensible PM (user_mex),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+199,Rutina mañana piel grasa (user_mex),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+200,Rutina coreana 7 pasos (user_mex),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+201,Rutina acné hormonal (user_mex),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+202,Rutina noche piel grasa (user_mex),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+203,Rutina mañana piel grasa (user_mex),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+204,Rutina maquillaje natural (user_mex),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+205,Rutina iluminadora vitamina C (user_mex),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+206,Rutina anti-manchas (user_mex),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+207,Rutina mañana piel grasa (user_mex),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+208,Rutina mañana piel seca (user_mex),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+209,Rutina anti-edad completa (user_mex),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+210,Rutina anti-manchas (user_mex),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+211,Rutina verano SPF (user_mex),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+212,Rutina noche piel grasa (user_mex),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+213,Rutina noche piel seca (user_mex),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+214,Rutina minimalista (user_col),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+215,Rutina maquillaje natural (user_col),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+216,Rutina coreana 7 pasos (user_col),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+217,Rutina noche piel grasa (user_col),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+218,Rutina noche piel grasa (user_col),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+219,Rutina minimalista (user_col),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+220,Rutina verano SPF (user_col),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+221,Rutina coreana 7 pasos (user_col),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+222,Rutina anti-edad completa (user_col),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+223,Rutina invierno hidratación (user_col),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+224,Rutina verano SPF (user_col),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+225,Rutina noche piel seca (user_col),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+226,Rutina mañana piel seca (user_col),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+227,Rutina minimalista (user_col),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+228,Rutina anti-edad completa (user_col),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+229,Rutina mañana piel seca (user_per),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+230,Rutina mañana piel grasa (user_per),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+231,Rutina acné hormonal (user_per),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+232,Rutina minimalista (user_per),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+233,Rutina noche piel seca (user_per),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+234,Rutina iluminadora vitamina C (user_per),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+235,Rutina mañana piel grasa (user_per),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+236,Rutina mañana piel seca (user_per),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+237,Rutina piel sensible PM (user_per),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+238,Rutina invierno hidratación (user_per),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces
+239,Rutina minimalista (user_per),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+240,Rutina anti-edad completa (user_per),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+241,Rutina noche piel grasa (user_per),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+242,Rutina verano SPF (user_per),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+243,Rutina maquillaje natural (user_per),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+244,Rutina iluminadora vitamina C (user_per),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+245,Rutina mañana piel grasa (user_per),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+246,Rutina acné hormonal (user_arg),both,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+247,Rutina mañana piel seca (user_arg),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+248,Rutina maquillaje natural (user_arg),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+249,Rutina minimalista (user_arg),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+250,Rutina piel sensible PM (user_arg),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+251,Rutina verano SPF (user_arg),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+252,Rutina maquillaje natural (user_arg),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+253,Rutina anti-manchas (user_arg),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+254,Rutina anti-edad completa (user_arg),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+255,Rutina piel sensible PM (user_arg),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+256,Rutina piel sensible AM (user_arg),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+257,Rutina coreana 7 pasos (user_arg),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+258,Rutina verano SPF (user_arg),morning,Rutina de cuidado de piel enfocada en protection.,protection,manchas|envejecimiento
+259,Rutina anti-edad completa (user_arg),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+260,Rutina piel sensible PM (user_arg),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+261,Rutina noche piel grasa (user_chi),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+262,Rutina iluminadora vitamina C (user_chi),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+263,Rutina piel sensible AM (user_chi),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+264,Rutina noche piel grasa (user_chi),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+265,Rutina coreana 7 pasos (user_chi),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+266,Rutina noche piel grasa (user_chi),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+267,Rutina piel sensible PM (user_chi),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+268,Rutina anti-edad completa (user_chi),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+269,Rutina piel sensible AM (user_chi),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+270,Rutina piel sensible PM (user_chi),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+271,Rutina coreana 7 pasos (user_chi),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+272,Rutina piel sensible PM (user_chi),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+273,Rutina mañana piel seca (user_chi),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+274,Rutina piel sensible PM (user_usa),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+275,Rutina piel sensible AM (user_usa),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+276,Rutina piel sensible PM (user_usa),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+277,Rutina anti-manchas (user_usa),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+278,Rutina anti-manchas (user_usa),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+279,Rutina coreana 7 pasos (user_usa),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|poros dilatados
+280,Rutina maquillaje natural (user_usa),morning,Rutina de cuidado de piel enfocada en glow.,glow,manchas|poros dilatados
+281,Rutina mañana piel grasa (user_usa),morning,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|poros dilatados
+282,Rutina minimalista (user_usa),morning,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación
+283,Rutina anti-manchas (user_usa),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+284,Rutina anti-manchas (admin_be),both,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+285,Rutina noche piel seca (admin_be),night,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|envejecimiento
+286,Rutina iluminadora vitamina C (admin_be),morning,Rutina de cuidado de piel enfocada en brightening.,brightening,manchas|envejecimiento
+287,Rutina anti-edad completa (admin_be),both,Rutina de cuidado de piel enfocada en anti-aging.,anti-aging,envejecimiento|ojeras
+288,Rutina piel sensible PM (admin_be),night,Rutina de cuidado de piel enfocada en calming.,calming,rojeces
+289,Rutina noche piel grasa (admin_hu),night,Rutina de cuidado de piel enfocada en acne-control.,acne-control,acné|manchas
+290,Rutina piel sensible AM (admin_hu),morning,Rutina de cuidado de piel enfocada en calming.,calming,rojeces|deshidratación
+291,Rutina invierno hidratación (admin_hu),both,Rutina de cuidado de piel enfocada en hydration.,hydration,deshidratación|rojeces

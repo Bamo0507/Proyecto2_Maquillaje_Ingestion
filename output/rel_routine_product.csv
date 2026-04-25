@@ -1,0 +1,1165 @@
+routineId,productId,step,notes,mandatory
+1,592,1,masajear suavemente en círculos,true
+1,5287,3,,true
+1,4232,4,dejar absorber 5 minutos antes del siguiente paso,false
+1,6535,5,dejar absorber 5 minutos antes del siguiente paso,false
+2,5759,1,masajear suavemente en círculos,true
+2,2666,3,dejar absorber 5 minutos antes del siguiente paso,true
+2,2021,4,dejar absorber 5 minutos antes del siguiente paso,false
+2,6238,5,masajear suavemente en círculos,false
+3,6038,1,,true
+3,6317,3,masajear suavemente en círculos,true
+3,1076,4,,false
+3,6098,5,dejar absorber 5 minutos antes del siguiente paso,false
+4,7026,1,aplicar sobre piel limpia y seca,true
+4,3467,3,masajear suavemente en círculos,true
+4,3797,4,masajear suavemente en círculos,false
+4,6956,5,,false
+5,2341,1,,true
+5,2383,3,,true
+5,5814,4,masajear suavemente en círculos,false
+5,5851,5,masajear suavemente en círculos,false
+6,6544,1,aplicar sobre piel limpia y seca,true
+6,6825,3,aplicar sobre piel limpia y seca,true
+6,3432,4,masajear suavemente en círculos,false
+6,5837,5,,false
+7,95,1,masajear suavemente en círculos,true
+7,2001,3,,true
+7,5507,4,dejar absorber 5 minutos antes del siguiente paso,false
+7,4972,5,aplicar sobre piel limpia y seca,false
+8,5349,1,,true
+8,7178,3,dejar absorber 5 minutos antes del siguiente paso,true
+8,3974,4,aplicar sobre piel limpia y seca,false
+8,3973,5,masajear suavemente en círculos,false
+9,7569,1,aplicar sobre piel limpia y seca,true
+9,2076,3,masajear suavemente en círculos,true
+9,3432,4,aplicar sobre piel limpia y seca,false
+9,7246,5,dejar absorber 5 minutos antes del siguiente paso,false
+10,6639,1,dejar absorber 5 minutos antes del siguiente paso,true
+10,2007,3,,true
+10,4680,4,masajear suavemente en círculos,false
+10,1376,5,aplicar sobre piel limpia y seca,false
+11,6657,1,masajear suavemente en círculos,true
+11,4989,3,aplicar sobre piel limpia y seca,true
+11,120,4,aplicar sobre piel limpia y seca,false
+11,1604,5,masajear suavemente en círculos,false
+12,6845,1,aplicar sobre piel limpia y seca,true
+12,6823,3,dejar absorber 5 minutos antes del siguiente paso,true
+12,7121,4,aplicar sobre piel limpia y seca,false
+12,6936,5,aplicar sobre piel limpia y seca,false
+13,1478,1,aplicar sobre piel limpia y seca,true
+13,1435,3,,true
+13,403,4,aplicar sobre piel limpia y seca,false
+13,4693,5,dejar absorber 5 minutos antes del siguiente paso,false
+14,4669,1,dejar absorber 5 minutos antes del siguiente paso,true
+14,2551,3,aplicar sobre piel limpia y seca,true
+14,3493,4,,false
+14,5766,5,masajear suavemente en círculos,false
+15,5776,1,masajear suavemente en círculos,true
+15,2823,3,masajear suavemente en círculos,true
+15,1437,4,,false
+15,4972,5,aplicar sobre piel limpia y seca,false
+16,5774,1,masajear suavemente en círculos,true
+16,1404,3,masajear suavemente en círculos,true
+16,2083,4,aplicar sobre piel limpia y seca,false
+16,4693,5,aplicar sobre piel limpia y seca,false
+17,6049,1,aplicar sobre piel limpia y seca,true
+17,3764,3,aplicar sobre piel limpia y seca,true
+17,4657,4,aplicar sobre piel limpia y seca,false
+17,6950,5,,false
+18,3957,1,masajear suavemente en círculos,true
+18,5754,3,aplicar sobre piel limpia y seca,true
+18,1782,4,dejar absorber 5 minutos antes del siguiente paso,false
+18,1609,5,,false
+19,3531,1,dejar absorber 5 minutos antes del siguiente paso,true
+19,2096,3,masajear suavemente en círculos,true
+19,2522,4,dejar absorber 5 minutos antes del siguiente paso,false
+19,1607,5,aplicar sobre piel limpia y seca,false
+20,5774,1,masajear suavemente en círculos,true
+20,7575,3,aplicar sobre piel limpia y seca,true
+20,1278,4,masajear suavemente en círculos,false
+20,2412,5,masajear suavemente en círculos,false
+21,3768,1,dejar absorber 5 minutos antes del siguiente paso,true
+21,3787,3,aplicar sobre piel limpia y seca,true
+21,2526,4,,false
+21,1593,5,masajear suavemente en círculos,false
+22,1493,1,masajear suavemente en círculos,true
+22,2823,3,dejar absorber 5 minutos antes del siguiente paso,true
+22,5859,4,masajear suavemente en círculos,false
+22,1424,5,masajear suavemente en círculos,false
+23,7151,1,,true
+23,102,3,dejar absorber 5 minutos antes del siguiente paso,true
+23,1946,4,dejar absorber 5 minutos antes del siguiente paso,false
+23,6928,5,,false
+24,8031,1,,true
+24,2066,3,,true
+24,3256,4,dejar absorber 5 minutos antes del siguiente paso,false
+24,3935,5,masajear suavemente en círculos,false
+25,7160,1,,true
+25,7138,3,aplicar sobre piel limpia y seca,true
+25,2834,4,masajear suavemente en círculos,false
+25,2095,5,aplicar sobre piel limpia y seca,false
+26,6544,1,dejar absorber 5 minutos antes del siguiente paso,true
+26,6846,3,masajear suavemente en círculos,true
+26,1460,4,masajear suavemente en círculos,false
+26,3779,5,,false
+27,1453,1,,true
+27,1787,3,aplicar sobre piel limpia y seca,true
+27,2709,4,aplicar sobre piel limpia y seca,false
+27,1784,5,masajear suavemente en círculos,false
+28,2843,1,,true
+28,5758,3,dejar absorber 5 minutos antes del siguiente paso,true
+28,1490,4,dejar absorber 5 minutos antes del siguiente paso,false
+28,6932,5,,false
+29,3461,1,,true
+29,5765,3,aplicar sobre piel limpia y seca,true
+29,3263,4,,false
+29,4274,5,dejar absorber 5 minutos antes del siguiente paso,false
+30,4282,1,masajear suavemente en círculos,true
+30,2114,3,masajear suavemente en círculos,true
+30,1280,4,aplicar sobre piel limpia y seca,false
+30,1798,5,masajear suavemente en círculos,false
+31,1288,1,aplicar sobre piel limpia y seca,true
+31,5748,3,,true
+31,6925,4,masajear suavemente en círculos,false
+31,4972,5,aplicar sobre piel limpia y seca,false
+32,2343,1,masajear suavemente en círculos,true
+32,4955,3,dejar absorber 5 minutos antes del siguiente paso,true
+32,2046,4,masajear suavemente en círculos,false
+32,6045,5,masajear suavemente en círculos,false
+33,2175,1,aplicar sobre piel limpia y seca,true
+33,4980,3,,true
+33,3261,4,dejar absorber 5 minutos antes del siguiente paso,false
+33,6959,5,aplicar sobre piel limpia y seca,false
+34,8041,1,,true
+34,2177,3,,true
+34,3985,4,dejar absorber 5 minutos antes del siguiente paso,false
+34,6953,5,,false
+35,6843,1,dejar absorber 5 minutos antes del siguiente paso,true
+35,4656,3,,true
+35,5371,4,dejar absorber 5 minutos antes del siguiente paso,false
+35,6927,5,,false
+36,4988,1,masajear suavemente en círculos,true
+36,3953,3,,true
+36,7136,4,,false
+36,6513,5,aplicar sobre piel limpia y seca,false
+37,2650,1,dejar absorber 5 minutos antes del siguiente paso,true
+37,2114,3,dejar absorber 5 minutos antes del siguiente paso,true
+37,6800,4,aplicar sobre piel limpia y seca,false
+37,6934,5,,false
+38,2667,1,masajear suavemente en círculos,true
+38,3767,3,aplicar sobre piel limpia y seca,true
+38,2708,4,dejar absorber 5 minutos antes del siguiente paso,false
+38,7577,5,,false
+39,5399,1,dejar absorber 5 minutos antes del siguiente paso,true
+39,7191,3,,true
+39,3052,4,,false
+39,1440,5,,false
+40,7586,1,masajear suavemente en círculos,true
+40,6848,3,aplicar sobre piel limpia y seca,true
+40,1451,4,dejar absorber 5 minutos antes del siguiente paso,false
+40,1605,5,masajear suavemente en círculos,false
+41,7271,1,dejar absorber 5 minutos antes del siguiente paso,true
+41,3936,3,masajear suavemente en círculos,true
+41,7173,4,,false
+41,6936,5,masajear suavemente en círculos,false
+42,2180,1,aplicar sobre piel limpia y seca,true
+42,7275,3,,true
+42,2881,4,dejar absorber 5 minutos antes del siguiente paso,false
+42,107,5,aplicar sobre piel limpia y seca,false
+43,2040,1,,true
+43,1945,3,,true
+43,3069,4,aplicar sobre piel limpia y seca,false
+43,6098,5,dejar absorber 5 minutos antes del siguiente paso,false
+44,3994,1,aplicar sobre piel limpia y seca,true
+44,1991,3,,true
+44,3279,4,masajear suavemente en círculos,false
+44,6936,5,dejar absorber 5 minutos antes del siguiente paso,false
+45,7569,1,masajear suavemente en círculos,true
+45,2557,3,,true
+45,5377,4,aplicar sobre piel limpia y seca,false
+45,6940,5,,false
+46,535,1,aplicar sobre piel limpia y seca,true
+46,2398,3,,true
+46,6958,4,aplicar sobre piel limpia y seca,false
+46,2523,5,masajear suavemente en círculos,false
+47,5399,1,masajear suavemente en círculos,true
+47,7308,3,dejar absorber 5 minutos antes del siguiente paso,true
+47,8036,4,,false
+47,2030,5,dejar absorber 5 minutos antes del siguiente paso,false
+48,3059,1,aplicar sobre piel limpia y seca,true
+48,4270,3,dejar absorber 5 minutos antes del siguiente paso,true
+48,6322,4,,false
+48,1591,5,masajear suavemente en círculos,false
+49,589,1,aplicar sobre piel limpia y seca,true
+49,6911,3,masajear suavemente en círculos,true
+49,3515,4,masajear suavemente en círculos,false
+49,1608,5,,false
+50,1794,1,dejar absorber 5 minutos antes del siguiente paso,true
+50,2654,3,masajear suavemente en círculos,true
+50,1241,4,aplicar sobre piel limpia y seca,false
+50,6515,5,,false
+51,7589,1,dejar absorber 5 minutos antes del siguiente paso,true
+51,7587,3,masajear suavemente en círculos,true
+51,656,4,masajear suavemente en círculos,false
+51,1591,5,dejar absorber 5 minutos antes del siguiente paso,false
+52,4985,1,aplicar sobre piel limpia y seca,true
+52,113,3,dejar absorber 5 minutos antes del siguiente paso,true
+52,5848,4,,false
+52,4972,5,masajear suavemente en círculos,false
+53,3976,1,dejar absorber 5 minutos antes del siguiente paso,true
+53,7180,3,dejar absorber 5 minutos antes del siguiente paso,true
+53,6803,4,dejar absorber 5 minutos antes del siguiente paso,false
+53,4274,5,,false
+54,2394,1,masajear suavemente en círculos,true
+54,7348,3,,true
+54,7206,4,masajear suavemente en círculos,false
+54,3644,5,,false
+55,5399,1,,true
+55,466,3,dejar absorber 5 minutos antes del siguiente paso,true
+55,3475,4,aplicar sobre piel limpia y seca,false
+55,1268,5,masajear suavemente en círculos,false
+56,5768,1,dejar absorber 5 minutos antes del siguiente paso,true
+56,3754,3,,true
+56,3493,4,dejar absorber 5 minutos antes del siguiente paso,false
+56,6955,5,dejar absorber 5 minutos antes del siguiente paso,false
+57,1414,1,masajear suavemente en círculos,true
+57,5813,3,,true
+57,6913,4,dejar absorber 5 minutos antes del siguiente paso,false
+57,1609,5,dejar absorber 5 minutos antes del siguiente paso,false
+58,2400,1,aplicar sobre piel limpia y seca,true
+58,7340,3,aplicar sobre piel limpia y seca,true
+58,7201,4,dejar absorber 5 minutos antes del siguiente paso,false
+58,1988,5,,false
+59,2650,1,,true
+59,5830,3,dejar absorber 5 minutos antes del siguiente paso,true
+59,1983,4,dejar absorber 5 minutos antes del siguiente paso,false
+59,3644,5,masajear suavemente en círculos,false
+60,2515,1,dejar absorber 5 minutos antes del siguiente paso,true
+60,7305,3,masajear suavemente en círculos,true
+60,6517,4,masajear suavemente en círculos,false
+60,1607,5,,false
+61,5855,1,,true
+61,6422,3,aplicar sobre piel limpia y seca,true
+61,3005,4,aplicar sobre piel limpia y seca,false
+61,6934,5,masajear suavemente en círculos,false
+62,3531,1,masajear suavemente en círculos,true
+62,1488,3,aplicar sobre piel limpia y seca,true
+62,2382,4,masajear suavemente en círculos,false
+62,2412,5,,false
+63,8022,1,aplicar sobre piel limpia y seca,true
+63,3941,3,,true
+63,1800,4,,false
+63,1784,5,masajear suavemente en círculos,false
+64,4663,1,aplicar sobre piel limpia y seca,true
+64,6077,3,masajear suavemente en círculos,true
+64,5530,4,masajear suavemente en círculos,false
+64,1607,5,dejar absorber 5 minutos antes del siguiente paso,false
+65,2820,1,aplicar sobre piel limpia y seca,true
+65,4251,3,aplicar sobre piel limpia y seca,true
+65,464,4,dejar absorber 5 minutos antes del siguiente paso,false
+65,6557,5,,false
+66,3473,1,masajear suavemente en círculos,true
+66,1807,3,dejar absorber 5 minutos antes del siguiente paso,true
+66,3278,4,masajear suavemente en círculos,false
+66,5779,5,dejar absorber 5 minutos antes del siguiente paso,false
+67,2158,1,dejar absorber 5 minutos antes del siguiente paso,true
+67,2823,3,masajear suavemente en círculos,true
+67,4966,4,dejar absorber 5 minutos antes del siguiente paso,false
+67,2826,5,aplicar sobre piel limpia y seca,false
+68,1362,1,dejar absorber 5 minutos antes del siguiente paso,true
+68,4155,3,aplicar sobre piel limpia y seca,true
+68,3652,4,aplicar sobre piel limpia y seca,false
+68,6928,5,,false
+69,6849,1,masajear suavemente en círculos,true
+69,7329,3,dejar absorber 5 minutos antes del siguiente paso,true
+69,4786,4,aplicar sobre piel limpia y seca,false
+69,1376,5,masajear suavemente en círculos,false
+70,1790,1,,true
+70,7347,3,masajear suavemente en círculos,true
+70,2549,4,aplicar sobre piel limpia y seca,false
+70,6924,5,aplicar sobre piel limpia y seca,false
+71,4283,1,dejar absorber 5 minutos antes del siguiente paso,true
+71,5367,3,aplicar sobre piel limpia y seca,true
+71,3991,4,aplicar sobre piel limpia y seca,false
+71,4972,5,,false
+72,5537,1,aplicar sobre piel limpia y seca,true
+72,2044,3,aplicar sobre piel limpia y seca,true
+72,4212,4,dejar absorber 5 minutos antes del siguiente paso,false
+72,6386,5,,false
+73,2529,1,masajear suavemente en círculos,true
+73,7600,3,,true
+73,2387,4,masajear suavemente en círculos,false
+73,6927,5,dejar absorber 5 minutos antes del siguiente paso,false
+74,4673,1,dejar absorber 5 minutos antes del siguiente paso,true
+74,6643,3,dejar absorber 5 minutos antes del siguiente paso,true
+74,3516,4,aplicar sobre piel limpia y seca,false
+74,92,5,masajear suavemente en círculos,false
+75,2394,1,masajear suavemente en círculos,true
+75,1438,3,,true
+75,1047,4,dejar absorber 5 minutos antes del siguiente paso,false
+75,6936,5,masajear suavemente en círculos,false
+76,5846,1,dejar absorber 5 minutos antes del siguiente paso,true
+76,7592,3,aplicar sobre piel limpia y seca,true
+76,5822,4,aplicar sobre piel limpia y seca,false
+76,5751,5,aplicar sobre piel limpia y seca,false
+77,7177,1,dejar absorber 5 minutos antes del siguiente paso,true
+77,7308,3,,true
+77,6802,4,,false
+77,6940,5,aplicar sobre piel limpia y seca,false
+78,6498,1,dejar absorber 5 minutos antes del siguiente paso,true
+78,3485,3,,true
+78,2875,4,aplicar sobre piel limpia y seca,false
+78,6549,5,,false
+79,4268,1,aplicar sobre piel limpia y seca,true
+79,7324,3,,true
+79,1806,4,masajear suavemente en círculos,false
+79,92,5,aplicar sobre piel limpia y seca,false
+80,7354,1,,true
+80,2334,3,dejar absorber 5 minutos antes del siguiente paso,true
+80,6833,4,dejar absorber 5 minutos antes del siguiente paso,false
+80,5845,5,dejar absorber 5 minutos antes del siguiente paso,false
+81,3768,1,masajear suavemente en círculos,true
+81,6555,3,dejar absorber 5 minutos antes del siguiente paso,true
+81,6795,4,dejar absorber 5 minutos antes del siguiente paso,false
+81,1391,5,dejar absorber 5 minutos antes del siguiente paso,false
+82,450,1,dejar absorber 5 minutos antes del siguiente paso,true
+82,6902,3,,true
+82,2080,4,masajear suavemente en círculos,false
+82,1604,5,dejar absorber 5 minutos antes del siguiente paso,false
+83,7256,1,aplicar sobre piel limpia y seca,true
+83,6825,3,aplicar sobre piel limpia y seca,true
+83,2187,4,masajear suavemente en círculos,false
+83,1605,5,masajear suavemente en círculos,false
+84,4168,1,dejar absorber 5 minutos antes del siguiente paso,true
+84,2340,3,aplicar sobre piel limpia y seca,true
+84,2046,4,aplicar sobre piel limpia y seca,false
+84,4160,5,dejar absorber 5 minutos antes del siguiente paso,false
+85,7151,1,dejar absorber 5 minutos antes del siguiente paso,true
+85,2666,3,dejar absorber 5 minutos antes del siguiente paso,true
+85,1308,4,masajear suavemente en círculos,false
+85,2166,5,dejar absorber 5 minutos antes del siguiente paso,false
+86,1380,1,dejar absorber 5 minutos antes del siguiente paso,true
+86,1303,3,aplicar sobre piel limpia y seca,true
+86,96,4,,false
+86,4693,5,masajear suavemente en círculos,false
+87,2535,1,aplicar sobre piel limpia y seca,true
+87,1488,3,,true
+87,4158,4,aplicar sobre piel limpia y seca,false
+87,2826,5,aplicar sobre piel limpia y seca,false
+88,5846,1,dejar absorber 5 minutos antes del siguiente paso,true
+88,5351,3,,true
+88,8023,4,dejar absorber 5 minutos antes del siguiente paso,false
+88,6549,5,dejar absorber 5 minutos antes del siguiente paso,false
+89,1380,1,aplicar sobre piel limpia y seca,true
+89,6433,3,masajear suavemente en círculos,true
+89,2328,4,aplicar sobre piel limpia y seca,false
+89,2030,5,dejar absorber 5 minutos antes del siguiente paso,false
+90,2861,1,masajear suavemente en círculos,true
+90,7235,3,dejar absorber 5 minutos antes del siguiente paso,true
+90,6040,4,masajear suavemente en círculos,false
+90,5766,5,dejar absorber 5 minutos antes del siguiente paso,false
+91,5524,1,dejar absorber 5 minutos antes del siguiente paso,true
+91,7187,3,,true
+91,2387,4,,false
+91,6944,5,,false
+92,3977,1,,true
+92,4667,3,aplicar sobre piel limpia y seca,true
+92,3424,4,masajear suavemente en círculos,false
+92,4160,5,,false
+93,7256,1,,true
+93,4154,3,aplicar sobre piel limpia y seca,true
+93,5784,4,aplicar sobre piel limpia y seca,false
+93,1796,5,dejar absorber 5 minutos antes del siguiente paso,false
+94,3076,1,dejar absorber 5 minutos antes del siguiente paso,true
+94,2177,3,masajear suavemente en círculos,true
+94,2185,4,,false
+94,6098,5,aplicar sobre piel limpia y seca,false
+95,7354,1,dejar absorber 5 minutos antes del siguiente paso,true
+95,6648,3,aplicar sobre piel limpia y seca,true
+95,2354,4,,false
+95,1608,5,dejar absorber 5 minutos antes del siguiente paso,false
+96,2150,1,,true
+96,5287,3,dejar absorber 5 minutos antes del siguiente paso,true
+96,4680,4,masajear suavemente en círculos,false
+96,7577,5,dejar absorber 5 minutos antes del siguiente paso,false
+97,1414,1,aplicar sobre piel limpia y seca,true
+97,2519,3,masajear suavemente en círculos,true
+97,7124,4,aplicar sobre piel limpia y seca,false
+97,6946,5,dejar absorber 5 minutos antes del siguiente paso,false
+98,5399,1,aplicar sobre piel limpia y seca,true
+98,5828,3,aplicar sobre piel limpia y seca,true
+98,4695,4,,false
+98,2826,5,aplicar sobre piel limpia y seca,false
+99,5505,1,dejar absorber 5 minutos antes del siguiente paso,true
+99,3060,3,masajear suavemente en círculos,true
+99,2533,4,aplicar sobre piel limpia y seca,false
+99,6932,5,aplicar sobre piel limpia y seca,false
+100,7151,1,dejar absorber 5 minutos antes del siguiente paso,true
+100,1352,3,aplicar sobre piel limpia y seca,true
+100,4253,4,aplicar sobre piel limpia y seca,false
+100,1593,5,dejar absorber 5 minutos antes del siguiente paso,false
+101,6546,1,masajear suavemente en círculos,true
+101,7587,3,,true
+101,1480,4,,false
+101,6935,5,dejar absorber 5 minutos antes del siguiente paso,false
+102,1380,1,dejar absorber 5 minutos antes del siguiente paso,true
+102,5503,3,masajear suavemente en círculos,true
+102,471,4,aplicar sobre piel limpia y seca,false
+102,1391,5,dejar absorber 5 minutos antes del siguiente paso,false
+103,4282,1,dejar absorber 5 minutos antes del siguiente paso,true
+103,3761,3,masajear suavemente en círculos,true
+103,6453,4,masajear suavemente en círculos,false
+103,6513,5,dejar absorber 5 minutos antes del siguiente paso,false
+104,5399,1,,true
+104,2151,3,masajear suavemente en círculos,true
+104,1462,4,masajear suavemente en círculos,false
+104,6525,5,,false
+105,7175,1,dejar absorber 5 minutos antes del siguiente paso,true
+105,2000,3,masajear suavemente en círculos,true
+105,3480,4,dejar absorber 5 minutos antes del siguiente paso,false
+105,107,5,dejar absorber 5 minutos antes del siguiente paso,false
+106,3976,1,dejar absorber 5 minutos antes del siguiente paso,true
+106,2849,3,dejar absorber 5 minutos antes del siguiente paso,true
+106,7202,4,aplicar sobre piel limpia y seca,false
+106,1271,5,aplicar sobre piel limpia y seca,false
+107,1951,1,dejar absorber 5 minutos antes del siguiente paso,true
+107,4258,3,dejar absorber 5 minutos antes del siguiente paso,true
+107,3637,4,masajear suavemente en círculos,false
+107,7189,5,,false
+108,1779,1,,true
+108,5801,3,,true
+108,5860,4,,false
+108,5845,5,masajear suavemente en círculos,false
+109,2883,1,masajear suavemente en círculos,true
+109,4252,3,masajear suavemente en círculos,true
+109,6547,4,,false
+109,2406,5,,false
+110,457,1,masajear suavemente en círculos,true
+110,6507,3,masajear suavemente en círculos,true
+110,6372,4,,false
+110,1606,5,masajear suavemente en círculos,false
+111,5349,1,aplicar sobre piel limpia y seca,true
+111,4172,3,dejar absorber 5 minutos antes del siguiente paso,true
+111,464,4,,false
+111,7156,5,masajear suavemente en círculos,false
+112,6543,1,masajear suavemente en círculos,true
+112,6419,3,,true
+112,475,4,masajear suavemente en círculos,false
+112,5772,5,dejar absorber 5 minutos antes del siguiente paso,false
+113,6530,1,masajear suavemente en círculos,true
+113,4963,3,,true
+113,6859,4,aplicar sobre piel limpia y seca,false
+113,1604,5,dejar absorber 5 minutos antes del siguiente paso,false
+114,7160,1,dejar absorber 5 minutos antes del siguiente paso,true
+114,7302,3,,true
+114,5529,4,aplicar sobre piel limpia y seca,false
+114,6924,5,,false
+115,3181,1,masajear suavemente en círculos,true
+115,6846,3,dejar absorber 5 minutos antes del siguiente paso,true
+115,96,4,dejar absorber 5 minutos antes del siguiente paso,false
+115,7161,5,aplicar sobre piel limpia y seca,false
+116,1350,1,dejar absorber 5 minutos antes del siguiente paso,true
+116,2850,3,dejar absorber 5 minutos antes del siguiente paso,true
+116,1818,4,dejar absorber 5 minutos antes del siguiente paso,false
+116,5512,5,dejar absorber 5 minutos antes del siguiente paso,false
+117,6291,1,masajear suavemente en círculos,true
+117,2049,3,,true
+117,6399,4,masajear suavemente en círculos,false
+117,3179,5,aplicar sobre piel limpia y seca,false
+118,4669,1,aplicar sobre piel limpia y seca,true
+118,2069,3,aplicar sobre piel limpia y seca,true
+118,3003,4,dejar absorber 5 minutos antes del siguiente paso,false
+118,2034,5,aplicar sobre piel limpia y seca,false
+119,4662,1,dejar absorber 5 minutos antes del siguiente paso,true
+119,3787,3,masajear suavemente en círculos,true
+119,3074,4,masajear suavemente en círculos,false
+119,6927,5,dejar absorber 5 minutos antes del siguiente paso,false
+120,6459,1,,true
+120,1912,3,dejar absorber 5 minutos antes del siguiente paso,true
+120,2711,4,dejar absorber 5 minutos antes del siguiente paso,false
+120,110,5,masajear suavemente en círculos,false
+121,2831,1,dejar absorber 5 minutos antes del siguiente paso,true
+121,4251,3,aplicar sobre piel limpia y seca,true
+121,3788,4,dejar absorber 5 minutos antes del siguiente paso,false
+121,1391,5,dejar absorber 5 minutos antes del siguiente paso,false
+122,5803,1,aplicar sobre piel limpia y seca,true
+122,593,3,masajear suavemente en círculos,true
+122,411,4,,false
+122,6832,5,aplicar sobre piel limpia y seca,false
+123,1429,1,dejar absorber 5 minutos antes del siguiente paso,true
+123,5818,3,aplicar sobre piel limpia y seca,true
+123,3436,4,,false
+123,6955,5,masajear suavemente en círculos,false
+124,1455,1,masajear suavemente en círculos,true
+124,1993,3,aplicar sobre piel limpia y seca,true
+124,4176,4,masajear suavemente en círculos,false
+124,1596,5,,false
+125,2164,1,aplicar sobre piel limpia y seca,true
+125,99,3,dejar absorber 5 minutos antes del siguiente paso,true
+125,1793,4,dejar absorber 5 minutos antes del siguiente paso,false
+125,6959,5,masajear suavemente en círculos,false
+126,2055,1,dejar absorber 5 minutos antes del siguiente paso,true
+126,2392,3,dejar absorber 5 minutos antes del siguiente paso,true
+126,4276,4,,false
+126,2105,5,aplicar sobre piel limpia y seca,false
+127,2817,1,aplicar sobre piel limpia y seca,true
+127,1785,3,,true
+127,1492,4,,false
+127,5843,5,aplicar sobre piel limpia y seca,false
+128,402,1,aplicar sobre piel limpia y seca,true
+128,2401,3,,true
+128,1284,4,aplicar sobre piel limpia y seca,false
+128,8043,5,,false
+129,7237,1,aplicar sobre piel limpia y seca,true
+129,4969,3,aplicar sobre piel limpia y seca,true
+129,532,4,masajear suavemente en círculos,false
+129,4972,5,,false
+130,2883,1,,true
+130,5816,3,masajear suavemente en círculos,true
+130,1239,4,masajear suavemente en círculos,false
+130,6525,5,,false
+131,2343,1,,true
+131,2111,3,,true
+131,6859,4,masajear suavemente en círculos,false
+131,6960,5,dejar absorber 5 minutos antes del siguiente paso,false
+132,1351,1,dejar absorber 5 minutos antes del siguiente paso,true
+132,1787,3,dejar absorber 5 minutos antes del siguiente paso,true
+132,1998,4,aplicar sobre piel limpia y seca,false
+132,1593,5,,false
+133,2078,1,aplicar sobre piel limpia y seca,true
+133,6831,3,dejar absorber 5 minutos antes del siguiente paso,true
+133,3785,4,dejar absorber 5 minutos antes del siguiente paso,false
+133,6924,5,masajear suavemente en círculos,false
+134,1224,1,aplicar sobre piel limpia y seca,true
+134,2053,3,,true
+134,5371,4,aplicar sobre piel limpia y seca,false
+134,6954,5,,false
+135,1269,1,,true
+135,7345,3,masajear suavemente en círculos,true
+135,2692,4,,false
+135,6497,5,dejar absorber 5 minutos antes del siguiente paso,false
+136,4975,1,aplicar sobre piel limpia y seca,true
+136,6831,3,dejar absorber 5 minutos antes del siguiente paso,true
+136,603,4,dejar absorber 5 minutos antes del siguiente paso,false
+136,1811,5,masajear suavemente en círculos,false
+137,1478,1,masajear suavemente en círculos,true
+137,4258,3,masajear suavemente en círculos,true
+137,4966,4,masajear suavemente en círculos,false
+137,6501,5,aplicar sobre piel limpia y seca,false
+138,2150,1,,true
+138,4270,3,dejar absorber 5 minutos antes del siguiente paso,true
+138,5365,4,aplicar sobre piel limpia y seca,false
+138,4693,5,,false
+139,2861,1,aplicar sobre piel limpia y seca,true
+139,2096,3,,true
+139,2397,4,masajear suavemente en círculos,false
+139,1606,5,masajear suavemente en círculos,false
+140,7584,1,aplicar sobre piel limpia y seca,true
+140,6197,3,masajear suavemente en círculos,true
+140,3182,4,dejar absorber 5 minutos antes del siguiente paso,false
+140,6948,5,masajear suavemente en círculos,false
+141,3464,1,dejar absorber 5 minutos antes del siguiente paso,true
+141,2829,3,aplicar sobre piel limpia y seca,true
+141,7142,4,,false
+141,3358,5,masajear suavemente en círculos,false
+142,7265,1,,true
+142,7266,3,dejar absorber 5 minutos antes del siguiente paso,true
+142,4982,4,aplicar sobre piel limpia y seca,false
+142,92,5,masajear suavemente en círculos,false
+143,2103,1,aplicar sobre piel limpia y seca,true
+143,6289,3,dejar absorber 5 minutos antes del siguiente paso,true
+143,6378,4,aplicar sobre piel limpia y seca,false
+143,4220,5,dejar absorber 5 minutos antes del siguiente paso,false
+144,3977,1,aplicar sobre piel limpia y seca,true
+144,7320,3,,true
+144,417,4,aplicar sobre piel limpia y seca,false
+144,7278,5,dejar absorber 5 minutos antes del siguiente paso,false
+145,5344,1,dejar absorber 5 minutos antes del siguiente paso,true
+145,6559,3,aplicar sobre piel limpia y seca,true
+145,4956,4,masajear suavemente en círculos,false
+145,2057,5,aplicar sobre piel limpia y seca,false
+146,6435,1,aplicar sobre piel limpia y seca,true
+146,4001,3,aplicar sobre piel limpia y seca,true
+146,1499,4,dejar absorber 5 minutos antes del siguiente paso,false
+146,6951,5,masajear suavemente en círculos,false
+147,1056,1,,true
+147,5825,3,aplicar sobre piel limpia y seca,true
+147,1780,4,dejar absorber 5 minutos antes del siguiente paso,false
+147,2159,5,masajear suavemente en círculos,false
+148,6392,1,masajear suavemente en círculos,true
+148,7255,3,masajear suavemente en círculos,true
+148,3493,4,dejar absorber 5 minutos antes del siguiente paso,false
+148,1422,5,,false
+149,6435,1,masajear suavemente en círculos,true
+149,3759,3,aplicar sobre piel limpia y seca,true
+149,1339,4,,false
+149,6946,5,dejar absorber 5 minutos antes del siguiente paso,false
+150,7570,1,masajear suavemente en círculos,true
+150,6387,3,aplicar sobre piel limpia y seca,true
+150,1793,4,dejar absorber 5 minutos antes del siguiente paso,false
+150,1607,5,masajear suavemente en círculos,false
+151,5344,1,,true
+151,2086,3,dejar absorber 5 minutos antes del siguiente paso,true
+151,3255,4,,false
+151,7278,5,masajear suavemente en círculos,false
+152,2333,1,dejar absorber 5 minutos antes del siguiente paso,true
+152,4961,3,masajear suavemente en círculos,true
+152,1299,4,masajear suavemente en círculos,false
+152,3644,5,aplicar sobre piel limpia y seca,false
+153,1951,1,masajear suavemente en círculos,true
+153,5351,3,aplicar sobre piel limpia y seca,true
+153,3052,4,,false
+153,6940,5,dejar absorber 5 minutos antes del siguiente paso,false
+154,2831,1,masajear suavemente en círculos,true
+154,1933,3,dejar absorber 5 minutos antes del siguiente paso,true
+154,4659,4,,false
+154,5836,5,,false
+155,8041,1,aplicar sobre piel limpia y seca,true
+155,6899,3,dejar absorber 5 minutos antes del siguiente paso,true
+155,3760,4,masajear suavemente en círculos,false
+155,6525,5,masajear suavemente en círculos,false
+156,3983,1,aplicar sobre piel limpia y seca,true
+156,1426,3,,true
+156,8036,4,masajear suavemente en círculos,false
+156,2355,5,,false
+157,3500,1,masajear suavemente en círculos,true
+157,6823,3,aplicar sobre piel limpia y seca,true
+157,601,4,masajear suavemente en círculos,false
+157,6944,5,aplicar sobre piel limpia y seca,false
+158,4217,1,dejar absorber 5 minutos antes del siguiente paso,true
+158,7582,3,aplicar sobre piel limpia y seca,true
+158,2037,4,,false
+158,7577,5,aplicar sobre piel limpia y seca,false
+159,3757,1,dejar absorber 5 minutos antes del siguiente paso,true
+159,3998,3,dejar absorber 5 minutos antes del siguiente paso,true
+159,3934,4,,false
+159,6497,5,,false
+160,7265,1,masajear suavemente en círculos,true
+160,2334,3,dejar absorber 5 minutos antes del siguiente paso,true
+160,6912,4,dejar absorber 5 minutos antes del siguiente paso,false
+160,6549,5,,false
+161,3772,1,masajear suavemente en círculos,true
+161,2317,3,aplicar sobre piel limpia y seca,true
+161,1075,4,,false
+161,6557,5,masajear suavemente en círculos,false
+162,4189,1,,true
+162,4148,3,,true
+162,5811,4,,false
+162,6525,5,masajear suavemente en círculos,false
+163,2824,1,masajear suavemente en círculos,true
+163,5777,3,dejar absorber 5 minutos antes del siguiente paso,true
+163,406,4,aplicar sobre piel limpia y seca,false
+163,6499,5,aplicar sobre piel limpia y seca,false
+164,2870,1,aplicar sobre piel limpia y seca,true
+164,6911,3,,true
+164,1594,4,dejar absorber 5 minutos antes del siguiente paso,false
+164,6510,5,dejar absorber 5 minutos antes del siguiente paso,false
+165,6532,1,masajear suavemente en círculos,true
+165,2507,3,,true
+165,1308,4,,false
+165,3189,5,masajear suavemente en círculos,false
+166,1790,1,,true
+166,7345,3,dejar absorber 5 minutos antes del siguiente paso,true
+166,4002,4,dejar absorber 5 minutos antes del siguiente paso,false
+166,6513,5,dejar absorber 5 minutos antes del siguiente paso,false
+167,1269,1,aplicar sobre piel limpia y seca,true
+167,2705,3,masajear suavemente en círculos,true
+167,1948,4,,false
+167,1784,5,masajear suavemente en círculos,false
+168,4988,1,dejar absorber 5 minutos antes del siguiente paso,true
+168,7180,3,dejar absorber 5 minutos antes del siguiente paso,true
+168,7183,4,aplicar sobre piel limpia y seca,false
+168,6932,5,masajear suavemente en círculos,false
+169,3757,1,masajear suavemente en círculos,true
+169,3467,3,aplicar sobre piel limpia y seca,true
+169,582,4,dejar absorber 5 minutos antes del siguiente paso,false
+169,5837,5,masajear suavemente en círculos,false
+170,2035,1,,true
+170,2555,3,,true
+170,2374,4,dejar absorber 5 minutos antes del siguiente paso,false
+170,5531,5,aplicar sobre piel limpia y seca,false
+171,1048,1,,true
+171,8035,3,masajear suavemente en círculos,true
+171,5532,4,aplicar sobre piel limpia y seca,false
+171,6516,5,masajear suavemente en círculos,false
+172,1380,1,masajear suavemente en círculos,true
+172,5828,3,aplicar sobre piel limpia y seca,true
+172,6919,4,masajear suavemente en círculos,false
+172,6938,5,,false
+173,7257,1,masajear suavemente en círculos,true
+173,1864,3,dejar absorber 5 minutos antes del siguiente paso,true
+173,6354,4,dejar absorber 5 minutos antes del siguiente paso,false
+173,6558,5,aplicar sobre piel limpia y seca,false
+174,1459,1,,true
+174,6294,3,aplicar sobre piel limpia y seca,true
+174,447,4,aplicar sobre piel limpia y seca,false
+174,1801,5,masajear suavemente en círculos,false
+175,1224,1,aplicar sobre piel limpia y seca,true
+175,6556,3,masajear suavemente en círculos,true
+175,2083,4,masajear suavemente en círculos,false
+175,6960,5,dejar absorber 5 minutos antes del siguiente paso,false
+176,2164,1,aplicar sobre piel limpia y seca,true
+176,4083,3,masajear suavemente en círculos,true
+176,6058,4,dejar absorber 5 minutos antes del siguiente paso,false
+176,588,5,aplicar sobre piel limpia y seca,false
+177,7586,1,masajear suavemente en círculos,true
+177,7330,3,masajear suavemente en círculos,true
+177,3438,4,masajear suavemente en círculos,false
+177,1391,5,aplicar sobre piel limpia y seca,false
+178,7132,1,aplicar sobre piel limpia y seca,true
+178,3467,3,masajear suavemente en círculos,true
+178,3268,4,,false
+178,7239,5,aplicar sobre piel limpia y seca,false
+179,1951,1,dejar absorber 5 minutos antes del siguiente paso,true
+179,5514,3,masajear suavemente en círculos,true
+179,1998,4,dejar absorber 5 minutos antes del siguiente paso,false
+179,5845,5,masajear suavemente en círculos,false
+180,6435,1,,true
+180,1992,3,masajear suavemente en círculos,true
+180,2374,4,,false
+180,1440,5,,false
+181,7569,1,aplicar sobre piel limpia y seca,true
+181,4187,3,masajear suavemente en círculos,true
+181,3258,4,,false
+181,6863,5,dejar absorber 5 minutos antes del siguiente paso,false
+182,2403,1,masajear suavemente en círculos,true
+182,7180,3,dejar absorber 5 minutos antes del siguiente paso,true
+182,7193,4,,false
+182,6935,5,masajear suavemente en círculos,false
+183,5399,1,,true
+183,3789,3,,true
+183,3793,4,masajear suavemente en círculos,false
+183,1606,5,,false
+184,4790,1,aplicar sobre piel limpia y seca,true
+184,2177,3,dejar absorber 5 minutos antes del siguiente paso,true
+184,3939,4,,false
+184,2166,5,,false
+185,459,1,dejar absorber 5 minutos antes del siguiente paso,true
+185,2383,3,aplicar sobre piel limpia y seca,true
+185,6079,4,masajear suavemente en círculos,false
+185,1388,5,aplicar sobre piel limpia y seca,false
+186,4990,1,dejar absorber 5 minutos antes del siguiente paso,true
+186,7348,3,aplicar sobre piel limpia y seca,true
+186,404,4,,false
+186,6941,5,masajear suavemente en círculos,false
+187,4189,1,,true
+187,2039,3,,true
+187,6834,4,,false
+187,1441,5,,false
+188,1300,1,masajear suavemente en círculos,true
+188,1037,3,masajear suavemente en círculos,true
+188,6635,4,masajear suavemente en círculos,false
+188,1784,5,aplicar sobre piel limpia y seca,false
+189,6435,1,masajear suavemente en círculos,true
+189,89,3,aplicar sobre piel limpia y seca,true
+189,2198,4,dejar absorber 5 minutos antes del siguiente paso,false
+189,4972,5,dejar absorber 5 minutos antes del siguiente paso,false
+190,6546,1,aplicar sobre piel limpia y seca,true
+190,6317,3,aplicar sobre piel limpia y seca,true
+190,1282,4,dejar absorber 5 minutos antes del siguiente paso,false
+190,5845,5,aplicar sobre piel limpia y seca,false
+191,1333,1,masajear suavemente en círculos,true
+191,4270,3,masajear suavemente en círculos,true
+191,3521,4,aplicar sobre piel limpia y seca,false
+191,6932,5,aplicar sobre piel limpia y seca,false
+192,1456,1,dejar absorber 5 minutos antes del siguiente paso,true
+192,7093,3,,true
+192,6517,4,,false
+192,3189,5,aplicar sobre piel limpia y seca,false
+193,1817,1,,true
+193,4187,3,,true
+193,6850,4,masajear suavemente en círculos,false
+193,1608,5,dejar absorber 5 minutos antes del siguiente paso,false
+194,2817,1,,true
+194,4965,3,dejar absorber 5 minutos antes del siguiente paso,true
+194,1498,4,dejar absorber 5 minutos antes del siguiente paso,false
+194,6928,5,aplicar sobre piel limpia y seca,false
+195,2381,1,,true
+195,2027,3,,true
+195,656,4,,false
+195,6503,5,,false
+196,4174,1,masajear suavemente en círculos,true
+196,7591,3,masajear suavemente en círculos,true
+196,6855,4,masajear suavemente en círculos,false
+196,4998,5,dejar absorber 5 minutos antes del siguiente paso,false
+197,7169,1,dejar absorber 5 minutos antes del siguiente paso,true
+197,2063,3,dejar absorber 5 minutos antes del siguiente paso,true
+197,1499,4,masajear suavemente en círculos,false
+197,1798,5,dejar absorber 5 minutos antes del siguiente paso,false
+198,5762,1,,true
+198,5753,3,masajear suavemente en círculos,true
+198,1405,4,masajear suavemente en círculos,false
+198,633,5,,false
+199,5755,1,dejar absorber 5 minutos antes del siguiente paso,true
+199,446,3,,true
+199,3447,4,,false
+199,3648,5,aplicar sobre piel limpia y seca,false
+200,1350,1,aplicar sobre piel limpia y seca,true
+200,7348,3,aplicar sobre piel limpia y seca,true
+200,1839,4,aplicar sobre piel limpia y seca,false
+200,6938,5,,false
+201,1048,1,dejar absorber 5 minutos antes del siguiente paso,true
+201,6477,3,masajear suavemente en círculos,true
+201,1498,4,aplicar sobre piel limpia y seca,false
+201,6950,5,masajear suavemente en círculos,false
+202,5344,1,,true
+202,4140,3,,true
+202,5861,4,aplicar sobre piel limpia y seca,false
+202,3450,5,masajear suavemente en círculos,false
+203,1338,1,aplicar sobre piel limpia y seca,true
+203,7275,3,,true
+203,3261,4,,false
+203,6557,5,,false
+204,3772,1,masajear suavemente en círculos,true
+204,4978,3,,true
+204,2070,4,dejar absorber 5 minutos antes del siguiente paso,false
+204,1440,5,dejar absorber 5 minutos antes del siguiente paso,false
+205,5781,1,masajear suavemente en círculos,true
+205,7238,3,dejar absorber 5 minutos antes del siguiente paso,true
+205,2068,4,,false
+205,3189,5,aplicar sobre piel limpia y seca,false
+206,3977,1,masajear suavemente en círculos,true
+206,6077,3,masajear suavemente en círculos,true
+206,3261,4,,false
+206,2842,5,aplicar sobre piel limpia y seca,false
+207,2667,1,aplicar sobre piel limpia y seca,true
+207,2039,3,aplicar sobre piel limpia y seca,true
+207,2541,4,dejar absorber 5 minutos antes del siguiente paso,false
+207,1605,5,dejar absorber 5 minutos antes del siguiente paso,false
+208,6388,1,masajear suavemente en círculos,true
+208,1919,3,aplicar sobre piel limpia y seca,true
+208,2856,4,aplicar sobre piel limpia y seca,false
+208,6960,5,,false
+209,6430,1,dejar absorber 5 minutos antes del siguiente paso,true
+209,3774,3,,true
+209,3064,4,dejar absorber 5 minutos antes del siguiente paso,false
+209,6924,5,aplicar sobre piel limpia y seca,false
+210,4168,1,dejar absorber 5 minutos antes del siguiente paso,true
+210,6848,3,dejar absorber 5 minutos antes del siguiente paso,true
+210,2571,4,aplicar sobre piel limpia y seca,false
+210,6501,5,masajear suavemente en círculos,false
+211,4665,1,masajear suavemente en círculos,true
+211,2047,3,aplicar sobre piel limpia y seca,true
+211,3079,4,dejar absorber 5 minutos antes del siguiente paso,false
+211,6938,5,masajear suavemente en círculos,false
+212,5826,1,aplicar sobre piel limpia y seca,true
+212,7255,3,dejar absorber 5 minutos antes del siguiente paso,true
+212,2994,4,masajear suavemente en círculos,false
+212,2064,5,dejar absorber 5 minutos antes del siguiente paso,false
+213,2158,1,,true
+213,1292,3,,true
+213,3255,4,,false
+213,1796,5,masajear suavemente en círculos,false
+214,4773,1,,true
+214,2091,3,dejar absorber 5 minutos antes del siguiente paso,true
+214,3257,4,masajear suavemente en círculos,false
+214,588,5,dejar absorber 5 minutos antes del siguiente paso,false
+215,4990,1,,true
+215,1292,3,,true
+215,3494,4,aplicar sobre piel limpia y seca,false
+215,6936,5,,false
+216,6498,1,masajear suavemente en círculos,true
+216,7335,3,aplicar sobre piel limpia y seca,true
+216,4970,4,masajear suavemente en círculos,false
+216,1409,5,masajear suavemente en círculos,false
+217,4958,1,aplicar sobre piel limpia y seca,true
+217,5765,3,aplicar sobre piel limpia y seca,true
+217,2359,4,masajear suavemente en círculos,false
+217,1063,5,masajear suavemente en círculos,false
+218,4168,1,,true
+218,7187,3,,true
+218,7204,4,dejar absorber 5 minutos antes del siguiente paso,false
+218,6238,5,,false
+219,7584,1,,true
+219,407,3,masajear suavemente en círculos,true
+219,5358,4,masajear suavemente en círculos,false
+219,1608,5,dejar absorber 5 minutos antes del siguiente paso,false
+220,5537,1,aplicar sobre piel limpia y seca,true
+220,2004,3,,true
+220,2531,4,,false
+220,7189,5,aplicar sobre piel limpia y seca,false
+221,5755,1,masajear suavemente en círculos,true
+221,2350,3,masajear suavemente en círculos,true
+221,3426,4,,false
+221,6935,5,,false
+222,5771,1,aplicar sobre piel limpia y seca,true
+222,3060,3,dejar absorber 5 minutos antes del siguiente paso,true
+222,2853,4,,false
+222,6952,5,aplicar sobre piel limpia y seca,false
+223,5826,1,,true
+223,2507,3,aplicar sobre piel limpia y seca,true
+223,1907,4,masajear suavemente en círculos,false
+223,6932,5,masajear suavemente en círculos,false
+224,2547,1,masajear suavemente en círculos,true
+224,1804,3,,true
+224,3637,4,dejar absorber 5 minutos antes del siguiente paso,false
+224,5843,5,,false
+225,5525,1,aplicar sobre piel limpia y seca,true
+225,2052,3,dejar absorber 5 minutos antes del siguiente paso,true
+225,1457,4,dejar absorber 5 minutos antes del siguiente paso,false
+225,8043,5,dejar absorber 5 minutos antes del siguiente paso,false
+226,95,1,dejar absorber 5 minutos antes del siguiente paso,true
+226,5503,3,masajear suavemente en círculos,true
+226,4176,4,masajear suavemente en círculos,false
+226,4160,5,,false
+227,2659,1,,true
+227,6835,3,masajear suavemente en círculos,true
+227,1286,4,,false
+227,1988,5,masajear suavemente en círculos,false
+228,5525,1,dejar absorber 5 minutos antes del siguiente paso,true
+228,6292,3,aplicar sobre piel limpia y seca,true
+228,4265,4,dejar absorber 5 minutos antes del siguiente paso,false
+228,6499,5,masajear suavemente en círculos,false
+229,450,1,aplicar sobre piel limpia y seca,true
+229,2151,3,dejar absorber 5 minutos antes del siguiente paso,true
+229,1600,4,aplicar sobre piel limpia y seca,false
+229,1604,5,dejar absorber 5 minutos antes del siguiente paso,false
+230,2529,1,aplicar sobre piel limpia y seca,true
+230,1933,3,,true
+230,454,4,masajear suavemente en círculos,false
+230,2166,5,,false
+231,3464,1,aplicar sobre piel limpia y seca,true
+231,1385,3,aplicar sobre piel limpia y seca,true
+231,6542,4,aplicar sobre piel limpia y seca,false
+231,6938,5,dejar absorber 5 minutos antes del siguiente paso,false
+232,2565,1,dejar absorber 5 minutos antes del siguiente paso,true
+232,2111,3,dejar absorber 5 minutos antes del siguiente paso,true
+232,2994,4,,false
+232,5750,5,aplicar sobre piel limpia y seca,false
+233,3994,1,,true
+233,6649,3,masajear suavemente en círculos,true
+233,7209,4,masajear suavemente en círculos,false
+233,8039,5,masajear suavemente en círculos,false
+234,5301,1,aplicar sobre piel limpia y seca,true
+234,2877,3,masajear suavemente en círculos,true
+234,2198,4,,false
+234,3648,5,masajear suavemente en círculos,false
+235,4254,1,masajear suavemente en círculos,true
+235,6389,3,aplicar sobre piel limpia y seca,true
+235,5376,4,dejar absorber 5 minutos antes del siguiente paso,false
+235,2842,5,aplicar sobre piel limpia y seca,false
+236,2408,1,,true
+236,1981,3,dejar absorber 5 minutos antes del siguiente paso,true
+236,2080,4,dejar absorber 5 minutos antes del siguiente paso,false
+236,2554,5,dejar absorber 5 minutos antes del siguiente paso,false
+237,1354,1,masajear suavemente en círculos,true
+237,5515,3,aplicar sobre piel limpia y seca,true
+237,4181,4,aplicar sobre piel limpia y seca,false
+237,3778,5,masajear suavemente en círculos,false
+238,3940,1,masajear suavemente en círculos,true
+238,1352,3,aplicar sobre piel limpia y seca,true
+238,3756,4,dejar absorber 5 minutos antes del siguiente paso,false
+238,1598,5,,false
+239,2379,1,masajear suavemente en círculos,true
+239,7345,3,dejar absorber 5 minutos antes del siguiente paso,true
+239,2414,4,aplicar sobre piel limpia y seca,false
+239,5843,5,aplicar sobre piel limpia y seca,false
+240,1356,1,aplicar sobre piel limpia y seca,true
+240,5777,3,,true
+240,5358,4,dejar absorber 5 minutos antes del siguiente paso,false
+240,92,5,,false
+241,1429,1,,true
+241,2039,3,dejar absorber 5 minutos antes del siguiente paso,true
+241,661,4,dejar absorber 5 minutos antes del siguiente paso,false
+241,5834,5,dejar absorber 5 minutos antes del siguiente paso,false
+242,7346,1,masajear suavemente en círculos,true
+242,2653,3,masajear suavemente en círculos,true
+242,1983,4,aplicar sobre piel limpia y seca,false
+242,6926,5,aplicar sobre piel limpia y seca,false
+243,2381,1,aplicar sobre piel limpia y seca,true
+243,101,3,aplicar sobre piel limpia y seca,true
+243,606,4,dejar absorber 5 minutos antes del siguiente paso,false
+243,1440,5,,false
+244,5399,1,masajear suavemente en círculos,true
+244,1992,3,masajear suavemente en círculos,true
+244,4281,4,,false
+244,2842,5,aplicar sobre piel limpia y seca,false
+245,3491,1,,true
+245,3771,3,masajear suavemente en círculos,true
+245,454,4,dejar absorber 5 minutos antes del siguiente paso,false
+245,6531,5,dejar absorber 5 minutos antes del siguiente paso,false
+246,7199,1,,true
+246,6899,3,masajear suavemente en círculos,true
+246,3460,4,aplicar sobre piel limpia y seca,false
+246,1598,5,masajear suavemente en círculos,false
+247,6657,1,masajear suavemente en círculos,true
+247,5842,3,aplicar sobre piel limpia y seca,true
+247,4232,4,aplicar sobre piel limpia y seca,false
+247,6558,5,aplicar sobre piel limpia y seca,false
+248,4691,1,,true
+248,3767,3,masajear suavemente en círculos,true
+248,1211,4,aplicar sobre piel limpia y seca,false
+248,3648,5,masajear suavemente en círculos,false
+249,2103,1,aplicar sobre piel limpia y seca,true
+249,7315,3,dejar absorber 5 minutos antes del siguiente paso,true
+249,96,4,masajear suavemente en círculos,false
+249,6935,5,,false
+250,3461,1,aplicar sobre piel limpia y seca,true
+250,7180,3,aplicar sobre piel limpia y seca,true
+250,2014,4,masajear suavemente en círculos,false
+250,6238,5,dejar absorber 5 minutos antes del siguiente paso,false
+251,2542,1,dejar absorber 5 minutos antes del siguiente paso,true
+251,5842,3,dejar absorber 5 minutos antes del siguiente paso,true
+251,6442,4,aplicar sobre piel limpia y seca,false
+251,6950,5,aplicar sobre piel limpia y seca,false
+252,6916,1,,true
+252,1059,3,dejar absorber 5 minutos antes del siguiente paso,true
+252,5358,4,,false
+252,588,5,,false
+253,2009,1,masajear suavemente en círculos,true
+253,2167,3,,true
+253,5780,4,dejar absorber 5 minutos antes del siguiente paso,false
+253,2554,5,aplicar sobre piel limpia y seca,false
+254,1333,1,,true
+254,6264,3,masajear suavemente en círculos,true
+254,2015,4,masajear suavemente en círculos,false
+254,2412,5,masajear suavemente en círculos,false
+255,2418,1,,true
+255,5368,3,,true
+255,114,4,,false
+255,4683,5,masajear suavemente en círculos,false
+256,2418,1,dejar absorber 5 minutos antes del siguiente paso,true
+256,2653,3,aplicar sobre piel limpia y seca,true
+256,3991,4,,false
+256,2412,5,dejar absorber 5 minutos antes del siguiente paso,false
+257,1372,1,dejar absorber 5 minutos antes del siguiente paso,true
+257,4140,3,masajear suavemente en círculos,true
+257,2081,4,,false
+257,1607,5,aplicar sobre piel limpia y seca,false
+258,7199,1,aplicar sobre piel limpia y seca,true
+258,7347,3,aplicar sobre piel limpia y seca,true
+258,605,4,aplicar sobre piel limpia y seca,false
+258,4274,5,dejar absorber 5 minutos antes del siguiente paso,false
+259,4282,1,masajear suavemente en círculos,true
+259,89,3,,true
+259,2417,4,,false
+259,6945,5,aplicar sobre piel limpia y seca,false
+260,1338,1,dejar absorber 5 minutos antes del siguiente paso,true
+260,6556,3,masajear suavemente en círculos,true
+260,6802,4,masajear suavemente en círculos,false
+260,2349,5,,false
+261,5523,1,aplicar sobre piel limpia y seca,true
+261,1993,3,masajear suavemente en círculos,true
+261,7109,4,,false
+261,5355,5,aplicar sobre piel limpia y seca,false
+262,7256,1,aplicar sobre piel limpia y seca,true
+262,2062,3,aplicar sobre piel limpia y seca,true
+262,5534,4,masajear suavemente en círculos,false
+262,2105,5,aplicar sobre piel limpia y seca,false
+263,2418,1,aplicar sobre piel limpia y seca,true
+263,1267,3,aplicar sobre piel limpia y seca,true
+263,3962,4,,false
+263,5772,5,masajear suavemente en círculos,false
+264,3492,1,,true
+264,4969,3,dejar absorber 5 minutos antes del siguiente paso,true
+264,2545,4,,false
+264,3070,5,dejar absorber 5 minutos antes del siguiente paso,false
+265,2650,1,masajear suavemente en círculos,true
+265,2155,3,,true
+265,4002,4,dejar absorber 5 minutos antes del siguiente paso,false
+265,6934,5,,false
+266,1380,1,dejar absorber 5 minutos antes del siguiente paso,true
+266,7197,3,dejar absorber 5 minutos antes del siguiente paso,true
+266,3991,4,,false
+266,3067,5,aplicar sobre piel limpia y seca,false
+267,5350,1,,true
+267,4993,3,masajear suavemente en círculos,true
+267,604,4,aplicar sobre piel limpia y seca,false
+267,2836,5,,false
+268,4790,1,dejar absorber 5 minutos antes del siguiente paso,true
+268,7272,3,aplicar sobre piel limpia y seca,true
+268,1419,4,dejar absorber 5 minutos antes del siguiente paso,false
+268,6954,5,masajear suavemente en círculos,false
+269,6392,1,masajear suavemente en círculos,true
+269,2317,3,,true
+269,2154,4,,false
+269,6501,5,dejar absorber 5 minutos antes del siguiente paso,false
+270,1351,1,masajear suavemente en círculos,true
+270,3943,3,aplicar sobre piel limpia y seca,true
+270,7244,4,dejar absorber 5 minutos antes del siguiente paso,false
+270,7139,5,,false
+271,5755,1,aplicar sobre piel limpia y seca,true
+271,1916,3,dejar absorber 5 minutos antes del siguiente paso,true
+271,5767,4,dejar absorber 5 minutos antes del siguiente paso,false
+271,6045,5,aplicar sobre piel limpia y seca,false
+272,4660,1,,true
+272,3486,3,,true
+272,5858,4,aplicar sobre piel limpia y seca,false
+272,3945,5,,false
+273,7586,1,,true
+273,2151,3,dejar absorber 5 minutos antes del siguiente paso,true
+273,1600,4,masajear suavemente en círculos,false
+273,6950,5,dejar absorber 5 minutos antes del siguiente paso,false
+274,5826,1,dejar absorber 5 minutos antes del siguiente paso,true
+274,7182,3,aplicar sobre piel limpia y seca,true
+274,2891,4,aplicar sobre piel limpia y seca,false
+274,5510,5,aplicar sobre piel limpia y seca,false
+275,2671,1,masajear suavemente en círculos,true
+275,6422,3,masajear suavemente en círculos,true
+275,3255,4,aplicar sobre piel limpia y seca,false
+275,5750,5,masajear suavemente en círculos,false
+276,2404,1,aplicar sobre piel limpia y seca,true
+276,2402,3,dejar absorber 5 minutos antes del siguiente paso,true
+276,6552,4,dejar absorber 5 minutos antes del siguiente paso,false
+276,4661,5,dejar absorber 5 minutos antes del siguiente paso,false
+277,7569,1,dejar absorber 5 minutos antes del siguiente paso,true
+277,2186,3,aplicar sobre piel limpia y seca,true
+277,3433,4,,false
+277,6497,5,,false
+278,7160,1,aplicar sobre piel limpia y seca,true
+278,2823,3,aplicar sobre piel limpia y seca,true
+278,2534,4,aplicar sobre piel limpia y seca,false
+278,6513,5,aplicar sobre piel limpia y seca,false
+279,1453,1,dejar absorber 5 minutos antes del siguiente paso,true
+279,2153,3,,true
+279,3514,4,,false
+279,2826,5,,false
+280,2509,1,,true
+280,3970,3,dejar absorber 5 minutos antes del siguiente paso,true
+280,8023,4,dejar absorber 5 minutos antes del siguiente paso,false
+280,1988,5,,false
+281,3976,1,aplicar sobre piel limpia y seca,true
+281,7071,3,aplicar sobre piel limpia y seca,true
+281,1339,4,aplicar sobre piel limpia y seca,false
+281,1440,5,aplicar sobre piel limpia y seca,false
+282,1048,1,,true
+282,6317,3,dejar absorber 5 minutos antes del siguiente paso,true
+282,6456,4,aplicar sobre piel limpia y seca,false
+282,1595,5,dejar absorber 5 minutos antes del siguiente paso,false
+283,2861,1,masajear suavemente en círculos,true
+283,5367,3,dejar absorber 5 minutos antes del siguiente paso,true
+283,111,4,dejar absorber 5 minutos antes del siguiente paso,false
+283,6924,5,dejar absorber 5 minutos antes del siguiente paso,false
+284,5776,1,aplicar sobre piel limpia y seca,true
+284,2555,3,masajear suavemente en círculos,true
+284,5369,4,,false
+284,3973,5,,false
+285,2164,1,aplicar sobre piel limpia y seca,true
+285,7313,3,,true
+285,5374,4,masajear suavemente en círculos,false
+285,2098,5,masajear suavemente en círculos,false
+286,1372,1,dejar absorber 5 minutos antes del siguiente paso,true
+286,4983,3,,true
+286,6635,4,,false
+286,6956,5,,false
+287,2542,1,,true
+287,7306,3,dejar absorber 5 minutos antes del siguiente paso,true
+287,1782,4,aplicar sobre piel limpia y seca,false
+287,92,5,aplicar sobre piel limpia y seca,false
+288,2535,1,dejar absorber 5 minutos antes del siguiente paso,true
+288,7306,3,,true
+288,6550,4,aplicar sobre piel limpia y seca,false
+288,1388,5,masajear suavemente en círculos,false
+289,7589,1,dejar absorber 5 minutos antes del siguiente paso,true
+289,599,3,,true
+289,3633,4,dejar absorber 5 minutos antes del siguiente paso,false
+289,1050,5,,false
+290,2025,1,aplicar sobre piel limpia y seca,true
+290,2849,3,,true
+290,2080,4,masajear suavemente en círculos,false
+290,1606,5,dejar absorber 5 minutos antes del siguiente paso,false
+291,2408,1,,true
+291,1404,3,dejar absorber 5 minutos antes del siguiente paso,true
+291,6504,4,masajear suavemente en círculos,false
+291,6955,5,aplicar sobre piel limpia y seca,false

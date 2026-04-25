@@ -1,0 +1,3047 @@
+productId,concernName,efficacyScore,clinicallyTested,resultsTimeWeeks
+88,Manchas,8.9,false,14
+89,Rojeces,8.7,false,14
+90,Ojeras,6.3,true,2
+90,Envejecimiento,8.5,false,12
+91,Acné,5.6,false,4
+92,Envejecimiento,6.2,false,4
+92,Manchas,8.3,false,9
+93,Poros Dilatados,7.7,true,13
+94,Poros Dilatados,7.4,false,13
+95,Acné,6.1,false,12
+95,Rojeces,8.0,false,12
+96,Deshidratación,6.0,true,13
+96,Poros Dilatados,6.6,true,2
+97,Deshidratación,8.5,false,9
+97,Poros Dilatados,6.7,true,8
+98,Deshidratación,8.1,false,10
+99,Poros Dilatados,6.1,false,8
+99,Ojeras,7.8,true,2
+100,Manchas,6.8,true,4
+101,Acné,7.1,true,9
+102,Poros Dilatados,8.8,false,6
+103,Acné,6.2,true,16
+103,Envejecimiento,8.3,true,16
+104,Rojeces,8.2,false,10
+104,Poros Dilatados,8.8,false,3
+105,Deshidratación,6.6,true,12
+105,Ojeras,5.6,false,4
+106,Rojeces,7.4,false,16
+106,Poros Dilatados,8.8,true,8
+107,Envejecimiento,8.9,false,3
+108,Envejecimiento,6.5,false,14
+109,Ojeras,6.2,false,16
+110,Envejecimiento,6.0,false,12
+111,Deshidratación,6.2,false,14
+111,Envejecimiento,7.8,false,8
+113,Rojeces,6.2,true,12
+114,Rojeces,7.7,false,9
+115,Manchas,8.5,false,16
+116,Ojeras,8.3,true,14
+116,Deshidratación,8.7,false,14
+117,Poros Dilatados,7.5,true,10
+118,Manchas,6.4,true,7
+119,Deshidratación,7.0,false,12
+120,Rojeces,9.0,false,9
+120,Ojeras,7.2,false,7
+330,Ojeras,6.7,false,4
+330,Acné,8.2,false,15
+402,Rojeces,5.9,false,16
+403,Deshidratación,7.5,false,10
+403,Rojeces,5.5,false,9
+404,Rojeces,6.2,false,14
+405,Poros Dilatados,6.2,true,7
+405,Acné,8.1,false,2
+406,Rojeces,6.8,false,6
+406,Envejecimiento,6.0,false,2
+407,Envejecimiento,8.7,false,10
+408,Envejecimiento,7.4,false,13
+408,Ojeras,8.7,false,5
+409,Deshidratación,7.1,false,9
+409,Acné,7.0,false,15
+410,Ojeras,7.4,false,5
+411,Ojeras,6.4,false,9
+411,Deshidratación,7.6,true,8
+416,Deshidratación,6.3,false,12
+417,Deshidratación,7.2,true,12
+417,Ojeras,8.7,true,14
+420,Acné,7.9,false,11
+420,Poros Dilatados,9.0,false,16
+423,Deshidratación,5.7,true,4
+444,Deshidratación,7.4,false,4
+445,Deshidratación,7.6,false,7
+445,Rojeces,7.7,false,4
+446,Ojeras,7.2,true,10
+447,Envejecimiento,7.3,false,13
+447,Deshidratación,8.4,false,6
+450,Rojeces,6.8,true,16
+451,Manchas,6.2,false,16
+451,Envejecimiento,6.5,false,16
+452,Deshidratación,5.9,false,9
+452,Envejecimiento,6.5,true,10
+453,Envejecimiento,8.4,true,14
+454,Deshidratación,7.7,false,7
+455,Manchas,8.1,false,10
+457,Rojeces,7.6,false,5
+458,Deshidratación,5.9,true,8
+459,Poros Dilatados,8.7,false,12
+459,Acné,6.4,false,16
+460,Manchas,8.4,false,13
+461,Envejecimiento,6.1,true,4
+462,Deshidratación,6.5,true,12
+463,Poros Dilatados,7.6,false,6
+463,Acné,7.5,false,14
+464,Manchas,7.5,false,9
+464,Poros Dilatados,6.4,false,12
+465,Rojeces,8.5,false,9
+466,Rojeces,8.5,false,10
+467,Rojeces,5.7,true,10
+467,Envejecimiento,5.9,false,14
+468,Deshidratación,8.9,true,3
+468,Acné,6.9,false,3
+469,Envejecimiento,7.2,false,9
+470,Ojeras,5.7,true,8
+471,Poros Dilatados,7.6,true,9
+471,Ojeras,7.9,false,12
+472,Poros Dilatados,7.0,true,15
+472,Manchas,5.6,false,8
+473,Poros Dilatados,8.8,false,13
+473,Manchas,5.8,true,7
+474,Ojeras,5.9,false,16
+474,Envejecimiento,7.9,false,10
+475,Manchas,7.2,true,5
+476,Rojeces,8.0,false,15
+476,Manchas,6.2,true,14
+532,Poros Dilatados,7.6,false,8
+532,Rojeces,6.9,false,7
+534,Envejecimiento,7.1,false,11
+534,Poros Dilatados,6.8,false,10
+535,Rojeces,8.5,false,12
+535,Acné,6.0,false,10
+540,Rojeces,7.2,true,8
+540,Acné,5.9,false,6
+541,Deshidratación,7.6,false,5
+542,Poros Dilatados,6.7,false,16
+542,Rojeces,8.8,false,8
+582,Manchas,6.3,false,16
+583,Manchas,7.8,true,15
+584,Envejecimiento,8.2,true,6
+584,Deshidratación,6.5,true,8
+585,Deshidratación,6.3,false,12
+586,Envejecimiento,8.0,false,13
+586,Ojeras,6.0,true,15
+587,Ojeras,6.4,false,15
+588,Manchas,8.8,true,2
+589,Rojeces,6.3,false,13
+590,Acné,5.6,false,16
+590,Ojeras,7.6,false,11
+591,Acné,8.8,false,11
+592,Poros Dilatados,6.6,false,14
+592,Rojeces,8.7,false,6
+593,Poros Dilatados,6.8,false,12
+594,Manchas,8.3,false,3
+596,Rojeces,6.7,true,9
+597,Acné,6.8,false,4
+597,Envejecimiento,5.5,false,2
+598,Poros Dilatados,6.8,true,16
+598,Acné,7.4,true,8
+599,Ojeras,8.4,false,13
+601,Ojeras,8.5,false,11
+602,Manchas,8.5,false,7
+603,Deshidratación,6.9,true,9
+604,Rojeces,9.0,true,15
+605,Poros Dilatados,5.7,false,9
+606,Deshidratación,7.1,false,14
+606,Rojeces,7.5,false,9
+612,Ojeras,8.3,false,9
+633,Envejecimiento,5.6,false,15
+641,Envejecimiento,6.3,true,6
+641,Deshidratación,7.2,false,9
+643,Rojeces,6.0,false,3
+646,Ojeras,7.7,true,12
+646,Acné,6.9,false,10
+653,Rojeces,6.5,true,5
+654,Acné,7.1,false,14
+656,Ojeras,8.2,true,5
+656,Poros Dilatados,6.3,true,5
+657,Ojeras,5.6,true,2
+657,Deshidratación,7.5,false,4
+660,Rojeces,6.5,false,5
+660,Deshidratación,8.8,false,10
+661,Ojeras,7.0,false,8
+1036,Deshidratación,8.0,false,4
+1037,Rojeces,8.0,false,11
+1038,Deshidratación,8.2,false,16
+1038,Envejecimiento,7.8,false,2
+1039,Rojeces,8.0,true,11
+1040,Acné,6.7,true,16
+1041,Poros Dilatados,8.6,false,10
+1043,Poros Dilatados,5.8,false,16
+1043,Acné,7.7,false,3
+1044,Rojeces,5.8,false,10
+1044,Manchas,7.7,true,14
+1045,Rojeces,6.7,false,15
+1045,Poros Dilatados,5.5,false,3
+1046,Deshidratación,6.6,false,11
+1047,Rojeces,6.2,false,2
+1048,Poros Dilatados,6.7,true,5
+1048,Acné,8.9,true,8
+1049,Poros Dilatados,7.3,false,8
+1050,Deshidratación,6.6,false,3
+1051,Rojeces,6.0,false,5
+1052,Ojeras,6.8,false,3
+1054,Poros Dilatados,6.7,false,12
+1055,Ojeras,6.5,true,13
+1055,Acné,7.4,false,12
+1056,Rojeces,7.9,false,5
+1056,Poros Dilatados,6.5,true,8
+1057,Deshidratación,6.8,true,10
+1057,Envejecimiento,8.8,false,8
+1058,Envejecimiento,5.6,true,4
+1059,Envejecimiento,7.0,true,14
+1060,Acné,6.2,true,7
+1061,Acné,8.3,true,7
+1061,Rojeces,8.2,false,15
+1062,Rojeces,7.3,false,11
+1063,Ojeras,7.8,true,15
+1064,Deshidratación,7.7,false,11
+1064,Manchas,7.4,false,9
+1065,Poros Dilatados,8.3,false,3
+1065,Acné,6.5,false,15
+1066,Acné,5.6,true,10
+1067,Poros Dilatados,8.6,true,2
+1067,Rojeces,5.5,false,6
+1068,Rojeces,6.3,true,16
+1069,Envejecimiento,5.9,true,15
+1072,Poros Dilatados,6.5,false,15
+1073,Ojeras,6.5,false,9
+1073,Poros Dilatados,6.2,false,13
+1074,Envejecimiento,6.0,false,11
+1074,Rojeces,7.7,true,2
+1075,Envejecimiento,8.3,false,15
+1075,Deshidratación,6.8,true,10
+1076,Deshidratación,5.7,true,5
+1076,Rojeces,6.8,false,10
+1164,Ojeras,7.0,false,10
+1164,Poros Dilatados,8.1,false,3
+1188,Deshidratación,7.7,false,6
+1188,Acné,8.1,true,9
+1190,Envejecimiento,6.7,false,12
+1200,Ojeras,7.1,true,8
+1200,Envejecimiento,6.0,true,6
+1211,Ojeras,5.8,false,13
+1218,Rojeces,7.6,false,6
+1224,Poros Dilatados,8.7,false,16
+1224,Rojeces,6.2,false,2
+1225,Acné,7.1,false,12
+1225,Manchas,8.8,false,6
+1226,Rojeces,7.1,true,11
+1227,Acné,6.9,false,8
+1227,Ojeras,5.8,false,2
+1228,Rojeces,8.1,true,15
+1230,Rojeces,8.9,false,7
+1230,Acné,5.6,false,16
+1233,Poros Dilatados,5.5,false,10
+1234,Poros Dilatados,7.1,true,7
+1234,Ojeras,7.0,true,8
+1235,Envejecimiento,5.8,false,4
+1235,Manchas,6.4,false,3
+1237,Acné,8.7,false,15
+1239,Envejecimiento,6.1,true,2
+1241,Manchas,8.5,false,16
+1241,Rojeces,7.5,false,8
+1267,Rojeces,7.9,false,2
+1267,Poros Dilatados,8.7,false,2
+1268,Ojeras,7.1,true,11
+1268,Envejecimiento,8.0,true,14
+1269,Rojeces,7.2,true,6
+1269,Poros Dilatados,9.0,false,5
+1271,Deshidratación,7.3,true,12
+1271,Envejecimiento,8.3,true,15
+1273,Acné,6.1,false,11
+1273,Envejecimiento,5.8,true,8
+1275,Rojeces,8.3,true,8
+1275,Manchas,8.2,false,4
+1276,Envejecimiento,8.7,true,9
+1278,Envejecimiento,8.4,false,11
+1280,Acné,6.2,true,7
+1280,Poros Dilatados,6.7,true,10
+1282,Acné,8.8,false,2
+1284,Acné,7.0,false,6
+1285,Rojeces,8.0,true,8
+1286,Manchas,7.9,true,9
+1287,Poros Dilatados,5.6,false,4
+1287,Ojeras,5.8,false,13
+1288,Acné,7.8,true,2
+1289,Manchas,5.8,false,13
+1289,Poros Dilatados,7.2,false,4
+1290,Poros Dilatados,6.9,true,13
+1290,Rojeces,7.2,false,11
+1291,Rojeces,5.9,false,9
+1291,Acné,8.8,false,4
+1292,Acné,8.5,false,6
+1293,Poros Dilatados,7.4,false,16
+1293,Rojeces,6.1,false,12
+1295,Ojeras,6.4,false,12
+1295,Acné,8.9,false,15
+1297,Rojeces,6.4,true,7
+1297,Acné,8.2,false,16
+1298,Rojeces,8.9,false,13
+1298,Poros Dilatados,8.3,false,11
+1299,Poros Dilatados,6.1,false,3
+1299,Rojeces,7.1,false,5
+1300,Acné,7.7,false,14
+1301,Poros Dilatados,5.6,true,14
+1301,Deshidratación,8.9,true,9
+1302,Ojeras,6.2,true,11
+1302,Deshidratación,6.4,false,3
+1303,Ojeras,8.4,true,16
+1303,Rojeces,6.3,true,16
+1304,Deshidratación,8.6,false,12
+1306,Rojeces,8.5,false,3
+1307,Acné,6.9,false,13
+1308,Rojeces,8.9,false,4
+1308,Acné,7.8,false,9
+1309,Envejecimiento,7.2,false,12
+1333,Poros Dilatados,8.3,false,12
+1334,Deshidratación,7.7,false,14
+1334,Acné,7.5,false,2
+1335,Manchas,8.4,false,6
+1335,Poros Dilatados,6.9,false,3
+1338,Poros Dilatados,7.8,false,12
+1339,Acné,8.5,false,7
+1339,Deshidratación,7.4,false,11
+1341,Envejecimiento,7.5,false,8
+1341,Deshidratación,5.6,false,5
+1343,Envejecimiento,6.9,false,2
+1344,Ojeras,5.7,false,16
+1344,Manchas,7.3,false,3
+1345,Acné,7.0,false,5
+1347,Envejecimiento,8.6,false,5
+1347,Deshidratación,7.8,false,3
+1348,Deshidratación,5.9,false,5
+1348,Ojeras,8.5,false,7
+1350,Acné,6.4,true,6
+1351,Acné,8.2,true,9
+1351,Rojeces,5.8,false,14
+1352,Manchas,7.3,false,4
+1352,Poros Dilatados,7.7,false,2
+1353,Acné,7.8,false,5
+1353,Poros Dilatados,8.6,false,16
+1354,Acné,8.3,false,2
+1355,Envejecimiento,8.1,false,7
+1356,Rojeces,7.0,true,10
+1356,Acné,8.2,false,4
+1358,Deshidratación,7.9,true,3
+1358,Ojeras,7.9,false,5
+1361,Rojeces,7.2,false,5
+1361,Poros Dilatados,6.6,true,5
+1362,Acné,7.5,false,8
+1366,Ojeras,6.5,false,12
+1367,Poros Dilatados,8.2,false,6
+1371,Ojeras,6.0,true,12
+1372,Poros Dilatados,7.6,false,15
+1372,Rojeces,7.0,false,10
+1373,Envejecimiento,8.5,false,12
+1376,Rojeces,8.2,true,15
+1379,Rojeces,8.6,true,14
+1380,Poros Dilatados,5.6,false,10
+1385,Rojeces,6.6,false,2
+1388,Deshidratación,7.8,false,5
+1391,Manchas,6.7,false,6
+1399,Poros Dilatados,8.9,true,11
+1400,Deshidratación,7.8,false,15
+1401,Poros Dilatados,6.3,false,3
+1403,Acné,7.8,true,8
+1403,Envejecimiento,6.1,true,3
+1404,Deshidratación,6.4,false,10
+1404,Rojeces,7.2,false,7
+1405,Manchas,5.7,true,14
+1406,Poros Dilatados,8.5,true,14
+1406,Acné,8.2,false,13
+1408,Ojeras,5.8,false,13
+1408,Rojeces,6.3,false,13
+1409,Rojeces,7.0,true,16
+1409,Envejecimiento,6.2,false,4
+1410,Rojeces,6.1,false,6
+1413,Acné,6.5,false,7
+1413,Poros Dilatados,5.6,true,16
+1414,Rojeces,8.1,false,2
+1416,Acné,5.5,false,3
+1416,Poros Dilatados,7.6,false,14
+1418,Manchas,7.0,true,16
+1419,Ojeras,7.5,false,9
+1420,Acné,6.6,true,7
+1420,Rojeces,8.7,false,8
+1422,Envejecimiento,7.9,false,12
+1422,Deshidratación,6.8,false,5
+1424,Envejecimiento,6.4,false,7
+1424,Deshidratación,7.2,false,10
+1426,Envejecimiento,8.7,false,7
+1426,Ojeras,5.8,true,16
+1429,Acné,7.9,false,8
+1429,Rojeces,8.6,false,16
+1430,Poros Dilatados,7.8,false,6
+1435,Manchas,6.5,false,4
+1436,Deshidratación,6.4,true,5
+1436,Envejecimiento,6.6,false,5
+1437,Deshidratación,6.7,false,9
+1437,Envejecimiento,5.9,false,16
+1438,Envejecimiento,5.9,false,16
+1439,Poros Dilatados,8.8,false,16
+1440,Rojeces,7.1,false,14
+1440,Envejecimiento,7.1,false,15
+1441,Rojeces,6.6,false,7
+1444,Poros Dilatados,7.9,false,14
+1449,Envejecimiento,7.7,true,5
+1451,Ojeras,8.1,true,10
+1453,Acné,7.8,false,6
+1453,Poros Dilatados,8.1,false,8
+1454,Ojeras,8.1,true,10
+1454,Envejecimiento,7.1,true,12
+1455,Acné,7.9,true,12
+1456,Poros Dilatados,8.8,false,3
+1457,Manchas,5.7,false,4
+1458,Acné,5.8,false,11
+1458,Poros Dilatados,6.1,false,14
+1459,Rojeces,7.3,false,2
+1459,Poros Dilatados,6.8,false,13
+1460,Poros Dilatados,6.9,true,4
+1460,Rojeces,5.9,true,4
+1461,Manchas,8.3,false,3
+1461,Acné,5.9,false,10
+1462,Acné,6.1,false,10
+1462,Manchas,8.8,true,10
+1465,Poros Dilatados,6.4,true,9
+1465,Acné,5.8,false,9
+1468,Envejecimiento,8.4,false,6
+1468,Acné,6.8,false,6
+1469,Rojeces,8.4,false,7
+1469,Poros Dilatados,7.1,false,6
+1470,Rojeces,8.4,false,4
+1470,Poros Dilatados,6.1,true,9
+1471,Acné,5.6,false,11
+1471,Rojeces,7.8,false,9
+1472,Ojeras,8.7,false,11
+1472,Deshidratación,7.8,false,13
+1473,Ojeras,6.8,true,8
+1474,Deshidratación,7.1,false,4
+1474,Manchas,6.1,false,3
+1475,Ojeras,8.2,false,2
+1475,Acné,8.6,true,5
+1476,Deshidratación,7.8,false,7
+1476,Poros Dilatados,6.2,false,11
+1477,Manchas,7.0,false,12
+1478,Rojeces,5.6,false,4
+1478,Poros Dilatados,8.8,false,7
+1479,Envejecimiento,8.2,false,16
+1479,Ojeras,8.0,true,14
+1480,Ojeras,6.7,false,5
+1480,Deshidratación,8.0,false,11
+1482,Manchas,8.4,false,6
+1482,Acné,8.8,false,5
+1483,Ojeras,8.6,true,2
+1485,Acné,6.0,false,10
+1485,Manchas,8.0,false,4
+1486,Poros Dilatados,8.6,false,10
+1486,Envejecimiento,6.7,false,2
+1487,Poros Dilatados,8.0,false,5
+1488,Deshidratación,6.5,true,6
+1488,Rojeces,6.5,false,2
+1489,Rojeces,7.4,false,2
+1490,Manchas,7.2,false,15
+1492,Acné,5.6,false,10
+1492,Envejecimiento,8.2,true,16
+1493,Poros Dilatados,6.9,false,5
+1493,Acné,7.7,false,12
+1494,Deshidratación,8.4,false,6
+1495,Acné,5.7,false,4
+1496,Rojeces,6.6,false,5
+1496,Acné,5.5,true,10
+1498,Deshidratación,8.8,true,15
+1499,Envejecimiento,5.9,true,6
+1499,Rojeces,6.0,false,14
+1500,Envejecimiento,8.3,true,2
+1500,Poros Dilatados,6.9,false,2
+1501,Acné,8.9,true,2
+1591,Envejecimiento,6.5,false,9
+1592,Envejecimiento,8.2,false,3
+1592,Manchas,8.2,false,7
+1593,Rojeces,6.7,false,3
+1594,Rojeces,8.7,false,11
+1595,Rojeces,5.8,false,16
+1595,Envejecimiento,8.0,false,6
+1596,Manchas,7.4,false,13
+1597,Envejecimiento,6.8,true,6
+1597,Rojeces,6.9,true,11
+1598,Envejecimiento,5.8,false,16
+1599,Acné,7.9,true,15
+1599,Deshidratación,6.7,true,13
+1600,Envejecimiento,7.3,false,10
+1600,Acné,6.5,true,3
+1601,Deshidratación,5.9,false,6
+1602,Rojeces,7.4,false,14
+1602,Ojeras,8.1,false,6
+1604,Manchas,7.9,true,13
+1604,Rojeces,5.6,false,3
+1605,Manchas,8.2,true,2
+1605,Rojeces,8.5,false,10
+1606,Manchas,5.9,true,4
+1606,Envejecimiento,6.1,false,10
+1607,Manchas,6.6,true,4
+1608,Envejecimiento,8.9,false,10
+1609,Rojeces,5.5,false,10
+1609,Envejecimiento,6.0,true,2
+1728,Ojeras,8.4,false,15
+1728,Envejecimiento,8.1,true,7
+1770,Poros Dilatados,5.5,true,8
+1770,Envejecimiento,8.3,false,16
+1771,Rojeces,5.7,false,15
+1772,Rojeces,6.6,false,11
+1772,Poros Dilatados,7.8,false,4
+1773,Rojeces,6.1,false,10
+1774,Deshidratación,7.4,false,10
+1775,Rojeces,5.7,true,9
+1775,Acné,5.8,false,10
+1776,Manchas,7.2,false,13
+1777,Envejecimiento,6.8,true,11
+1777,Acné,7.4,false,13
+1778,Acné,7.3,false,14
+1779,Poros Dilatados,8.3,false,13
+1780,Acné,7.9,true,16
+1781,Poros Dilatados,7.1,true,8
+1781,Ojeras,8.5,false,15
+1782,Envejecimiento,8.6,false,5
+1782,Acné,5.6,false,10
+1783,Manchas,6.3,false,12
+1783,Acné,8.3,false,6
+1784,Envejecimiento,6.9,false,16
+1785,Rojeces,7.7,false,3
+1785,Poros Dilatados,6.0,false,15
+1786,Acné,8.0,false,11
+1787,Acné,5.5,false,14
+1787,Poros Dilatados,6.3,false,12
+1788,Envejecimiento,8.2,true,13
+1788,Poros Dilatados,8.0,false,4
+1789,Poros Dilatados,8.4,false,13
+1790,Rojeces,7.1,true,5
+1791,Acné,7.8,false,8
+1792,Manchas,8.5,false,10
+1793,Poros Dilatados,6.0,false,14
+1793,Rojeces,7.2,true,14
+1794,Acné,8.5,false,15
+1794,Rojeces,6.5,false,14
+1795,Manchas,8.5,true,9
+1795,Rojeces,7.0,false,8
+1796,Ojeras,6.8,false,10
+1796,Deshidratación,8.3,false,3
+1797,Manchas,8.0,false,9
+1797,Ojeras,7.0,true,5
+1798,Rojeces,8.2,false,3
+1798,Envejecimiento,7.2,false,10
+1799,Rojeces,5.6,false,16
+1800,Manchas,7.4,true,8
+1801,Ojeras,6.1,false,10
+1802,Acné,8.7,true,8
+1803,Manchas,7.4,false,8
+1804,Envejecimiento,8.7,false,13
+1805,Poros Dilatados,6.5,false,4
+1805,Deshidratación,8.8,true,5
+1806,Poros Dilatados,5.7,false,6
+1807,Envejecimiento,8.3,true,7
+1807,Deshidratación,6.6,false,4
+1808,Ojeras,8.6,true,13
+1809,Ojeras,6.0,false,9
+1811,Deshidratación,8.5,false,7
+1811,Envejecimiento,7.3,false,2
+1812,Rojeces,5.9,false,6
+1813,Acné,8.6,true,15
+1813,Rojeces,8.9,true,4
+1814,Acné,6.9,false,8
+1814,Poros Dilatados,6.4,false,7
+1815,Ojeras,8.4,false,5
+1816,Poros Dilatados,5.9,false,10
+1817,Acné,6.1,true,4
+1818,Deshidratación,6.3,false,3
+1839,Manchas,8.2,false,5
+1839,Envejecimiento,7.8,false,3
+1844,Ojeras,7.9,true,8
+1852,Manchas,7.7,true,3
+1852,Ojeras,7.7,true,15
+1854,Acné,7.1,false,2
+1854,Poros Dilatados,8.1,false,9
+1856,Deshidratación,6.2,false,6
+1859,Poros Dilatados,6.2,false,15
+1859,Acné,6.8,false,14
+1864,Acné,7.6,false,7
+1864,Poros Dilatados,8.8,false,11
+1896,Manchas,7.9,true,7
+1907,Envejecimiento,8.7,true,4
+1912,Acné,8.9,false,2
+1912,Rojeces,8.0,false,11
+1913,Rojeces,8.6,true,13
+1913,Acné,8.3,false,15
+1916,Ojeras,8.5,false,6
+1919,Acné,6.8,true,15
+1919,Rojeces,7.6,false,3
+1920,Ojeras,7.6,false,11
+1920,Deshidratación,7.3,false,2
+1921,Poros Dilatados,8.6,true,7
+1922,Envejecimiento,6.6,false,4
+1922,Ojeras,6.9,false,8
+1925,Deshidratación,5.7,false,3
+1925,Envejecimiento,8.1,false,7
+1931,Envejecimiento,6.8,false,8
+1933,Ojeras,8.1,true,2
+1934,Ojeras,8.4,true,16
+1934,Rojeces,6.6,false,8
+1935,Manchas,6.5,false,4
+1937,Poros Dilatados,6.5,false,11
+1937,Rojeces,8.4,false,16
+1941,Rojeces,6.0,true,16
+1941,Acné,8.4,false,16
+1942,Acné,7.7,false,10
+1942,Poros Dilatados,8.1,false,13
+1945,Acné,7.4,false,9
+1945,Manchas,8.3,true,16
+1946,Rojeces,5.9,false,11
+1946,Ojeras,9.0,true,13
+1947,Deshidratación,7.3,false,8
+1948,Envejecimiento,7.4,false,12
+1948,Deshidratación,5.8,true,16
+1950,Rojeces,7.5,false,15
+1950,Deshidratación,9.0,false,16
+1951,Rojeces,8.2,false,14
+1966,Envejecimiento,7.6,false,5
+1979,Envejecimiento,7.0,true,6
+1979,Acné,5.7,true,10
+1980,Manchas,7.8,true,6
+1980,Envejecimiento,7.7,false,2
+1981,Rojeces,7.0,true,2
+1982,Ojeras,7.6,false,4
+1982,Poros Dilatados,8.1,false,3
+1983,Rojeces,6.1,false,7
+1983,Ojeras,7.3,false,10
+1984,Acné,6.9,false,12
+1985,Envejecimiento,7.0,true,4
+1985,Ojeras,6.1,true,6
+1987,Poros Dilatados,7.7,false,4
+1988,Envejecimiento,8.0,false,16
+1988,Manchas,8.0,false,5
+1989,Acné,6.7,false,11
+1990,Poros Dilatados,7.9,false,5
+1990,Manchas,5.8,false,6
+1991,Ojeras,8.2,true,15
+1992,Manchas,7.3,false,5
+1993,Envejecimiento,7.0,true,9
+1993,Acné,8.6,true,3
+1994,Poros Dilatados,7.7,true,14
+1995,Manchas,7.8,false,12
+1995,Poros Dilatados,8.8,false,10
+1996,Rojeces,6.2,false,7
+1996,Acné,5.8,false,4
+1997,Rojeces,6.1,true,3
+1998,Manchas,8.7,true,4
+1998,Envejecimiento,8.3,false,7
+1999,Manchas,8.6,false,13
+1999,Acné,5.5,false,4
+2000,Rojeces,7.9,false,13
+2000,Poros Dilatados,7.9,false,14
+2001,Manchas,7.1,false,7
+2001,Rojeces,6.3,true,7
+2002,Rojeces,8.9,false,15
+2002,Manchas,5.5,false,7
+2003,Rojeces,8.1,false,12
+2003,Poros Dilatados,5.9,false,11
+2004,Envejecimiento,5.8,true,15
+2007,Manchas,6.1,false,16
+2007,Deshidratación,6.3,true,16
+2009,Poros Dilatados,7.3,false,15
+2009,Rojeces,9.0,false,12
+2010,Poros Dilatados,8.6,true,3
+2011,Rojeces,5.5,true,10
+2011,Poros Dilatados,5.9,false,15
+2012,Deshidratación,6.7,false,9
+2012,Poros Dilatados,6.6,false,2
+2013,Rojeces,7.8,false,5
+2014,Ojeras,6.0,false,11
+2014,Envejecimiento,5.9,false,14
+2015,Rojeces,8.7,false,7
+2015,Ojeras,8.3,false,11
+2016,Manchas,7.6,true,4
+2017,Envejecimiento,9.0,true,8
+2018,Envejecimiento,7.5,true,14
+2019,Ojeras,5.6,false,12
+2019,Envejecimiento,5.9,true,15
+2020,Envejecimiento,8.4,false,12
+2021,Envejecimiento,8.2,false,7
+2021,Rojeces,7.7,true,11
+2023,Rojeces,7.8,false,3
+2024,Deshidratación,6.6,false,8
+2024,Ojeras,9.0,false,12
+2025,Acné,7.5,true,15
+2025,Poros Dilatados,6.8,true,7
+2026,Rojeces,8.6,false,5
+2027,Manchas,8.5,false,15
+2028,Envejecimiento,7.4,false,10
+2028,Poros Dilatados,7.3,false,8
+2030,Envejecimiento,8.2,false,10
+2030,Manchas,6.9,false,11
+2031,Manchas,7.4,true,14
+2031,Rojeces,6.0,true,6
+2032,Deshidratación,6.0,true,11
+2032,Envejecimiento,5.9,false,5
+2033,Envejecimiento,5.8,true,6
+2034,Deshidratación,7.8,true,4
+2035,Poros Dilatados,8.5,false,9
+2036,Manchas,6.5,true,15
+2037,Manchas,7.3,true,4
+2037,Envejecimiento,8.4,false,6
+2038,Acné,8.5,false,4
+2039,Ojeras,9.0,false,7
+2039,Poros Dilatados,7.2,false,16
+2040,Acné,8.3,false,15
+2041,Acné,7.5,false,3
+2042,Ojeras,7.9,false,4
+2042,Poros Dilatados,6.2,true,9
+2043,Manchas,6.6,true,13
+2043,Deshidratación,6.8,false,4
+2044,Manchas,8.8,true,9
+2044,Envejecimiento,7.0,true,16
+2045,Deshidratación,7.6,true,12
+2045,Rojeces,6.6,false,4
+2046,Envejecimiento,5.9,true,7
+2046,Deshidratación,7.8,true,2
+2047,Rojeces,7.6,true,5
+2048,Rojeces,6.7,false,10
+2048,Envejecimiento,6.3,false,11
+2049,Rojeces,8.8,false,13
+2050,Envejecimiento,8.0,false,16
+2050,Acné,8.5,false,3
+2052,Ojeras,7.4,false,8
+2052,Envejecimiento,8.9,false,12
+2053,Manchas,6.5,false,10
+2054,Manchas,9.0,false,5
+2054,Deshidratación,7.6,false,8
+2055,Acné,7.1,false,10
+2055,Rojeces,7.4,false,4
+2056,Poros Dilatados,6.3,false,2
+2057,Envejecimiento,7.3,true,15
+2058,Envejecimiento,7.1,false,8
+2058,Acné,7.5,true,15
+2060,Acné,6.9,true,15
+2061,Acné,8.9,true,5
+2061,Poros Dilatados,6.1,true,8
+2062,Acné,6.5,false,6
+2063,Ojeras,6.9,true,3
+2064,Envejecimiento,7.6,false,6
+2065,Envejecimiento,6.7,false,13
+2066,Envejecimiento,5.9,false,5
+2066,Poros Dilatados,8.4,false,3
+2067,Ojeras,6.6,false,14
+2067,Acné,6.0,false,10
+2068,Ojeras,5.6,false,14
+2069,Deshidratación,7.5,false,11
+2070,Poros Dilatados,8.5,false,7
+2070,Envejecimiento,6.5,false,2
+2071,Poros Dilatados,9.0,true,13
+2072,Rojeces,8.7,true,8
+2073,Envejecimiento,6.1,true,10
+2073,Poros Dilatados,7.6,true,15
+2074,Rojeces,9.0,false,3
+2074,Manchas,7.5,true,6
+2075,Acné,7.2,false,7
+2076,Envejecimiento,9.0,false,14
+2076,Deshidratación,8.4,false,15
+2077,Acné,6.4,false,13
+2077,Rojeces,6.7,true,15
+2078,Poros Dilatados,6.1,true,9
+2078,Rojeces,7.9,true,15
+2079,Acné,6.4,true,7
+2079,Deshidratación,8.9,true,2
+2080,Ojeras,8.0,true,15
+2081,Poros Dilatados,8.3,true,4
+2082,Poros Dilatados,8.4,false,5
+2082,Deshidratación,8.8,false,3
+2083,Deshidratación,7.1,true,2
+2083,Envejecimiento,5.5,false,11
+2084,Rojeces,6.9,false,5
+2084,Deshidratación,7.3,false,16
+2085,Rojeces,6.2,false,11
+2085,Deshidratación,7.7,false,2
+2086,Envejecimiento,8.0,true,11
+2087,Envejecimiento,8.7,false,5
+2087,Manchas,8.3,true,3
+2088,Acné,6.4,true,9
+2089,Deshidratación,6.6,false,2
+2090,Deshidratación,7.3,false,9
+2091,Manchas,5.8,false,9
+2091,Rojeces,8.5,false,8
+2092,Deshidratación,5.8,false,15
+2093,Deshidratación,8.9,false,11
+2093,Poros Dilatados,8.5,false,8
+2094,Acné,7.2,true,11
+2095,Rojeces,7.4,true,5
+2095,Manchas,8.3,false,8
+2096,Acné,7.2,true,5
+2096,Rojeces,8.5,false,8
+2097,Acné,5.9,true,5
+2097,Rojeces,5.6,true,3
+2098,Deshidratación,7.6,true,3
+2099,Acné,6.0,false,7
+2099,Poros Dilatados,6.8,false,9
+2100,Deshidratación,8.8,false,15
+2101,Deshidratación,8.9,false,14
+2102,Manchas,5.9,true,8
+2103,Poros Dilatados,7.0,false,9
+2104,Manchas,5.5,true,6
+2105,Envejecimiento,7.1,false,9
+2105,Rojeces,7.3,true,14
+2106,Poros Dilatados,6.0,true,14
+2106,Acné,7.0,true,11
+2107,Manchas,6.4,false,14
+2108,Poros Dilatados,6.0,false,15
+2109,Rojeces,8.6,false,5
+2109,Poros Dilatados,8.4,true,9
+2110,Acné,7.5,false,6
+2110,Rojeces,7.4,false,15
+2111,Ojeras,8.2,false,13
+2112,Acné,8.4,true,16
+2112,Ojeras,8.9,false,8
+2114,Poros Dilatados,7.0,false,6
+2116,Manchas,9.0,false,9
+2116,Poros Dilatados,8.7,false,13
+2117,Poros Dilatados,8.8,false,3
+2118,Manchas,6.6,false,2
+2119,Manchas,7.9,false,5
+2120,Deshidratación,8.4,true,7
+2120,Envejecimiento,5.5,false,6
+2121,Deshidratación,6.7,true,15
+2122,Deshidratación,5.8,true,8
+2123,Manchas,7.0,false,3
+2124,Poros Dilatados,8.2,false,12
+2148,Manchas,5.6,false,6
+2148,Acné,8.5,false,16
+2149,Deshidratación,7.1,true,13
+2149,Ojeras,7.4,false,15
+2150,Acné,7.6,true,15
+2151,Ojeras,6.8,true,5
+2151,Manchas,6.9,false,9
+2152,Acné,6.7,true,4
+2152,Envejecimiento,6.1,false,10
+2153,Manchas,7.6,false,14
+2154,Deshidratación,8.6,false,11
+2155,Ojeras,5.5,true,9
+2155,Poros Dilatados,5.9,true,13
+2156,Manchas,7.4,false,10
+2156,Acné,9.0,false,11
+2157,Acné,8.2,false,4
+2158,Acné,6.3,false,13
+2158,Rojeces,7.4,false,13
+2159,Envejecimiento,7.9,true,3
+2160,Envejecimiento,6.3,true,14
+2160,Rojeces,7.1,false,7
+2161,Manchas,6.7,false,11
+2162,Envejecimiento,6.0,true,15
+2163,Ojeras,8.7,false,9
+2164,Rojeces,8.5,true,7
+2164,Poros Dilatados,8.6,false,2
+2165,Envejecimiento,7.2,false,9
+2165,Ojeras,8.3,true,13
+2166,Manchas,8.4,false,9
+2167,Rojeces,8.7,false,4
+2167,Acné,6.0,false,7
+2168,Deshidratación,8.9,false,9
+2168,Acné,7.7,true,11
+2169,Acné,8.2,false,6
+2174,Acné,5.8,false,11
+2174,Rojeces,5.6,false,3
+2175,Acné,7.1,false,10
+2176,Envejecimiento,6.2,false,16
+2176,Deshidratación,5.6,false,4
+2177,Poros Dilatados,6.8,false,7
+2177,Ojeras,7.8,true,2
+2180,Poros Dilatados,8.4,false,11
+2180,Rojeces,7.1,true,16
+2184,Ojeras,5.7,false,3
+2185,Ojeras,6.6,false,6
+2186,Poros Dilatados,8.0,true,14
+2187,Ojeras,7.6,false,6
+2188,Acné,8.1,false,10
+2189,Envejecimiento,8.8,true,5
+2194,Poros Dilatados,8.4,false,2
+2197,Manchas,7.4,true,13
+2198,Acné,6.2,false,11
+2198,Envejecimiento,8.1,true,4
+2199,Rojeces,6.3,false,5
+2200,Ojeras,7.6,false,5
+2315,Deshidratación,6.8,false,3
+2316,Ojeras,5.8,false,12
+2316,Manchas,8.3,false,6
+2317,Manchas,7.3,false,14
+2317,Rojeces,5.9,false,7
+2318,Manchas,7.2,false,14
+2318,Ojeras,5.5,false,9
+2319,Rojeces,5.6,false,4
+2319,Poros Dilatados,5.9,true,11
+2320,Envejecimiento,8.6,false,5
+2320,Ojeras,7.6,false,5
+2321,Manchas,7.0,false,12
+2321,Acné,8.4,true,8
+2324,Acné,8.7,true,14
+2328,Deshidratación,8.8,false,15
+2330,Rojeces,7.9,false,12
+2333,Poros Dilatados,8.7,false,11
+2334,Rojeces,7.4,false,2
+2334,Poros Dilatados,7.1,true,2
+2336,Rojeces,6.6,false,8
+2337,Envejecimiento,7.1,false,9
+2337,Acné,8.5,false,8
+2338,Rojeces,7.6,false,13
+2338,Manchas,8.7,true,13
+2339,Ojeras,6.3,false,2
+2339,Manchas,7.4,false,9
+2340,Ojeras,5.9,true,15
+2341,Rojeces,6.7,true,15
+2342,Deshidratación,6.4,true,11
+2343,Poros Dilatados,8.4,false,13
+2343,Rojeces,5.9,false,14
+2344,Acné,7.4,false,4
+2344,Deshidratación,8.0,true,10
+2345,Rojeces,6.7,false,11
+2345,Acné,6.5,false,16
+2346,Envejecimiento,7.0,false,2
+2346,Acné,6.1,false,14
+2347,Rojeces,9.0,true,16
+2349,Envejecimiento,5.6,true,5
+2349,Deshidratación,7.5,false,14
+2350,Acné,7.0,false,16
+2350,Manchas,8.0,true,11
+2352,Manchas,8.6,true,14
+2353,Ojeras,6.4,false,3
+2353,Deshidratación,6.5,true,8
+2354,Deshidratación,6.8,false,14
+2354,Ojeras,5.9,false,15
+2355,Envejecimiento,6.0,false,4
+2355,Ojeras,5.8,true,6
+2356,Envejecimiento,7.5,false,7
+2357,Poros Dilatados,8.9,true,7
+2358,Acné,6.7,false,13
+2358,Poros Dilatados,8.0,false,6
+2359,Poros Dilatados,8.2,false,11
+2359,Ojeras,7.3,false,13
+2374,Deshidratación,6.3,false,8
+2375,Deshidratación,7.3,true,2
+2375,Poros Dilatados,7.8,false,13
+2376,Acné,5.9,true,10
+2376,Poros Dilatados,7.5,false,16
+2377,Ojeras,6.4,false,9
+2378,Acné,6.0,false,3
+2378,Manchas,8.8,true,6
+2379,Rojeces,7.1,false,5
+2379,Poros Dilatados,6.6,false,2
+2380,Envejecimiento,5.9,false,3
+2381,Rojeces,6.8,true,14
+2381,Poros Dilatados,7.5,true,14
+2382,Poros Dilatados,6.5,true,6
+2382,Rojeces,8.9,false,8
+2383,Acné,7.4,false,11
+2383,Deshidratación,8.5,false,11
+2384,Rojeces,6.3,false,11
+2385,Ojeras,7.6,false,4
+2385,Manchas,8.4,true,14
+2386,Manchas,8.2,true,10
+2386,Deshidratación,8.7,false,14
+2387,Envejecimiento,8.5,true,2
+2388,Ojeras,6.0,false,8
+2389,Envejecimiento,7.9,false,14
+2390,Manchas,7.7,true,4
+2390,Poros Dilatados,8.7,false,12
+2391,Acné,6.3,false,7
+2391,Ojeras,8.3,true,10
+2392,Manchas,8.0,true,11
+2393,Acné,6.8,false,6
+2394,Poros Dilatados,6.0,false,8
+2395,Deshidratación,6.3,false,13
+2396,Poros Dilatados,8.9,false,15
+2396,Manchas,7.3,false,13
+2397,Deshidratación,6.9,false,11
+2397,Poros Dilatados,5.9,false,13
+2398,Poros Dilatados,7.3,false,9
+2399,Acné,7.9,true,5
+2399,Rojeces,5.5,false,7
+2400,Poros Dilatados,8.4,false,9
+2400,Acné,8.2,true,15
+2401,Poros Dilatados,6.3,false,12
+2402,Ojeras,7.4,true,12
+2402,Manchas,6.9,true,9
+2403,Acné,8.4,true,13
+2404,Rojeces,6.0,false,12
+2404,Poros Dilatados,8.2,true,4
+2405,Acné,6.2,false,15
+2405,Rojeces,6.3,false,13
+2406,Ojeras,6.9,true,7
+2406,Deshidratación,8.7,true,3
+2407,Deshidratación,6.6,false,13
+2407,Envejecimiento,6.9,false,2
+2408,Poros Dilatados,8.4,false,2
+2409,Envejecimiento,7.6,true,12
+2409,Rojeces,8.4,false,3
+2411,Poros Dilatados,8.4,true,14
+2412,Rojeces,8.0,false,3
+2414,Acné,6.0,false,7
+2415,Ojeras,7.8,true,9
+2416,Deshidratación,6.4,true,13
+2416,Acné,8.7,false,9
+2417,Deshidratación,8.7,false,12
+2417,Acné,6.7,false,11
+2418,Acné,8.8,false,12
+2418,Poros Dilatados,5.6,false,3
+2506,Ojeras,5.9,false,16
+2506,Rojeces,6.1,false,2
+2507,Rojeces,6.0,true,9
+2507,Ojeras,8.9,false,3
+2508,Rojeces,6.3,true,8
+2508,Poros Dilatados,8.7,false,9
+2509,Acné,8.3,false,3
+2509,Poros Dilatados,7.8,false,13
+2510,Rojeces,6.4,true,15
+2510,Poros Dilatados,6.5,true,16
+2511,Acné,7.4,false,9
+2515,Poros Dilatados,7.4,false,4
+2516,Manchas,7.5,false,4
+2517,Manchas,5.6,false,11
+2517,Rojeces,6.1,false,12
+2518,Acné,8.3,true,5
+2518,Envejecimiento,8.3,true,9
+2519,Ojeras,8.8,false,12
+2520,Poros Dilatados,7.3,true,14
+2522,Deshidratación,7.1,true,13
+2523,Ojeras,8.0,true,15
+2523,Envejecimiento,6.7,false,13
+2524,Envejecimiento,6.3,false,16
+2526,Manchas,6.4,true,3
+2528,Envejecimiento,6.1,false,16
+2529,Rojeces,6.1,false,8
+2529,Acné,8.2,false,11
+2530,Manchas,5.7,true,5
+2530,Ojeras,6.4,true,16
+2531,Rojeces,6.7,false,2
+2531,Deshidratación,8.0,true,4
+2532,Ojeras,7.7,true,11
+2533,Manchas,6.7,false,5
+2533,Rojeces,6.0,false,10
+2534,Manchas,5.9,false,12
+2534,Rojeces,5.7,true,5
+2535,Poros Dilatados,9.0,false,5
+2535,Rojeces,6.6,false,16
+2537,Envejecimiento,6.3,false,5
+2538,Acné,7.0,false,11
+2541,Manchas,7.7,true,16
+2541,Poros Dilatados,7.7,false,5
+2542,Rojeces,8.5,true,8
+2542,Poros Dilatados,6.4,false,4
+2543,Acné,6.6,false,4
+2543,Poros Dilatados,8.7,false,11
+2545,Manchas,5.8,true,12
+2546,Rojeces,7.7,false,8
+2546,Envejecimiento,6.9,true,6
+2547,Acné,7.8,true,10
+2549,Acné,6.6,false,12
+2550,Envejecimiento,7.4,false,10
+2550,Deshidratación,5.6,true,2
+2551,Ojeras,6.1,false,4
+2552,Manchas,5.8,false,7
+2552,Rojeces,8.0,false,11
+2554,Envejecimiento,6.4,true,14
+2555,Rojeces,7.2,true,2
+2555,Envejecimiento,6.1,false,6
+2556,Deshidratación,6.4,true,16
+2557,Poros Dilatados,7.6,true,2
+2557,Deshidratación,6.2,false,16
+2559,Ojeras,6.3,false,14
+2559,Deshidratación,8.0,true,16
+2561,Deshidratación,8.7,true,9
+2561,Envejecimiento,6.6,false,2
+2562,Manchas,8.2,true,2
+2564,Poros Dilatados,8.8,false,12
+2564,Deshidratación,7.2,true,12
+2565,Poros Dilatados,6.2,false,10
+2565,Rojeces,8.1,true,7
+2566,Envejecimiento,7.7,true,14
+2566,Deshidratación,7.8,true,8
+2567,Envejecimiento,8.7,false,15
+2568,Deshidratación,7.0,false,7
+2568,Manchas,5.9,false,4
+2570,Ojeras,8.4,false,10
+2570,Poros Dilatados,7.1,true,9
+2571,Rojeces,6.5,false,8
+2571,Deshidratación,8.4,false,3
+2572,Poros Dilatados,7.1,true,10
+2573,Acné,8.0,false,4
+2650,Acné,7.7,true,10
+2651,Acné,8.3,false,12
+2651,Ojeras,6.8,false,2
+2652,Deshidratación,8.2,false,12
+2652,Envejecimiento,6.7,false,9
+2653,Deshidratación,6.2,true,7
+2654,Acné,8.1,false,6
+2654,Deshidratación,8.6,true,5
+2655,Deshidratación,6.3,false,11
+2655,Rojeces,8.5,true,14
+2657,Manchas,6.7,false,3
+2658,Rojeces,5.9,false,9
+2659,Acné,6.6,true,12
+2659,Poros Dilatados,7.4,false,16
+2660,Rojeces,5.7,false,6
+2660,Acné,5.6,true,16
+2661,Manchas,5.8,true,13
+2662,Deshidratación,5.9,true,4
+2662,Ojeras,6.7,false,4
+2663,Envejecimiento,6.4,true,5
+2664,Poros Dilatados,6.7,true,2
+2664,Rojeces,7.5,false,10
+2665,Ojeras,6.8,false,8
+2666,Rojeces,6.9,true,9
+2667,Rojeces,8.3,true,6
+2667,Poros Dilatados,5.8,true,3
+2668,Deshidratación,7.6,true,4
+2670,Deshidratación,8.6,true,14
+2670,Envejecimiento,7.2,false,15
+2671,Acné,6.3,false,8
+2671,Rojeces,5.9,true,4
+2672,Deshidratación,5.7,false,6
+2673,Deshidratación,6.2,true,7
+2674,Deshidratación,7.4,false,6
+2675,Rojeces,6.5,false,12
+2675,Ojeras,8.2,false,6
+2676,Envejecimiento,7.8,true,3
+2677,Acné,6.8,false,3
+2677,Poros Dilatados,6.7,false,11
+2678,Ojeras,6.1,true,6
+2678,Deshidratación,7.7,false,6
+2679,Manchas,5.7,false,4
+2683,Deshidratación,8.6,true,13
+2686,Manchas,6.9,true,8
+2687,Envejecimiento,8.0,false,12
+2689,Ojeras,8.3,false,10
+2689,Deshidratación,7.0,false,7
+2690,Envejecimiento,7.8,true,11
+2692,Rojeces,8.0,true,4
+2693,Poros Dilatados,8.8,true,16
+2695,Ojeras,7.3,true,5
+2696,Poros Dilatados,8.3,false,8
+2696,Rojeces,7.2,false,14
+2699,Rojeces,6.7,true,15
+2699,Envejecimiento,8.9,true,7
+2700,Acné,5.6,false,6
+2700,Ojeras,6.3,false,12
+2702,Manchas,8.0,false,7
+2702,Rojeces,8.9,false,9
+2703,Acné,6.4,false,16
+2704,Poros Dilatados,5.7,false,7
+2705,Acné,5.8,true,8
+2705,Manchas,8.9,false,15
+2706,Envejecimiento,6.9,false,8
+2707,Deshidratación,5.6,false,8
+2707,Rojeces,6.3,true,10
+2708,Deshidratación,6.5,true,11
+2709,Rojeces,7.2,false,10
+2710,Deshidratación,7.0,false,7
+2711,Manchas,6.8,true,8
+2712,Ojeras,5.5,false,9
+2712,Acné,5.8,false,7
+2816,Poros Dilatados,5.9,false,8
+2817,Rojeces,7.8,false,8
+2819,Rojeces,6.5,false,6
+2820,Rojeces,7.1,true,6
+2820,Poros Dilatados,9.0,true,15
+2821,Poros Dilatados,6.2,false,2
+2821,Acné,6.4,false,12
+2822,Manchas,5.7,false,14
+2822,Poros Dilatados,8.6,false,5
+2823,Ojeras,8.7,false,5
+2823,Acné,8.2,false,10
+2824,Poros Dilatados,6.0,false,10
+2824,Acné,6.4,false,15
+2825,Deshidratación,7.6,true,15
+2825,Poros Dilatados,5.6,true,5
+2826,Rojeces,6.0,false,3
+2826,Manchas,7.8,false,10
+2827,Manchas,8.3,false,12
+2827,Ojeras,7.9,false,16
+2828,Envejecimiento,8.8,true,5
+2828,Deshidratación,8.1,true,13
+2829,Deshidratación,7.7,false,6
+2830,Acné,7.0,false,7
+2830,Poros Dilatados,7.5,false,15
+2831,Poros Dilatados,7.8,true,13
+2832,Acné,7.5,true,9
+2833,Acné,5.7,false,8
+2834,Poros Dilatados,5.6,true,2
+2834,Rojeces,7.2,true,11
+2835,Envejecimiento,7.2,true,14
+2835,Acné,6.6,false,3
+2836,Deshidratación,7.5,true,14
+2838,Deshidratación,8.2,false,15
+2839,Rojeces,7.4,true,5
+2839,Manchas,7.2,false,4
+2840,Poros Dilatados,7.6,true,6
+2841,Deshidratación,7.2,true,13
+2842,Manchas,7.9,false,3
+2842,Envejecimiento,6.6,false,5
+2843,Acné,5.9,false,4
+2844,Manchas,5.8,true,3
+2844,Ojeras,7.8,false,8
+2845,Deshidratación,7.0,true,4
+2846,Manchas,7.1,true,12
+2847,Acné,5.9,false,8
+2847,Manchas,8.1,true,16
+2848,Envejecimiento,8.7,false,13
+2849,Acné,6.0,false,12
+2849,Envejecimiento,6.9,false,2
+2850,Acné,6.2,false,2
+2850,Manchas,8.4,true,6
+2851,Acné,5.5,false,2
+2852,Deshidratación,7.1,false,12
+2853,Deshidratación,6.1,true,14
+2854,Manchas,8.7,false,14
+2854,Deshidratación,7.4,true,10
+2855,Rojeces,5.9,false,5
+2856,Poros Dilatados,6.0,false,12
+2856,Acné,5.9,false,3
+2857,Manchas,6.5,false,15
+2858,Poros Dilatados,6.1,false,7
+2861,Acné,7.0,false,11
+2861,Poros Dilatados,7.7,false,10
+2862,Rojeces,8.8,false,10
+2863,Ojeras,8.1,false,8
+2863,Envejecimiento,6.6,false,12
+2864,Acné,6.4,true,2
+2864,Manchas,5.5,false,5
+2865,Deshidratación,6.0,true,14
+2866,Rojeces,7.7,false,10
+2867,Poros Dilatados,7.9,false,8
+2868,Acné,7.5,false,8
+2869,Ojeras,7.7,true,2
+2870,Poros Dilatados,6.9,true,9
+2871,Envejecimiento,5.6,true,10
+2871,Deshidratación,8.0,false,16
+2873,Poros Dilatados,9.0,true,3
+2875,Envejecimiento,5.8,false,3
+2877,Ojeras,6.4,false,14
+2878,Poros Dilatados,6.0,true,15
+2879,Ojeras,7.2,false,11
+2880,Poros Dilatados,7.3,true,14
+2881,Poros Dilatados,6.1,false,11
+2881,Manchas,7.7,true,3
+2882,Rojeces,7.4,false,7
+2882,Poros Dilatados,6.2,true,12
+2883,Rojeces,5.6,true,12
+2883,Poros Dilatados,5.9,false,11
+2886,Poros Dilatados,7.6,true,4
+2887,Rojeces,7.7,false,14
+2887,Acné,5.7,true,9
+2891,Envejecimiento,5.8,false,5
+2891,Ojeras,8.1,true,10
+2927,Manchas,8.0,false,5
+2968,Ojeras,7.7,false,16
+2969,Rojeces,6.0,false,5
+2974,Rojeces,6.2,false,8
+2976,Poros Dilatados,7.5,false,11
+2985,Poros Dilatados,6.1,true,12
+2992,Ojeras,7.8,false,5
+2992,Envejecimiento,7.9,true,13
+2993,Ojeras,8.9,false,7
+2993,Deshidratación,6.3,true,12
+2994,Envejecimiento,6.3,true,5
+3003,Acné,6.7,true,7
+3003,Manchas,5.9,false,8
+3005,Manchas,6.9,false,13
+3006,Manchas,8.2,false,7
+3006,Acné,6.4,false,13
+3047,Poros Dilatados,6.5,true,5
+3047,Deshidratación,6.7,true,9
+3049,Envejecimiento,8.2,false,11
+3049,Poros Dilatados,7.9,false,12
+3050,Poros Dilatados,8.8,true,8
+3051,Acné,8.8,false,9
+3052,Acné,7.9,false,15
+3053,Deshidratación,6.6,true,7
+3053,Ojeras,6.2,false,10
+3055,Envejecimiento,7.6,true,12
+3056,Acné,7.7,true,10
+3057,Poros Dilatados,6.7,false,8
+3059,Poros Dilatados,7.6,false,3
+3060,Acné,6.2,false,5
+3061,Rojeces,6.3,true,16
+3062,Manchas,6.1,true,12
+3063,Poros Dilatados,9.0,true,8
+3063,Envejecimiento,7.0,true,12
+3064,Ojeras,8.4,true,12
+3065,Rojeces,8.5,true,4
+3065,Ojeras,7.3,true,15
+3066,Poros Dilatados,8.1,false,8
+3066,Acné,6.8,false,5
+3067,Deshidratación,8.4,true,3
+3067,Ojeras,6.4,false,11
+3068,Rojeces,6.0,false,16
+3069,Poros Dilatados,7.0,false,8
+3070,Ojeras,8.2,true,8
+3070,Deshidratación,7.4,false,3
+3071,Poros Dilatados,9.0,false,8
+3071,Manchas,7.9,false,14
+3073,Envejecimiento,5.8,false,8
+3073,Manchas,8.9,true,8
+3074,Rojeces,8.5,true,9
+3075,Deshidratación,8.2,false,8
+3075,Envejecimiento,7.8,false,16
+3076,Rojeces,8.2,false,3
+3077,Envejecimiento,6.4,false,7
+3077,Deshidratación,7.1,false,10
+3078,Acné,5.8,false,6
+3078,Envejecimiento,7.6,false,3
+3079,Manchas,7.9,false,6
+3167,Deshidratación,7.2,false,16
+3167,Rojeces,8.2,false,15
+3173,Ojeras,5.8,false,3
+3179,Envejecimiento,5.8,false,13
+3181,Rojeces,7.0,false,2
+3181,Poros Dilatados,5.6,false,6
+3182,Manchas,5.5,false,2
+3182,Ojeras,6.8,false,16
+3189,Envejecimiento,7.3,false,14
+3191,Rojeces,7.9,false,11
+3191,Envejecimiento,6.7,false,7
+3193,Poros Dilatados,7.8,true,4
+3194,Poros Dilatados,9.0,false,8
+3194,Envejecimiento,9.0,false,2
+3195,Ojeras,6.1,true,15
+3255,Rojeces,6.8,false,13
+3255,Acné,7.1,true,5
+3256,Envejecimiento,6.0,false,16
+3257,Rojeces,7.8,false,11
+3257,Ojeras,6.8,true,15
+3258,Deshidratación,7.2,false,7
+3258,Poros Dilatados,5.9,false,6
+3260,Deshidratación,6.0,false,16
+3260,Ojeras,5.7,false,12
+3261,Acné,6.1,false,2
+3261,Manchas,5.9,false,11
+3263,Deshidratación,6.9,true,12
+3263,Acné,8.4,false,3
+3264,Envejecimiento,7.1,false,9
+3266,Deshidratación,6.4,false,5
+3267,Manchas,8.3,false,8
+3268,Rojeces,8.1,true,5
+3269,Rojeces,6.8,false,12
+3269,Envejecimiento,8.6,true,3
+3271,Deshidratación,8.7,false,2
+3272,Manchas,7.8,false,3
+3273,Manchas,6.3,true,9
+3273,Rojeces,6.8,true,15
+3274,Manchas,7.6,false,7
+3275,Rojeces,8.4,true,9
+3275,Deshidratación,7.7,true,14
+3276,Deshidratación,8.3,false,15
+3276,Ojeras,5.7,true,2
+3277,Deshidratación,6.8,false,3
+3278,Rojeces,5.5,false,9
+3278,Manchas,8.2,true,13
+3279,Deshidratación,7.1,false,3
+3280,Ojeras,6.0,false,2
+3280,Acné,7.5,true,14
+3281,Manchas,7.7,false,4
+3281,Deshidratación,8.5,false,5
+3282,Acné,8.1,false,16
+3358,Envejecimiento,8.2,false,9
+3363,Envejecimiento,8.1,true,14
+3363,Ojeras,8.3,false,16
+3424,Poros Dilatados,5.8,false,8
+3425,Ojeras,7.5,false,4
+3426,Poros Dilatados,8.5,false,12
+3426,Envejecimiento,7.6,false,11
+3427,Poros Dilatados,7.1,true,2
+3427,Acné,6.8,true,16
+3428,Rojeces,8.1,false,9
+3428,Ojeras,8.1,false,5
+3429,Acné,7.7,false,6
+3429,Envejecimiento,8.4,false,4
+3430,Rojeces,8.8,false,9
+3430,Manchas,8.6,false,15
+3432,Rojeces,6.8,false,3
+3432,Deshidratación,5.5,false,9
+3433,Poros Dilatados,6.5,true,2
+3434,Envejecimiento,5.6,false,9
+3434,Manchas,5.8,false,4
+3435,Deshidratación,6.5,false,15
+3435,Manchas,8.7,true,9
+3436,Poros Dilatados,7.8,false,5
+3437,Poros Dilatados,7.0,false,8
+3437,Acné,6.4,false,4
+3438,Deshidratación,8.6,false,3
+3439,Acné,7.0,true,2
+3439,Envejecimiento,6.1,false,6
+3440,Deshidratación,8.8,false,4
+3440,Rojeces,8.7,false,7
+3441,Ojeras,8.1,false,6
+3444,Envejecimiento,8.2,false,5
+3444,Acné,6.7,false,14
+3447,Poros Dilatados,7.6,true,8
+3447,Envejecimiento,8.0,true,13
+3450,Envejecimiento,6.8,true,9
+3450,Ojeras,6.7,false,12
+3454,Rojeces,8.1,false,3
+3454,Poros Dilatados,6.4,false,8
+3455,Manchas,5.9,false,5
+3455,Rojeces,7.3,false,15
+3460,Deshidratación,6.0,false,13
+3460,Acné,7.6,true,12
+3461,Rojeces,7.0,true,5
+3462,Poros Dilatados,7.0,true,8
+3464,Rojeces,6.9,false,14
+3464,Poros Dilatados,5.6,false,8
+3466,Poros Dilatados,9.0,false,16
+3467,Manchas,5.6,true,2
+3468,Manchas,8.4,true,11
+3473,Poros Dilatados,7.3,false,15
+3473,Rojeces,6.1,false,8
+3475,Acné,5.8,true,7
+3479,Acné,8.5,true,6
+3479,Ojeras,8.3,false,9
+3480,Poros Dilatados,6.1,false,12
+3480,Manchas,6.4,true,9
+3483,Rojeces,6.2,true,12
+3485,Manchas,5.7,false,8
+3485,Rojeces,7.8,false,9
+3486,Deshidratación,8.9,false,15
+3487,Envejecimiento,5.8,false,7
+3487,Deshidratación,8.5,true,11
+3488,Rojeces,8.1,false,9
+3488,Manchas,6.7,false,12
+3489,Rojeces,8.2,false,15
+3489,Poros Dilatados,6.8,false,2
+3490,Envejecimiento,7.4,true,11
+3491,Rojeces,7.2,false,11
+3492,Acné,8.7,true,16
+3493,Deshidratación,8.8,true,6
+3493,Manchas,8.1,false,15
+3494,Ojeras,7.8,false,9
+3494,Envejecimiento,6.5,true,14
+3496,Envejecimiento,7.4,true,13
+3497,Envejecimiento,7.2,false,9
+3499,Poros Dilatados,6.6,true,11
+3499,Manchas,6.1,false,7
+3500,Acné,7.0,true,7
+3500,Rojeces,7.2,false,13
+3501,Rojeces,8.9,false,7
+3501,Acné,8.0,false,2
+3502,Manchas,5.8,true,12
+3502,Ojeras,6.7,false,3
+3503,Acné,6.2,false,2
+3503,Deshidratación,5.6,false,12
+3504,Deshidratación,9.0,false,10
+3505,Manchas,7.5,false,5
+3506,Poros Dilatados,8.0,false,4
+3506,Envejecimiento,6.2,true,16
+3507,Acné,6.2,true,7
+3511,Poros Dilatados,8.1,true,10
+3511,Rojeces,7.4,false,13
+3512,Deshidratación,8.0,false,16
+3513,Deshidratación,8.3,true,4
+3514,Manchas,7.3,true,8
+3515,Rojeces,8.4,false,3
+3516,Acné,8.1,true,8
+3517,Manchas,7.8,false,5
+3517,Rojeces,6.9,true,13
+3518,Ojeras,6.2,true,15
+3521,Acné,5.9,true,15
+3524,Envejecimiento,7.1,false,11
+3526,Ojeras,7.3,true,2
+3526,Rojeces,6.8,true,11
+3527,Rojeces,7.7,false,7
+3527,Acné,8.8,false,7
+3529,Envejecimiento,5.9,false,9
+3531,Rojeces,6.2,true,11
+3531,Acné,7.0,true,4
+3633,Envejecimiento,7.9,true,15
+3633,Poros Dilatados,7.4,true,8
+3634,Ojeras,6.0,false,11
+3636,Deshidratación,8.2,true,10
+3637,Acné,8.0,true,5
+3638,Poros Dilatados,8.7,false,7
+3638,Envejecimiento,6.8,true,6
+3640,Poros Dilatados,8.0,true,7
+3640,Rojeces,5.9,true,14
+3641,Rojeces,8.2,true,16
+3642,Ojeras,8.3,false,16
+3642,Deshidratación,7.6,false,10
+3643,Ojeras,6.6,false,14
+3644,Rojeces,8.0,true,10
+3647,Manchas,9.0,false,4
+3648,Rojeces,7.2,false,16
+3648,Manchas,7.4,false,3
+3652,Acné,5.6,true,9
+3652,Deshidratación,6.8,true,15
+3754,Manchas,7.1,false,5
+3755,Rojeces,8.4,false,11
+3756,Acné,6.2,false,16
+3757,Poros Dilatados,8.6,false,15
+3757,Rojeces,6.8,true,5
+3758,Envejecimiento,7.3,true,16
+3758,Deshidratación,7.9,false,8
+3759,Envejecimiento,8.9,true,4
+3759,Deshidratación,7.4,false,5
+3760,Ojeras,8.7,false,3
+3760,Rojeces,5.9,true,8
+3761,Acné,7.0,true,11
+3762,Envejecimiento,8.0,true,2
+3763,Manchas,8.5,false,11
+3763,Deshidratación,8.4,false,8
+3764,Acné,7.2,false,11
+3765,Manchas,7.9,false,14
+3765,Ojeras,6.5,true,7
+3766,Rojeces,8.0,false,4
+3767,Acné,7.0,false,16
+3767,Manchas,6.0,true,4
+3768,Poros Dilatados,5.8,false,9
+3769,Ojeras,8.7,true,15
+3769,Acné,7.2,true,4
+3770,Poros Dilatados,7.9,true,14
+3770,Acné,7.7,true,5
+3771,Ojeras,8.1,false,15
+3772,Rojeces,5.6,true,11
+3772,Poros Dilatados,8.3,false,12
+3773,Deshidratación,5.8,false,13
+3774,Acné,8.0,false,3
+3774,Ojeras,6.2,false,13
+3775,Poros Dilatados,8.7,false,8
+3775,Envejecimiento,5.5,false,6
+3776,Manchas,6.0,false,2
+3776,Envejecimiento,8.5,false,4
+3777,Manchas,8.8,true,13
+3778,Envejecimiento,7.1,true,10
+3779,Manchas,6.5,true,3
+3780,Deshidratación,7.1,false,11
+3780,Poros Dilatados,7.3,false,7
+3781,Ojeras,8.6,false,12
+3782,Deshidratación,5.6,true,15
+3783,Rojeces,5.9,false,13
+3784,Manchas,6.8,true,10
+3784,Deshidratación,7.1,true,2
+3785,Deshidratación,5.9,false,5
+3785,Ojeras,5.9,false,14
+3786,Ojeras,5.8,false,14
+3786,Acné,8.2,false,15
+3787,Acné,8.1,true,6
+3787,Ojeras,6.9,false,8
+3788,Poros Dilatados,7.8,false,12
+3789,Rojeces,8.3,false,6
+3789,Deshidratación,7.2,false,16
+3790,Envejecimiento,6.3,true,5
+3790,Ojeras,5.8,false,12
+3792,Deshidratación,8.4,false,2
+3792,Ojeras,7.2,false,14
+3793,Rojeces,5.6,false,7
+3794,Acné,7.9,false,10
+3794,Manchas,7.7,false,16
+3795,Envejecimiento,7.4,false,11
+3795,Ojeras,5.9,false,13
+3796,Acné,6.7,false,4
+3797,Manchas,9.0,true,9
+3933,Envejecimiento,8.2,false,2
+3934,Rojeces,6.8,false,9
+3935,Deshidratación,7.7,false,8
+3935,Envejecimiento,6.0,false,3
+3936,Acné,8.5,false,9
+3936,Manchas,6.6,true,15
+3937,Envejecimiento,6.2,true,8
+3937,Ojeras,8.1,false,14
+3938,Poros Dilatados,6.0,false,6
+3938,Envejecimiento,8.3,true,8
+3939,Manchas,8.0,true,11
+3940,Acné,7.3,false,12
+3940,Rojeces,7.5,true,8
+3941,Manchas,8.1,false,16
+3941,Rojeces,8.2,true,12
+3943,Rojeces,5.9,true,15
+3944,Rojeces,7.8,false,8
+3945,Envejecimiento,8.0,true,14
+3945,Deshidratación,8.0,true,10
+3946,Deshidratación,6.3,true,2
+3947,Manchas,7.4,false,4
+3947,Rojeces,6.3,false,10
+3948,Envejecimiento,8.4,false,15
+3952,Acné,6.1,false,8
+3953,Acné,6.2,false,12
+3953,Manchas,5.9,false,7
+3954,Rojeces,7.9,false,13
+3954,Manchas,7.5,false,9
+3955,Manchas,7.7,false,7
+3956,Acné,6.6,true,7
+3957,Poros Dilatados,7.4,false,2
+3959,Ojeras,7.9,true,10
+3959,Rojeces,8.1,false,8
+3960,Acné,6.4,true,16
+3961,Manchas,6.4,true,3
+3962,Poros Dilatados,5.8,false,6
+3962,Manchas,8.4,false,13
+3963,Rojeces,6.5,false,9
+3963,Ojeras,6.9,false,13
+3964,Rojeces,6.0,true,4
+3964,Poros Dilatados,6.7,false,8
+3965,Ojeras,7.8,true,6
+3965,Acné,7.8,true,14
+3966,Acné,8.8,false,9
+3966,Rojeces,8.5,false,11
+3967,Acné,5.8,true,3
+3968,Poros Dilatados,8.2,false,11
+3968,Manchas,9.0,false,5
+3969,Envejecimiento,6.3,false,12
+3970,Poros Dilatados,6.2,true,5
+3970,Rojeces,6.9,true,15
+3971,Deshidratación,7.0,false,3
+3973,Rojeces,8.1,false,2
+3974,Acné,6.5,false,4
+3974,Deshidratación,6.1,false,3
+3975,Deshidratación,7.6,true,16
+3975,Rojeces,7.1,false,7
+3976,Acné,8.1,false,14
+3976,Rojeces,5.7,true,12
+3977,Acné,7.0,false,2
+3979,Ojeras,7.0,false,16
+3979,Acné,8.1,false,14
+3980,Acné,5.6,false,7
+3980,Envejecimiento,7.9,false,12
+3981,Manchas,7.4,false,16
+3982,Rojeces,8.2,false,9
+3983,Rojeces,7.6,false,8
+3983,Poros Dilatados,6.4,false,14
+3984,Acné,7.0,false,5
+3984,Poros Dilatados,7.3,false,10
+3985,Acné,6.7,false,2
+3985,Deshidratación,8.9,true,8
+3987,Acné,7.1,false,16
+3988,Acné,8.7,false,13
+3988,Rojeces,6.2,false,5
+3989,Envejecimiento,6.1,false,12
+3990,Ojeras,7.1,false,14
+3990,Envejecimiento,6.8,false,6
+3991,Ojeras,7.9,true,4
+3991,Manchas,7.5,false,6
+3992,Rojeces,7.3,false,9
+3992,Poros Dilatados,7.3,false,5
+3993,Ojeras,7.4,true,13
+3993,Acné,7.5,false,16
+3994,Acné,8.7,false,5
+3994,Poros Dilatados,5.6,true,6
+3996,Rojeces,5.8,true,8
+3997,Manchas,8.4,true,10
+3997,Poros Dilatados,6.8,true,12
+3998,Rojeces,7.3,false,15
+3999,Poros Dilatados,7.3,true,9
+4000,Envejecimiento,6.0,true,11
+4001,Deshidratación,8.5,false,8
+4002,Envejecimiento,6.3,false,12
+4002,Acné,7.4,false,15
+4003,Ojeras,5.6,true,2
+4003,Acné,6.3,true,16
+4083,Deshidratación,8.2,false,6
+4083,Envejecimiento,8.5,false,4
+4085,Ojeras,6.3,true,5
+4085,Manchas,6.3,true,9
+4133,Rojeces,9.0,false,6
+4133,Manchas,7.7,false,12
+4140,Rojeces,7.0,true,7
+4141,Ojeras,6.1,false,6
+4141,Deshidratación,7.9,true,2
+4142,Envejecimiento,7.4,true,4
+4142,Poros Dilatados,6.0,false,13
+4146,Rojeces,6.5,false,2
+4147,Poros Dilatados,8.9,true,12
+4148,Ojeras,7.6,false,8
+4149,Rojeces,8.0,false,16
+4150,Manchas,8.2,false,8
+4150,Envejecimiento,8.7,false,3
+4151,Poros Dilatados,7.3,false,11
+4152,Envejecimiento,5.7,false,5
+4153,Deshidratación,8.3,true,15
+4154,Poros Dilatados,5.8,false,4
+4154,Ojeras,8.5,false,9
+4155,Manchas,5.7,false,13
+4155,Envejecimiento,6.9,false,8
+4156,Deshidratación,7.1,true,12
+4157,Rojeces,5.9,false,11
+4158,Deshidratación,8.5,true,7
+4159,Ojeras,7.3,false,14
+4159,Rojeces,5.9,true,11
+4160,Manchas,6.5,true,3
+4161,Poros Dilatados,6.6,true,11
+4161,Envejecimiento,8.3,false,15
+4162,Poros Dilatados,7.7,false,9
+4164,Deshidratación,8.6,true,15
+4166,Rojeces,7.3,false,14
+4166,Acné,6.8,true,8
+4167,Acné,5.9,true,7
+4167,Rojeces,6.8,false,11
+4168,Acné,6.6,true,14
+4170,Deshidratación,8.1,false,9
+4171,Poros Dilatados,6.9,true,3
+4171,Rojeces,6.6,true,6
+4172,Poros Dilatados,7.5,false,9
+4172,Manchas,6.6,false,16
+4173,Envejecimiento,8.9,false,4
+4173,Rojeces,5.6,false,5
+4174,Acné,7.0,true,2
+4175,Poros Dilatados,9.0,false,8
+4175,Acné,7.6,false,10
+4176,Deshidratación,6.6,true,2
+4177,Deshidratación,5.6,true,6
+4177,Envejecimiento,7.9,false,10
+4178,Poros Dilatados,6.7,true,8
+4178,Manchas,6.9,true,14
+4179,Ojeras,8.7,false,14
+4181,Ojeras,8.6,false,2
+4183,Deshidratación,8.2,true,11
+4187,Envejecimiento,6.0,false,13
+4187,Ojeras,8.7,true,13
+4189,Poros Dilatados,8.3,false,13
+4190,Manchas,6.5,false,3
+4190,Rojeces,7.7,false,9
+4195,Acné,5.6,false,13
+4199,Ojeras,8.5,true,8
+4199,Rojeces,7.7,false,13
+4200,Envejecimiento,8.1,false,4
+4200,Ojeras,5.8,true,11
+4203,Rojeces,7.3,false,3
+4203,Acné,8.8,false,16
+4207,Ojeras,7.9,false,4
+4208,Rojeces,8.9,true,8
+4208,Ojeras,8.1,true,8
+4212,Acné,5.8,false,11
+4212,Manchas,7.2,false,5
+4217,Acné,8.6,true,4
+4219,Acné,8.6,false,6
+4219,Deshidratación,6.8,false,4
+4220,Ojeras,5.8,false,5
+4220,Envejecimiento,7.9,false,9
+4229,Acné,8.6,false,5
+4232,Envejecimiento,6.1,false,12
+4232,Deshidratación,6.3,false,6
+4233,Deshidratación,6.7,false,6
+4234,Deshidratación,5.6,false,14
+4235,Manchas,7.4,true,15
+4238,Ojeras,8.1,true,12
+4240,Manchas,6.5,true,10
+4242,Poros Dilatados,7.3,false,3
+4242,Rojeces,8.9,false,9
+4243,Poros Dilatados,6.1,true,3
+4245,Rojeces,8.0,false,5
+4246,Envejecimiento,7.4,false,7
+4247,Poros Dilatados,6.1,true,15
+4247,Acné,7.2,false,12
+4249,Poros Dilatados,6.8,false,3
+4249,Rojeces,8.2,false,6
+4250,Rojeces,7.3,false,3
+4251,Poros Dilatados,8.5,true,14
+4252,Ojeras,6.3,true,4
+4252,Manchas,6.4,true,2
+4253,Ojeras,5.8,false,2
+4254,Rojeces,8.5,true,14
+4254,Acné,6.1,false,13
+4258,Envejecimiento,8.9,false,16
+4258,Ojeras,7.7,false,7
+4259,Deshidratación,8.1,true,2
+4259,Rojeces,6.5,false,16
+4261,Acné,8.1,false,6
+4261,Manchas,6.9,false,4
+4262,Poros Dilatados,5.9,false,5
+4262,Acné,8.2,true,7
+4263,Ojeras,8.2,false,5
+4263,Poros Dilatados,8.3,false,10
+4264,Poros Dilatados,7.1,false,14
+4264,Rojeces,7.4,false,9
+4265,Manchas,6.0,true,2
+4266,Manchas,6.8,false,14
+4267,Rojeces,7.6,false,15
+4268,Rojeces,5.9,true,13
+4269,Poros Dilatados,8.5,true,5
+4270,Deshidratación,8.6,true,7
+4271,Deshidratación,6.8,false,13
+4271,Manchas,6.1,false,16
+4272,Deshidratación,6.6,false,12
+4272,Envejecimiento,5.7,false,13
+4273,Deshidratación,6.6,true,8
+4273,Poros Dilatados,8.7,true,5
+4274,Manchas,7.9,false,15
+4275,Deshidratación,7.7,false,6
+4275,Ojeras,6.9,false,4
+4276,Deshidratación,7.1,false,9
+4276,Envejecimiento,5.9,false,14
+4277,Poros Dilatados,8.4,false,8
+4277,Ojeras,6.9,false,12
+4278,Acné,6.3,false,9
+4279,Ojeras,5.6,false,15
+4280,Acné,8.2,true,3
+4281,Manchas,8.7,true,3
+4281,Ojeras,6.4,false,12
+4282,Poros Dilatados,6.3,true,14
+4283,Rojeces,5.7,true,13
+4283,Poros Dilatados,7.7,true,2
+4284,Manchas,7.3,true,4
+4580,Acné,6.0,false,15
+4654,Ojeras,7.0,false,4
+4654,Envejecimiento,5.7,false,11
+4655,Rojeces,5.9,false,15
+4655,Ojeras,6.0,false,11
+4656,Manchas,6.6,true,7
+4657,Poros Dilatados,7.7,false,8
+4657,Deshidratación,6.2,false,7
+4658,Envejecimiento,8.6,false,15
+4659,Poros Dilatados,8.9,true,13
+4660,Acné,7.8,false,13
+4660,Poros Dilatados,7.2,true,6
+4661,Envejecimiento,7.5,false,3
+4662,Rojeces,7.7,true,7
+4663,Rojeces,8.8,true,16
+4663,Poros Dilatados,8.0,false,2
+4664,Deshidratación,8.2,false,13
+4664,Ojeras,5.6,false,13
+4665,Rojeces,7.7,false,8
+4665,Poros Dilatados,6.1,false,5
+4666,Acné,6.9,false,9
+4667,Manchas,8.7,false,15
+4668,Poros Dilatados,6.8,true,12
+4668,Manchas,8.6,false,9
+4669,Poros Dilatados,6.1,true,14
+4669,Acné,7.3,true,3
+4671,Poros Dilatados,8.4,true,6
+4671,Acné,6.5,false,11
+4672,Rojeces,7.7,true,5
+4673,Poros Dilatados,5.8,true,7
+4674,Ojeras,7.7,false,12
+4675,Deshidratación,5.6,false,15
+4675,Poros Dilatados,5.8,false,14
+4676,Deshidratación,7.0,false,12
+4677,Rojeces,9.0,true,14
+4677,Poros Dilatados,8.7,false,9
+4678,Envejecimiento,8.2,false,11
+4678,Acné,5.7,false,9
+4679,Poros Dilatados,6.1,true,3
+4679,Acné,6.4,false,15
+4680,Acné,8.9,false,14
+4680,Manchas,8.1,false,6
+4681,Ojeras,6.9,false,10
+4681,Envejecimiento,5.9,true,16
+4682,Ojeras,6.9,true,14
+4682,Envejecimiento,7.1,false,6
+4683,Envejecimiento,6.7,true,14
+4683,Ojeras,8.4,true,4
+4684,Rojeces,7.8,false,4
+4685,Acné,6.8,false,9
+4685,Rojeces,5.6,true,2
+4686,Envejecimiento,5.9,false,14
+4686,Ojeras,5.6,false,7
+4687,Poros Dilatados,8.9,true,3
+4687,Deshidratación,8.5,true,5
+4688,Rojeces,7.7,true,9
+4688,Poros Dilatados,8.1,false,3
+4689,Poros Dilatados,6.3,false,13
+4690,Rojeces,9.0,true,15
+4690,Acné,5.8,false,13
+4691,Poros Dilatados,6.8,true,13
+4691,Rojeces,5.6,true,7
+4692,Rojeces,6.1,true,13
+4693,Envejecimiento,6.3,true,7
+4693,Manchas,6.1,false,9
+4694,Ojeras,6.8,false,12
+4694,Rojeces,6.2,false,10
+4695,Deshidratación,6.5,false,6
+4695,Ojeras,7.2,false,6
+4762,Deshidratación,7.3,false,15
+4762,Acné,7.4,false,15
+4764,Manchas,6.2,true,6
+4769,Envejecimiento,6.3,false,3
+4769,Manchas,7.9,false,13
+4773,Acné,7.7,false,8
+4785,Ojeras,8.0,false,5
+4785,Acné,7.8,false,6
+4786,Deshidratación,6.3,false,15
+4786,Ojeras,7.3,false,7
+4790,Poros Dilatados,8.8,false,3
+4791,Poros Dilatados,7.8,true,14
+4791,Rojeces,7.1,false,7
+4953,Poros Dilatados,8.6,false,16
+4953,Acné,7.1,false,16
+4954,Manchas,5.8,false,4
+4954,Rojeces,8.2,false,16
+4955,Poros Dilatados,8.5,false,10
+4955,Rojeces,7.8,false,3
+4956,Acné,8.3,false,5
+4956,Ojeras,7.5,false,14
+4957,Rojeces,7.8,false,8
+4958,Acné,8.8,false,10
+4958,Poros Dilatados,7.0,true,13
+4959,Rojeces,7.9,true,2
+4959,Ojeras,5.6,false,10
+4960,Rojeces,8.4,false,3
+4961,Manchas,7.1,false,13
+4962,Poros Dilatados,5.6,true,13
+4962,Manchas,7.0,true,13
+4963,Rojeces,8.2,false,6
+4963,Poros Dilatados,8.6,false,5
+4964,Acné,5.9,false,6
+4964,Rojeces,6.1,false,14
+4965,Deshidratación,6.3,true,4
+4966,Ojeras,8.8,true,16
+4966,Poros Dilatados,8.9,false,10
+4967,Ojeras,6.7,false,6
+4968,Envejecimiento,8.9,true,14
+4968,Ojeras,8.1,false,16
+4969,Manchas,8.9,false,10
+4969,Ojeras,7.7,false,13
+4970,Manchas,7.8,false,10
+4971,Poros Dilatados,5.8,false,9
+4972,Rojeces,8.9,false,4
+4973,Poros Dilatados,7.3,true,13
+4973,Acné,6.6,false,2
+4975,Acné,6.2,false,9
+4976,Ojeras,8.5,false,15
+4977,Envejecimiento,8.5,false,3
+4978,Acné,8.5,false,7
+4979,Manchas,8.2,false,11
+4980,Ojeras,8.4,true,11
+4980,Acné,7.3,false,3
+4981,Manchas,7.5,false,10
+4982,Acné,7.1,true,7
+4983,Rojeces,7.4,false,10
+4983,Poros Dilatados,7.1,true,12
+4984,Deshidratación,6.4,false,5
+4985,Poros Dilatados,8.8,false,6
+4986,Acné,8.3,false,10
+4986,Manchas,6.4,true,4
+4987,Deshidratación,7.6,false,11
+4988,Poros Dilatados,7.0,true,6
+4988,Rojeces,6.4,true,4
+4989,Acné,6.5,true,16
+4990,Poros Dilatados,5.7,false,11
+4991,Ojeras,5.6,true,6
+4992,Manchas,6.6,true,11
+4992,Acné,6.8,false,14
+4993,Ojeras,8.2,false,10
+4993,Deshidratación,6.3,false,11
+4994,Manchas,8.7,false,5
+4995,Deshidratación,8.8,false,8
+4996,Manchas,7.6,false,2
+4996,Rojeces,6.2,true,2
+4997,Ojeras,6.6,true,16
+4998,Manchas,7.5,false,5
+4999,Deshidratación,7.2,false,2
+4999,Envejecimiento,7.5,false,15
+5000,Manchas,8.7,true,14
+5000,Acné,7.4,true,11
+5001,Acné,6.6,true,3
+5280,Deshidratación,8.8,true,11
+5287,Envejecimiento,7.7,false,16
+5288,Poros Dilatados,6.2,false,10
+5288,Ojeras,8.6,false,13
+5289,Deshidratación,6.7,false,4
+5301,Poros Dilatados,6.3,false,9
+5301,Rojeces,8.9,false,13
+5302,Poros Dilatados,5.8,false,13
+5305,Rojeces,6.7,false,8
+5343,Poros Dilatados,6.1,false,12
+5344,Rojeces,7.4,false,9
+5345,Envejecimiento,7.7,false,7
+5345,Deshidratación,8.4,false,9
+5346,Acné,6.2,false,8
+5346,Poros Dilatados,6.2,false,15
+5347,Rojeces,7.7,true,12
+5348,Manchas,8.5,true,10
+5348,Ojeras,7.7,false,14
+5349,Acné,5.8,false,7
+5349,Poros Dilatados,7.4,true,8
+5350,Acné,7.5,false,6
+5350,Rojeces,7.0,true,4
+5351,Acné,7.0,false,3
+5352,Rojeces,5.5,true,12
+5352,Manchas,6.9,true,13
+5353,Ojeras,7.0,true,14
+5353,Deshidratación,6.0,false,4
+5355,Ojeras,8.9,true,9
+5356,Poros Dilatados,6.7,true,11
+5356,Acné,6.8,false,12
+5357,Manchas,8.3,false,7
+5358,Deshidratación,7.9,false,4
+5358,Acné,6.5,false,4
+5359,Envejecimiento,6.7,false,8
+5360,Acné,6.8,false,10
+5360,Poros Dilatados,7.3,false,6
+5361,Ojeras,8.7,false,12
+5362,Deshidratación,7.2,false,5
+5363,Envejecimiento,8.3,false,10
+5364,Envejecimiento,8.5,false,15
+5364,Ojeras,7.9,false,4
+5365,Manchas,8.5,false,11
+5367,Poros Dilatados,7.3,false,6
+5368,Rojeces,7.2,true,8
+5369,Rojeces,7.6,false,10
+5369,Acné,7.9,false,7
+5371,Manchas,5.6,false,11
+5371,Ojeras,7.8,false,7
+5372,Poros Dilatados,9.0,false,11
+5374,Acné,6.7,false,7
+5374,Ojeras,6.6,false,4
+5375,Ojeras,8.2,false,9
+5375,Envejecimiento,6.6,false,12
+5376,Envejecimiento,7.7,true,9
+5376,Acné,7.1,false,16
+5377,Deshidratación,8.3,false,14
+5377,Manchas,6.5,true,3
+5378,Envejecimiento,8.5,false,11
+5380,Envejecimiento,7.7,false,13
+5398,Acné,9.0,false,8
+5399,Poros Dilatados,6.3,true,14
+5498,Rojeces,9.0,true,8
+5498,Poros Dilatados,8.6,false,9
+5499,Acné,8.3,true,5
+5499,Poros Dilatados,8.9,true,5
+5500,Ojeras,5.7,false,5
+5500,Envejecimiento,7.7,false,3
+5501,Ojeras,7.5,false,16
+5501,Rojeces,8.0,true,11
+5502,Rojeces,6.2,true,6
+5502,Envejecimiento,6.8,true,2
+5503,Ojeras,5.7,false,3
+5503,Poros Dilatados,7.5,false,3
+5504,Acné,6.3,false,4
+5505,Acné,7.2,true,8
+5506,Poros Dilatados,6.8,true,12
+5506,Acné,8.7,false,3
+5507,Ojeras,7.0,false,5
+5508,Manchas,8.7,true,5
+5509,Poros Dilatados,6.0,false,3
+5510,Deshidratación,8.2,true,14
+5511,Rojeces,6.5,true,13
+5512,Ojeras,7.6,false,12
+5513,Acné,8.2,false,3
+5514,Poros Dilatados,5.8,true,9
+5515,Poros Dilatados,7.9,false,6
+5515,Deshidratación,6.1,false,3
+5516,Envejecimiento,7.7,true,6
+5518,Deshidratación,8.1,false,2
+5519,Ojeras,5.6,false,4
+5519,Deshidratación,8.7,true,6
+5520,Acné,7.6,true,5
+5521,Rojeces,8.5,true,14
+5521,Ojeras,6.8,true,5
+5522,Rojeces,5.6,false,8
+5522,Envejecimiento,6.9,false,9
+5523,Poros Dilatados,7.9,false,14
+5524,Poros Dilatados,8.2,false,8
+5525,Acné,7.6,false,16
+5525,Rojeces,8.6,false,2
+5526,Acné,8.5,false,2
+5526,Deshidratación,6.1,false,2
+5528,Rojeces,7.6,true,14
+5529,Poros Dilatados,7.2,false,6
+5529,Rojeces,8.9,false,16
+5530,Rojeces,7.3,false,13
+5530,Envejecimiento,8.7,false,6
+5531,Envejecimiento,8.8,false,8
+5531,Deshidratación,7.3,false,13
+5532,Deshidratación,5.9,false,14
+5532,Ojeras,7.6,false,12
+5533,Poros Dilatados,7.0,true,15
+5534,Ojeras,6.1,false,15
+5534,Acné,7.5,false,7
+5535,Ojeras,6.2,true,13
+5536,Deshidratación,6.0,false,13
+5536,Manchas,7.0,true,3
+5537,Rojeces,8.8,false,16
+5537,Poros Dilatados,6.4,true,15
+5747,Rojeces,8.0,false,4
+5748,Rojeces,6.2,true,4
+5749,Manchas,6.6,true,13
+5750,Envejecimiento,8.7,false,11
+5750,Rojeces,6.3,false,7
+5751,Deshidratación,7.2,false,8
+5751,Ojeras,6.7,true,14
+5752,Acné,6.2,false,2
+5752,Rojeces,8.4,true,9
+5753,Envejecimiento,8.1,true,11
+5754,Ojeras,6.2,false,16
+5754,Deshidratación,6.1,false,11
+5755,Rojeces,7.2,true,4
+5757,Rojeces,7.9,true,3
+5757,Ojeras,7.0,false,5
+5758,Deshidratación,8.1,true,9
+5759,Poros Dilatados,6.0,true,14
+5760,Deshidratación,8.1,true,6
+5760,Ojeras,9.0,false,9
+5761,Envejecimiento,8.0,false,14
+5761,Deshidratación,6.5,false,15
+5762,Acné,5.8,false,9
+5762,Poros Dilatados,8.4,true,7
+5763,Envejecimiento,6.8,true,13
+5763,Manchas,5.7,false,10
+5764,Deshidratación,8.4,true,10
+5765,Rojeces,8.2,true,7
+5766,Rojeces,7.0,false,5
+5766,Manchas,8.5,true,4
+5767,Manchas,8.2,true,16
+5767,Acné,6.1,true,6
+5768,Acné,5.7,false,4
+5769,Rojeces,5.7,false,10
+5770,Envejecimiento,8.4,false,14
+5770,Deshidratación,7.9,false,8
+5771,Poros Dilatados,8.0,false,3
+5772,Manchas,8.4,false,6
+5772,Rojeces,8.0,true,4
+5773,Manchas,8.6,true,15
+5774,Acné,6.1,true,9
+5775,Ojeras,8.1,false,2
+5776,Poros Dilatados,6.7,false,11
+5777,Acné,8.1,true,4
+5778,Rojeces,6.0,false,2
+5778,Envejecimiento,6.5,false,15
+5779,Deshidratación,8.5,false,11
+5779,Ojeras,8.5,false,11
+5780,Deshidratación,5.8,false,5
+5781,Poros Dilatados,6.6,true,4
+5782,Manchas,8.8,false,2
+5782,Deshidratación,7.1,false,15
+5783,Deshidratación,5.8,false,14
+5783,Envejecimiento,7.5,true,5
+5784,Poros Dilatados,9.0,false,16
+5784,Envejecimiento,8.7,false,11
+5800,Deshidratación,7.0,false,13
+5800,Ojeras,7.7,false,5
+5801,Manchas,6.9,false,2
+5801,Deshidratación,6.3,false,4
+5802,Acné,7.0,false,15
+5803,Acné,5.6,false,9
+5804,Rojeces,7.3,false,8
+5805,Ojeras,6.5,true,3
+5806,Deshidratación,7.9,false,7
+5806,Envejecimiento,5.6,true,2
+5807,Acné,8.0,false,7
+5807,Envejecimiento,8.9,false,8
+5808,Deshidratación,6.4,false,2
+5808,Acné,7.0,false,14
+5809,Deshidratación,8.0,false,15
+5810,Acné,8.8,false,2
+5810,Envejecimiento,7.6,false,16
+5811,Acné,6.1,true,14
+5811,Deshidratación,5.5,false,2
+5812,Envejecimiento,8.6,false,2
+5813,Poros Dilatados,6.7,false,8
+5814,Ojeras,5.6,false,11
+5814,Poros Dilatados,7.8,true,6
+5815,Envejecimiento,6.7,false,12
+5816,Manchas,8.1,false,16
+5817,Envejecimiento,6.1,false,11
+5817,Ojeras,6.4,true,3
+5818,Manchas,6.7,true,14
+5818,Deshidratación,7.2,false,5
+5819,Rojeces,8.8,false,14
+5820,Envejecimiento,8.5,false,16
+5821,Acné,7.4,false,4
+5822,Envejecimiento,8.5,false,2
+5823,Envejecimiento,7.5,true,14
+5824,Acné,6.9,false,5
+5825,Ojeras,6.3,false,9
+5825,Manchas,8.8,true,9
+5826,Rojeces,8.6,false,8
+5826,Acné,6.3,false,2
+5827,Rojeces,6.6,false,7
+5828,Envejecimiento,8.9,true,13
+5828,Acné,8.8,false,7
+5829,Rojeces,7.3,true,12
+5830,Envejecimiento,6.3,true,5
+5831,Envejecimiento,7.6,false,14
+5832,Rojeces,6.4,false,12
+5833,Deshidratación,6.8,false,16
+5834,Envejecimiento,5.5,false,2
+5835,Manchas,7.7,false,5
+5835,Acné,7.6,false,2
+5836,Deshidratación,8.9,false,6
+5837,Rojeces,8.0,false,12
+5837,Manchas,7.6,false,8
+5838,Deshidratación,8.7,false,16
+5839,Envejecimiento,6.9,false,12
+5841,Rojeces,6.0,false,4
+5841,Acné,5.7,false,15
+5842,Envejecimiento,5.9,false,12
+5842,Acné,7.2,true,16
+5843,Envejecimiento,5.5,false,6
+5845,Rojeces,6.7,true,2
+5846,Acné,7.4,false,14
+5847,Poros Dilatados,8.4,false,15
+5848,Manchas,6.8,true,5
+5848,Rojeces,8.4,false,2
+5849,Deshidratación,5.8,true,5
+5851,Manchas,8.0,true,8
+5851,Envejecimiento,8.0,false,10
+5852,Rojeces,6.4,false,13
+5852,Envejecimiento,8.7,false,7
+5853,Deshidratación,8.7,true,3
+5853,Ojeras,8.4,false,15
+5855,Acné,9.0,true,5
+5855,Poros Dilatados,7.8,false,13
+5856,Poros Dilatados,7.8,false,6
+5856,Rojeces,7.7,false,8
+5857,Manchas,7.4,true,2
+5857,Rojeces,8.6,false,4
+5858,Poros Dilatados,8.8,true,14
+5859,Manchas,8.7,true,15
+5860,Acné,7.2,false,10
+5861,Manchas,7.1,true,2
+6036,Poros Dilatados,7.4,true,12
+6036,Acné,7.6,false,6
+6037,Rojeces,5.7,true,7
+6038,Acné,8.5,false,13
+6038,Rojeces,6.2,false,16
+6039,Ojeras,8.6,false,12
+6039,Acné,5.6,false,8
+6040,Poros Dilatados,5.9,false,3
+6040,Manchas,6.0,false,12
+6041,Poros Dilatados,6.2,false,12
+6041,Deshidratación,7.5,false,13
+6043,Ojeras,6.6,true,13
+6043,Poros Dilatados,8.3,true,4
+6045,Envejecimiento,5.8,false,3
+6045,Rojeces,8.0,false,4
+6046,Deshidratación,8.1,false,5
+6046,Manchas,7.5,false,8
+6047,Envejecimiento,6.1,true,8
+6047,Deshidratación,8.0,false,13
+6048,Manchas,8.1,false,7
+6049,Acné,6.3,false,5
+6050,Rojeces,8.0,false,16
+6052,Rojeces,7.1,true,8
+6052,Manchas,8.6,false,2
+6053,Acné,6.2,true,8
+6053,Poros Dilatados,8.4,false,12
+6054,Deshidratación,7.3,false,11
+6054,Acné,8.5,false,4
+6055,Poros Dilatados,5.8,false,8
+6056,Poros Dilatados,7.4,false,16
+6057,Rojeces,6.7,false,9
+6058,Poros Dilatados,7.8,true,5
+6058,Ojeras,6.3,false,16
+6059,Deshidratación,6.7,false,4
+6059,Envejecimiento,6.5,false,7
+6077,Poros Dilatados,5.7,false,8
+6079,Deshidratación,8.6,false,5
+6079,Acné,6.6,false,15
+6080,Envejecimiento,6.8,false,15
+6081,Rojeces,6.8,true,7
+6081,Poros Dilatados,6.8,true,9
+6082,Poros Dilatados,8.5,true,16
+6082,Acné,7.9,true,16
+6085,Deshidratación,5.8,false,16
+6085,Ojeras,9.0,false,11
+6097,Ojeras,7.1,false,12
+6098,Manchas,8.1,true,11
+6169,Rojeces,7.6,true,15
+6197,Envejecimiento,6.9,true,6
+6197,Deshidratación,6.1,false,15
+6230,Deshidratación,8.5,false,8
+6230,Manchas,8.3,true,14
+6238,Deshidratación,8.4,true,4
+6238,Envejecimiento,8.5,false,2
+6244,Acné,6.3,true,11
+6244,Poros Dilatados,6.5,true,9
+6258,Envejecimiento,8.5,false,7
+6263,Poros Dilatados,6.7,true,5
+6263,Acné,7.2,false,13
+6264,Rojeces,8.2,false,16
+6264,Ojeras,8.2,true,10
+6270,Poros Dilatados,7.4,true,6
+6271,Rojeces,6.1,false,2
+6271,Acné,7.8,true,3
+6280,Envejecimiento,6.0,true,5
+6280,Deshidratación,7.4,false,15
+6284,Acné,7.0,true,13
+6289,Manchas,8.3,true,5
+6291,Poros Dilatados,7.8,false,13
+6291,Acné,8.2,false,2
+6292,Deshidratación,8.3,false,11
+6294,Deshidratación,8.3,false,3
+6317,Deshidratación,6.5,false,7
+6318,Envejecimiento,7.1,true,6
+6319,Manchas,6.1,true,7
+6320,Rojeces,6.2,false,8
+6322,Rojeces,6.5,true,3
+6322,Acné,7.4,true,6
+6323,Poros Dilatados,6.9,false,15
+6330,Poros Dilatados,8.4,false,4
+6330,Envejecimiento,8.4,false,16
+6333,Envejecimiento,8.6,false,9
+6333,Manchas,6.4,false,6
+6337,Poros Dilatados,8.7,false,9
+6337,Rojeces,8.3,false,3
+6343,Rojeces,8.3,false,6
+6343,Poros Dilatados,8.1,false,12
+6345,Rojeces,8.4,false,6
+6348,Envejecimiento,5.5,false,9
+6354,Manchas,7.1,true,10
+6354,Envejecimiento,8.8,false,9
+6359,Ojeras,6.2,true,5
+6361,Rojeces,9.0,true,6
+6362,Acné,8.8,true,8
+6362,Manchas,6.3,true,9
+6364,Deshidratación,6.7,true,11
+6364,Poros Dilatados,8.6,false,6
+6372,Rojeces,8.0,false,10
+6373,Deshidratación,8.7,false,10
+6376,Poros Dilatados,6.9,false,12
+6376,Rojeces,6.4,true,4
+6378,Manchas,8.1,true,14
+6378,Envejecimiento,8.2,false,3
+6379,Ojeras,6.9,true,6
+6379,Deshidratación,8.9,false,6
+6385,Manchas,8.6,true,10
+6385,Envejecimiento,7.3,true,5
+6386,Envejecimiento,6.1,false,15
+6387,Rojeces,7.2,true,9
+6387,Envejecimiento,7.5,false,5
+6388,Acné,5.6,false,11
+6389,Acné,6.0,true,16
+6389,Rojeces,6.0,false,3
+6392,Rojeces,6.7,false,5
+6393,Rojeces,5.8,false,7
+6393,Manchas,7.6,false,9
+6396,Deshidratación,7.9,true,14
+6396,Acné,7.3,true,8
+6397,Deshidratación,5.6,false,13
+6398,Deshidratación,6.5,false,4
+6398,Acné,7.9,false,9
+6399,Rojeces,7.3,false,15
+6400,Poros Dilatados,7.5,true,10
+6400,Manchas,8.3,false,10
+6401,Poros Dilatados,7.5,false,10
+6404,Poros Dilatados,7.8,false,9
+6406,Poros Dilatados,8.4,false,8
+6406,Envejecimiento,6.9,false,2
+6407,Ojeras,7.3,false,14
+6409,Envejecimiento,5.6,true,14
+6409,Manchas,8.7,false,12
+6410,Deshidratación,6.8,true,3
+6412,Manchas,6.6,false,5
+6412,Rojeces,5.6,true,5
+6415,Deshidratación,5.9,false,6
+6415,Rojeces,8.3,false,2
+6419,Rojeces,7.5,false,14
+6420,Deshidratación,8.3,false,14
+6420,Rojeces,7.0,false,8
+6422,Ojeras,6.9,false,11
+6422,Deshidratación,6.0,true,2
+6424,Acné,6.2,true,9
+6427,Manchas,7.6,false,13
+6427,Deshidratación,6.1,false,9
+6430,Acné,7.2,false,5
+6430,Poros Dilatados,6.1,false,3
+6431,Deshidratación,8.9,false,9
+6431,Rojeces,7.7,false,4
+6433,Manchas,7.1,true,8
+6434,Rojeces,5.8,false,6
+6435,Rojeces,7.9,false,15
+6436,Deshidratación,7.2,false,9
+6436,Rojeces,5.9,false,16
+6439,Rojeces,7.0,false,16
+6439,Poros Dilatados,7.4,false,7
+6442,Poros Dilatados,7.1,true,7
+6445,Deshidratación,7.7,true,9
+6447,Poros Dilatados,6.0,false,9
+6452,Manchas,5.8,false,8
+6453,Envejecimiento,7.1,true,3
+6456,Envejecimiento,8.4,false,7
+6457,Poros Dilatados,6.8,false,5
+6458,Poros Dilatados,5.9,true,14
+6459,Rojeces,5.8,true,4
+6459,Poros Dilatados,7.0,true,15
+6461,Rojeces,5.9,true,5
+6461,Acné,6.0,false,2
+6462,Manchas,5.5,true,16
+6463,Ojeras,8.6,false,6
+6464,Acné,5.8,true,14
+6464,Deshidratación,6.3,false,9
+6465,Deshidratación,8.2,false,2
+6465,Rojeces,8.5,false,12
+6467,Rojeces,6.4,false,11
+6469,Rojeces,8.1,true,14
+6472,Deshidratación,7.3,false,13
+6472,Acné,8.3,true,2
+6474,Manchas,8.0,false,11
+6475,Manchas,8.1,true,7
+6476,Poros Dilatados,8.1,false,8
+6477,Manchas,7.9,true,6
+6497,Manchas,5.7,true,12
+6498,Poros Dilatados,8.6,false,12
+6499,Envejecimiento,6.1,false,4
+6499,Rojeces,8.2,false,6
+6500,Envejecimiento,7.0,true,8
+6500,Deshidratación,8.0,true,16
+6501,Rojeces,5.5,false,16
+6503,Rojeces,8.2,false,4
+6503,Manchas,5.8,false,7
+6504,Poros Dilatados,7.4,true,4
+6504,Envejecimiento,5.5,true,14
+6505,Rojeces,8.8,false,10
+6506,Envejecimiento,7.7,true,5
+6507,Acné,6.5,true,4
+6507,Envejecimiento,7.5,true,11
+6510,Manchas,7.8,false,10
+6513,Manchas,7.7,false,4
+6513,Rojeces,6.9,false,16
+6515,Ojeras,8.0,false,13
+6516,Manchas,7.6,true,3
+6517,Rojeces,7.3,false,16
+6517,Poros Dilatados,7.3,false,11
+6519,Envejecimiento,8.6,false,10
+6519,Deshidratación,7.6,false,13
+6521,Manchas,8.5,false,3
+6525,Envejecimiento,6.1,true,10
+6527,Ojeras,8.9,false,11
+6527,Manchas,8.7,false,15
+6529,Deshidratación,8.1,false,14
+6529,Manchas,6.2,true,12
+6530,Acné,7.5,true,10
+6531,Rojeces,8.3,true,15
+6532,Poros Dilatados,5.7,true,15
+6533,Deshidratación,8.8,false,12
+6533,Envejecimiento,8.9,false,9
+6534,Poros Dilatados,7.2,true,14
+6534,Deshidratación,8.4,false,15
+6535,Manchas,7.9,true,14
+6535,Envejecimiento,6.1,false,7
+6536,Poros Dilatados,6.5,false,16
+6536,Acné,8.2,false,11
+6537,Ojeras,7.3,false,5
+6538,Manchas,7.6,false,5
+6538,Ojeras,7.7,false,4
+6539,Rojeces,8.1,false,8
+6539,Acné,8.1,false,3
+6540,Poros Dilatados,6.8,true,8
+6540,Acné,9.0,true,7
+6541,Poros Dilatados,7.1,true,14
+6541,Acné,7.9,false,7
+6542,Ojeras,5.9,true,10
+6542,Poros Dilatados,7.4,false,9
+6543,Rojeces,7.5,false,10
+6543,Acné,8.7,false,7
+6544,Acné,7.2,true,12
+6545,Poros Dilatados,8.1,true,13
+6545,Acné,6.0,false,4
+6546,Poros Dilatados,5.9,false,15
+6546,Rojeces,6.0,false,4
+6547,Ojeras,5.9,false,2
+6548,Ojeras,7.2,false,5
+6549,Envejecimiento,8.7,false,5
+6550,Rojeces,8.5,false,16
+6550,Envejecimiento,5.9,false,13
+6551,Acné,6.9,true,14
+6552,Manchas,6.8,true,13
+6553,Manchas,7.3,true,13
+6554,Envejecimiento,9.0,false,14
+6554,Ojeras,5.9,false,16
+6555,Manchas,8.8,true,8
+6555,Envejecimiento,8.1,true,11
+6556,Manchas,7.3,false,14
+6557,Envejecimiento,7.0,false,4
+6558,Rojeces,7.0,false,10
+6559,Manchas,5.6,false,15
+6560,Envejecimiento,7.3,false,11
+6560,Rojeces,7.6,false,13
+6561,Deshidratación,7.7,true,6
+6561,Rojeces,8.9,true,12
+6562,Acné,5.6,false,7
+6562,Ojeras,7.9,true,2
+6563,Ojeras,6.4,true,10
+6564,Deshidratación,5.6,false,16
+6564,Ojeras,6.4,false,11
+6565,Rojeces,7.1,true,6
+6565,Envejecimiento,6.0,true,14
+6635,Rojeces,7.7,true,12
+6636,Acné,7.2,false,12
+6639,Poros Dilatados,8.2,true,16
+6639,Rojeces,7.3,true,15
+6640,Envejecimiento,6.6,false,8
+6641,Ojeras,8.4,true,3
+6641,Poros Dilatados,6.9,true,11
+6642,Acné,6.2,false,13
+6643,Ojeras,7.1,true,16
+6645,Ojeras,8.8,true,14
+6646,Manchas,6.4,true,14
+6646,Deshidratación,5.6,false,7
+6647,Rojeces,8.4,false,8
+6648,Manchas,8.2,false,14
+6648,Rojeces,7.2,true,8
+6649,Acné,7.7,true,10
+6650,Deshidratación,6.0,true,5
+6650,Envejecimiento,7.8,false,16
+6653,Deshidratación,6.5,true,8
+6655,Poros Dilatados,8.5,true,11
+6655,Acné,6.8,true,13
+6656,Poros Dilatados,6.5,true,14
+6657,Rojeces,7.1,true,7
+6657,Acné,6.4,false,16
+6659,Acné,6.9,false,16
+6659,Manchas,8.5,false,3
+6661,Envejecimiento,8.4,true,15
+6757,Rojeces,6.0,false,14
+6757,Acné,8.9,true,14
+6790,Rojeces,6.2,true,9
+6790,Poros Dilatados,6.6,true,8
+6791,Manchas,6.7,true,14
+6791,Deshidratación,5.7,true,14
+6792,Envejecimiento,5.6,true,3
+6792,Deshidratación,8.3,false,13
+6793,Envejecimiento,7.4,true,9
+6794,Manchas,8.4,false,14
+6794,Ojeras,6.9,false,10
+6795,Manchas,8.4,false,12
+6796,Acné,7.1,false,6
+6797,Rojeces,7.1,false,2
+6797,Manchas,7.8,true,11
+6798,Manchas,8.1,true,15
+6798,Rojeces,7.1,false,13
+6800,Rojeces,8.1,false,5
+6801,Manchas,8.0,true,14
+6802,Acné,8.0,true,6
+6802,Manchas,8.3,true,9
+6803,Rojeces,5.6,true,6
+6804,Acné,7.3,false,10
+6804,Poros Dilatados,6.5,false,8
+6805,Manchas,5.6,true,16
+6805,Envejecimiento,8.2,false,14
+6810,Ojeras,6.5,false,11
+6821,Ojeras,7.0,false,9
+6822,Ojeras,8.4,true,10
+6822,Envejecimiento,6.1,false,16
+6823,Acné,7.2,false,16
+6824,Rojeces,8.3,false,12
+6825,Envejecimiento,8.4,true,13
+6826,Deshidratación,7.5,false,4
+6828,Rojeces,8.4,false,11
+6828,Deshidratación,8.1,false,3
+6829,Poros Dilatados,7.6,false,16
+6829,Manchas,6.7,false,9
+6830,Envejecimiento,6.4,false,12
+6831,Rojeces,6.8,false,15
+6831,Acné,7.1,true,8
+6832,Deshidratación,7.1,false,4
+6832,Ojeras,6.3,false,12
+6833,Manchas,6.7,false,16
+6833,Acné,8.0,false,14
+6834,Poros Dilatados,8.6,false,7
+6834,Rojeces,7.2,false,5
+6835,Rojeces,6.3,false,6
+6836,Envejecimiento,6.7,false,3
+6837,Ojeras,5.9,false,16
+6837,Envejecimiento,6.2,true,5
+6839,Poros Dilatados,6.7,true,5
+6839,Manchas,5.8,true,8
+6841,Deshidratación,6.2,false,9
+6841,Envejecimiento,7.3,true,13
+6842,Manchas,7.7,false,5
+6842,Envejecimiento,7.4,false,16
+6843,Rojeces,5.6,true,13
+6843,Acné,7.5,false,12
+6844,Envejecimiento,6.5,false,2
+6844,Deshidratación,8.3,false,7
+6845,Poros Dilatados,8.6,true,6
+6845,Rojeces,5.9,false,15
+6846,Ojeras,7.4,false,5
+6846,Rojeces,8.2,false,15
+6847,Ojeras,6.9,false,5
+6848,Deshidratación,5.9,false,11
+6848,Acné,8.3,true,13
+6849,Poros Dilatados,6.3,true,4
+6849,Acné,6.9,false,14
+6850,Ojeras,6.8,false,9
+6850,Poros Dilatados,7.5,true,10
+6851,Envejecimiento,8.6,false,6
+6852,Envejecimiento,7.9,false,12
+6852,Poros Dilatados,7.3,true,2
+6853,Acné,7.7,false,4
+6854,Acné,7.8,false,13
+6855,Ojeras,8.5,false,8
+6855,Manchas,7.7,true,6
+6856,Acné,5.6,false,5
+6857,Rojeces,8.7,true,13
+6858,Envejecimiento,5.7,false,14
+6859,Envejecimiento,8.2,true,16
+6860,Rojeces,8.0,true,9
+6860,Acné,7.8,false,7
+6861,Poros Dilatados,7.1,false,12
+6861,Rojeces,6.9,true,13
+6862,Envejecimiento,8.1,false,11
+6863,Ojeras,5.6,true,6
+6863,Deshidratación,6.1,false,9
+6864,Acné,7.8,true,5
+6865,Envejecimiento,6.5,false,2
+6865,Acné,6.8,true,15
+6866,Rojeces,8.2,false,8
+6867,Envejecimiento,6.5,false,7
+6868,Envejecimiento,5.6,true,13
+6868,Deshidratación,6.6,true,14
+6869,Acné,5.8,false,3
+6869,Rojeces,7.8,true,4
+6870,Ojeras,9.0,false,7
+6899,Ojeras,8.3,false,15
+6900,Manchas,6.8,true,11
+6900,Envejecimiento,5.8,false,8
+6901,Envejecimiento,8.8,false,15
+6902,Poros Dilatados,8.0,true,16
+6902,Rojeces,5.9,true,12
+6903,Ojeras,7.6,false,14
+6904,Ojeras,5.6,true,6
+6904,Deshidratación,6.3,true,11
+6905,Envejecimiento,7.3,true,6
+6905,Deshidratación,5.6,false,5
+6906,Poros Dilatados,8.5,false,12
+6907,Poros Dilatados,7.8,true,14
+6908,Deshidratación,5.8,false,6
+6909,Acné,7.6,false,2
+6910,Rojeces,5.7,true,6
+6911,Deshidratación,6.6,true,12
+6911,Rojeces,8.7,false,2
+6912,Poros Dilatados,6.1,false,6
+6912,Envejecimiento,8.4,false,11
+6913,Ojeras,7.8,false,7
+6914,Ojeras,7.8,false,11
+6916,Acné,8.8,true,15
+6916,Rojeces,8.2,true,16
+6917,Envejecimiento,6.2,true,11
+6917,Ojeras,8.0,false,9
+6918,Envejecimiento,8.3,false,16
+6919,Poros Dilatados,6.5,false,2
+6919,Acné,7.0,false,16
+6920,Ojeras,6.8,false,11
+6921,Acné,7.4,false,10
+6921,Poros Dilatados,6.1,false,9
+6922,Manchas,7.2,false,12
+6922,Deshidratación,8.0,true,11
+6923,Ojeras,8.4,false,11
+6923,Rojeces,7.0,false,3
+6924,Rojeces,8.5,false,10
+6924,Envejecimiento,5.6,false,6
+6925,Deshidratación,7.2,false,8
+6926,Manchas,6.1,false,6
+6927,Envejecimiento,7.6,true,7
+6928,Envejecimiento,8.4,true,7
+6928,Rojeces,7.0,false,6
+6929,Rojeces,7.4,false,5
+6931,Poros Dilatados,8.4,false,11
+6931,Manchas,7.8,false,9
+6932,Manchas,8.6,false,4
+6932,Rojeces,8.1,false,15
+6933,Deshidratación,5.8,false,2
+6933,Envejecimiento,8.5,false,15
+6934,Rojeces,6.3,true,9
+6934,Manchas,8.9,false,11
+6935,Envejecimiento,7.8,false,14
+6935,Manchas,8.3,false,9
+6936,Manchas,5.9,false,8
+6936,Envejecimiento,6.4,true,13
+6937,Ojeras,6.6,false,6
+6937,Envejecimiento,7.3,false,9
+6938,Manchas,7.4,false,11
+6938,Rojeces,8.6,true,14
+6939,Poros Dilatados,6.4,false,14
+6939,Manchas,7.9,false,11
+6940,Envejecimiento,6.6,false,5
+6941,Rojeces,6.4,false,10
+6941,Envejecimiento,8.5,false,10
+6942,Poros Dilatados,5.8,false,7
+6942,Manchas,6.0,true,10
+6944,Envejecimiento,7.6,false,8
+6945,Manchas,5.7,true,9
+6945,Rojeces,8.3,true,10
+6946,Manchas,8.5,true,14
+6947,Deshidratación,7.0,true,6
+6948,Rojeces,5.8,false,4
+6950,Rojeces,7.0,false,3
+6951,Manchas,6.7,false,2
+6952,Manchas,8.6,false,10
+6953,Rojeces,7.0,false,10
+6954,Envejecimiento,6.8,false,3
+6955,Rojeces,7.1,false,5
+6955,Envejecimiento,7.6,false,8
+6956,Rojeces,8.8,false,14
+6956,Manchas,8.6,false,2
+6957,Poros Dilatados,6.2,false,13
+6957,Rojeces,8.0,true,13
+6958,Poros Dilatados,7.6,true,7
+6958,Manchas,8.1,false,14
+6959,Manchas,7.7,false,13
+6960,Rojeces,8.9,true,8
+6960,Manchas,6.5,false,7
+6961,Acné,5.9,false,16
+6961,Manchas,6.7,false,8
+6962,Ojeras,8.6,true,4
+7015,Ojeras,7.8,false,7
+7015,Poros Dilatados,6.9,false,11
+7019,Deshidratación,5.8,true,12
+7026,Rojeces,8.7,false,5
+7029,Poros Dilatados,9.0,false,13
+7030,Ojeras,5.9,false,11
+7055,Rojeces,8.6,false,8
+7055,Deshidratación,8.4,false,5
+7071,Manchas,6.1,false,2
+7071,Envejecimiento,6.1,false,8
+7072,Deshidratación,8.9,true,14
+7087,Rojeces,6.1,false,16
+7087,Manchas,6.1,true,7
+7093,Poros Dilatados,8.8,false,16
+7095,Acné,6.0,true,3
+7095,Envejecimiento,8.1,false,13
+7102,Rojeces,7.4,true,6
+7102,Ojeras,8.2,true,7
+7108,Poros Dilatados,8.1,false,13
+7108,Rojeces,8.3,false,15
+7109,Ojeras,8.6,false,7
+7109,Envejecimiento,7.5,false,9
+7112,Rojeces,5.7,true,14
+7112,Poros Dilatados,8.7,false,5
+7116,Envejecimiento,7.2,false,11
+7119,Poros Dilatados,7.1,false,8
+7121,Deshidratación,7.2,false,11
+7121,Envejecimiento,8.8,true,12
+7122,Ojeras,7.4,true,8
+7122,Envejecimiento,6.1,true,15
+7124,Manchas,8.3,false,8
+7124,Ojeras,7.9,false,16
+7125,Manchas,8.1,true,9
+7126,Poros Dilatados,8.4,false,13
+7126,Manchas,7.3,false,6
+7128,Deshidratación,6.7,false,4
+7131,Acné,8.6,false,13
+7132,Rojeces,5.6,true,16
+7132,Acné,7.7,false,15
+7133,Ojeras,7.4,true,7
+7133,Envejecimiento,6.8,false,9
+7134,Envejecimiento,6.2,true,15
+7135,Rojeces,8.0,false,16
+7135,Acné,6.4,false,5
+7136,Poros Dilatados,5.7,true,15
+7136,Acné,7.8,false,2
+7137,Acné,8.2,false,6
+7137,Manchas,7.1,false,13
+7138,Acné,9.0,false,6
+7139,Ojeras,6.4,true,4
+7139,Deshidratación,7.4,true,8
+7140,Rojeces,6.7,false,4
+7140,Poros Dilatados,6.3,false,14
+7141,Manchas,6.6,false,4
+7141,Rojeces,6.4,false,3
+7142,Rojeces,8.8,true,7
+7143,Deshidratación,8.4,true,13
+7143,Acné,8.7,true,7
+7144,Deshidratación,8.3,true,3
+7145,Acné,8.1,true,15
+7146,Acné,6.4,false,2
+7148,Acné,6.5,true,14
+7149,Ojeras,8.0,false,14
+7150,Envejecimiento,6.3,false,16
+7151,Acné,6.3,false,2
+7152,Poros Dilatados,9.0,false,13
+7152,Envejecimiento,6.2,false,8
+7153,Poros Dilatados,8.4,false,16
+7153,Rojeces,7.0,false,12
+7154,Poros Dilatados,6.4,false,5
+7154,Acné,6.4,false,14
+7156,Ojeras,7.0,false,13
+7156,Deshidratación,8.4,false,10
+7157,Rojeces,7.0,false,15
+7158,Manchas,7.3,false,12
+7159,Envejecimiento,7.2,true,8
+7160,Acné,6.6,false,5
+7161,Deshidratación,8.2,false,14
+7162,Acné,6.5,false,6
+7163,Acné,6.7,false,13
+7164,Ojeras,5.7,false,2
+7164,Manchas,6.6,false,7
+7165,Rojeces,7.8,true,9
+7165,Envejecimiento,8.5,false,13
+7167,Poros Dilatados,6.3,false,15
+7167,Acné,6.4,false,3
+7168,Acné,6.3,true,2
+7169,Poros Dilatados,7.7,false,8
+7169,Acné,8.7,false,3
+7170,Deshidratación,8.8,false,14
+7170,Manchas,8.1,false,2
+7172,Acné,6.8,false,14
+7172,Poros Dilatados,6.2,false,13
+7173,Rojeces,6.3,true,6
+7174,Rojeces,6.6,false,9
+7174,Deshidratación,6.4,false,11
+7175,Poros Dilatados,7.2,false,16
+7175,Acné,7.7,false,2
+7176,Envejecimiento,7.0,false,6
+7176,Ojeras,6.2,false,13
+7177,Acné,7.1,true,14
+7178,Ojeras,8.8,false,11
+7179,Deshidratación,6.1,false,2
+7180,Manchas,7.5,false,12
+7181,Ojeras,8.1,true,16
+7182,Envejecimiento,6.1,false,3
+7182,Poros Dilatados,7.8,false,13
+7183,Deshidratación,8.9,false,14
+7183,Rojeces,7.8,false,4
+7184,Ojeras,6.6,false,4
+7186,Ojeras,8.1,false,9
+7186,Envejecimiento,6.5,false,16
+7187,Poros Dilatados,7.3,false,10
+7187,Manchas,8.5,true,14
+7188,Poros Dilatados,6.9,true,4
+7189,Rojeces,7.4,false,12
+7190,Rojeces,6.7,false,7
+7191,Manchas,8.6,false,3
+7191,Acné,6.5,true,16
+7192,Acné,6.8,false,9
+7193,Poros Dilatados,8.9,true,10
+7193,Acné,7.7,false,14
+7197,Acné,8.9,false,10
+7197,Deshidratación,7.7,false,7
+7198,Rojeces,8.2,true,2
+7198,Manchas,7.1,false,7
+7199,Acné,6.8,false,8
+7200,Deshidratación,6.9,true,7
+7201,Ojeras,8.9,false,5
+7201,Poros Dilatados,6.5,true,8
+7202,Deshidratación,5.8,false,11
+7202,Ojeras,5.7,false,11
+7204,Poros Dilatados,6.4,true,15
+7204,Manchas,7.1,true,10
+7205,Rojeces,7.9,true,9
+7205,Ojeras,5.5,false,10
+7206,Poros Dilatados,6.3,true,2
+7207,Deshidratación,8.7,false,10
+7207,Ojeras,8.6,false,7
+7208,Deshidratación,6.6,false,5
+7209,Envejecimiento,8.0,false,3
+7209,Manchas,8.9,false,14
+7233,Rojeces,7.8,false,6
+7233,Acné,6.8,false,9
+7234,Rojeces,6.3,false,14
+7234,Acné,7.8,false,16
+7235,Deshidratación,7.9,false,9
+7236,Deshidratación,5.8,false,7
+7236,Envejecimiento,6.2,false,13
+7237,Acné,7.4,false,16
+7238,Deshidratación,7.3,false,16
+7239,Envejecimiento,8.8,true,14
+7239,Deshidratación,6.5,false,13
+7241,Envejecimiento,7.5,true,2
+7242,Envejecimiento,8.2,true,8
+7243,Deshidratación,6.7,true,4
+7244,Envejecimiento,8.3,false,14
+7245,Acné,6.7,true,6
+7245,Rojeces,7.2,false,13
+7246,Envejecimiento,6.7,true,7
+7246,Ojeras,8.8,true,15
+7247,Envejecimiento,7.1,false,15
+7247,Poros Dilatados,8.7,false,4
+7248,Poros Dilatados,6.9,true,3
+7249,Poros Dilatados,6.7,false,6
+7249,Acné,7.7,false,4
+7250,Acné,5.8,true,9
+7250,Envejecimiento,7.1,false,10
+7251,Deshidratación,8.7,false,12
+7251,Acné,7.0,true,14
+7253,Acné,8.6,false,5
+7253,Rojeces,7.2,true,4
+7254,Envejecimiento,8.9,true,3
+7254,Manchas,7.3,false,13
+7255,Rojeces,8.5,false,2
+7256,Poros Dilatados,8.3,true,6
+7257,Rojeces,6.8,false,7
+7257,Acné,5.7,false,8
+7259,Poros Dilatados,5.5,false,12
+7260,Ojeras,6.5,false,3
+7261,Poros Dilatados,5.7,false,13
+7261,Acné,8.9,true,14
+7264,Poros Dilatados,8.6,true,6
+7264,Manchas,8.5,true,16
+7265,Poros Dilatados,7.4,false,2
+7265,Acné,8.6,false,7
+7266,Acné,6.8,false,4
+7266,Deshidratación,8.1,false,15
+7267,Rojeces,7.5,false,12
+7269,Manchas,8.6,true,14
+7270,Manchas,7.5,false,14
+7271,Acné,7.3,false,7
+7271,Poros Dilatados,6.9,false,4
+7272,Rojeces,8.0,false,4
+7272,Acné,6.6,false,6
+7273,Manchas,6.4,true,15
+7274,Envejecimiento,6.2,false,10
+7274,Manchas,7.4,false,3
+7275,Ojeras,6.5,false,11
+7276,Rojeces,8.6,false,2
+7276,Manchas,5.7,false,16
+7277,Envejecimiento,7.2,false,13
+7277,Rojeces,5.9,false,2
+7278,Rojeces,7.4,false,15
+7278,Manchas,8.0,false,9
+7279,Envejecimiento,6.2,false,15
+7279,Rojeces,5.6,false,10
+7302,Ojeras,5.7,false,16
+7305,Poros Dilatados,8.7,false,2
+7306,Poros Dilatados,5.8,true,16
+7306,Ojeras,8.2,false,11
+7307,Poros Dilatados,6.1,false,13
+7307,Acné,7.8,false,12
+7308,Poros Dilatados,8.7,true,4
+7309,Acné,7.3,false,2
+7311,Rojeces,6.1,true,10
+7311,Envejecimiento,7.5,false,9
+7312,Manchas,7.8,false,14
+7312,Rojeces,8.3,false,4
+7313,Manchas,8.2,false,3
+7313,Deshidratación,7.3,false,16
+7314,Deshidratación,6.4,false,14
+7314,Rojeces,7.1,true,12
+7315,Deshidratación,8.4,true,13
+7315,Acné,7.3,false,3
+7318,Poros Dilatados,8.9,false,6
+7320,Envejecimiento,5.9,true,10
+7321,Rojeces,5.9,true,2
+7322,Manchas,7.0,false,7
+7323,Deshidratación,6.8,false,3
+7324,Envejecimiento,7.1,false,2
+7324,Rojeces,8.1,false,6
+7325,Manchas,6.7,false,6
+7325,Deshidratación,6.7,false,2
+7326,Acné,6.9,false,7
+7326,Poros Dilatados,8.2,false,3
+7328,Rojeces,8.4,true,4
+7328,Ojeras,5.6,false,7
+7329,Manchas,8.3,false,13
+7329,Ojeras,7.1,true,12
+7330,Rojeces,7.4,false,10
+7330,Poros Dilatados,8.8,true,8
+7332,Deshidratación,8.9,false,6
+7333,Acné,5.9,false,10
+7334,Poros Dilatados,6.4,false,8
+7334,Deshidratación,8.3,true,2
+7335,Acné,6.6,true,5
+7335,Rojeces,5.7,false,9
+7336,Acné,7.6,false,16
+7337,Acné,6.6,true,13
+7338,Ojeras,8.5,true,16
+7338,Deshidratación,7.6,false,11
+7339,Acné,7.8,true,10
+7339,Manchas,7.0,false,7
+7340,Acné,6.4,false,4
+7340,Ojeras,7.3,true,7
+7341,Envejecimiento,6.9,true,2
+7341,Deshidratación,7.0,false,4
+7342,Deshidratación,6.7,false,8
+7342,Acné,7.2,true,11
+7343,Manchas,8.5,true,10
+7343,Rojeces,8.0,false,10
+7344,Rojeces,8.9,true,5
+7344,Ojeras,8.9,true,3
+7345,Deshidratación,6.7,true,4
+7346,Poros Dilatados,7.2,false,7
+7346,Acné,5.8,false,16
+7347,Deshidratación,8.6,true,9
+7348,Poros Dilatados,6.8,false,3
+7348,Acné,7.7,false,5
+7349,Manchas,6.7,true,9
+7349,Rojeces,6.8,true,10
+7350,Envejecimiento,7.2,true,11
+7350,Ojeras,5.9,true,7
+7351,Manchas,7.2,false,13
+7352,Ojeras,6.4,false,9
+7353,Envejecimiento,6.4,false,12
+7353,Acné,8.0,false,14
+7354,Rojeces,5.8,false,8
+7354,Acné,7.9,true,2
+7468,Poros Dilatados,7.5,false,5
+7569,Rojeces,7.7,true,3
+7570,Rojeces,8.7,false,2
+7570,Poros Dilatados,6.9,false,9
+7571,Envejecimiento,6.9,false,14
+7572,Envejecimiento,7.6,false,13
+7572,Acné,7.7,false,8
+7573,Envejecimiento,5.6,true,8
+7574,Envejecimiento,6.3,false,13
+7574,Ojeras,8.2,true,9
+7575,Envejecimiento,8.0,true,3
+7576,Ojeras,7.6,false,11
+7577,Manchas,7.6,true,10
+7577,Envejecimiento,7.5,false,10
+7578,Ojeras,5.5,true,14
+7579,Envejecimiento,8.7,false,4
+7580,Acné,7.9,false,11
+7580,Deshidratación,5.7,false,5
+7581,Deshidratación,8.7,false,5
+7582,Rojeces,6.5,true,9
+7582,Envejecimiento,6.1,false,12
+7583,Manchas,8.2,false,3
+7583,Deshidratación,6.8,false,5
+7584,Acné,5.8,true,5
+7585,Rojeces,7.5,true,2
+7586,Acné,8.9,true,4
+7587,Poros Dilatados,6.8,false,15
+7587,Deshidratación,8.2,false,13
+7588,Rojeces,7.2,false,10
+7588,Envejecimiento,6.3,false,12
+7589,Acné,6.0,false,2
+7590,Rojeces,8.5,true,8
+7590,Acné,7.3,false,15
+7591,Deshidratación,7.1,true,8
+7591,Rojeces,7.1,true,15
+7592,Envejecimiento,8.9,false,7
+7592,Ojeras,7.1,false,10
+7593,Deshidratación,7.5,true,13
+7594,Manchas,6.8,false,13
+7594,Acné,7.4,true,15
+7595,Poros Dilatados,9.0,true,2
+7596,Manchas,7.8,true,12
+7596,Envejecimiento,6.4,false,14
+7597,Acné,8.1,true,8
+7600,Deshidratación,8.6,false,4
+7600,Poros Dilatados,6.0,false,3
+8022,Poros Dilatados,7.9,true,12
+8022,Rojeces,5.6,false,13
+8023,Envejecimiento,8.9,false,4
+8024,Poros Dilatados,6.1,true,14
+8024,Rojeces,6.1,false,8
+8025,Deshidratación,5.9,true,15
+8026,Rojeces,7.2,false,5
+8026,Deshidratación,6.1,false,8
+8027,Deshidratación,7.2,false,6
+8027,Poros Dilatados,9.0,false,16
+8028,Envejecimiento,8.4,false,4
+8028,Poros Dilatados,7.2,false,4
+8029,Envejecimiento,6.1,false,9
+8030,Rojeces,7.7,false,4
+8031,Poros Dilatados,7.0,true,15
+8032,Poros Dilatados,8.4,false,14
+8033,Rojeces,6.9,true,13
+8034,Ojeras,6.7,false,8
+8034,Envejecimiento,6.6,true,16
+8035,Ojeras,6.5,true,7
+8036,Rojeces,7.7,false,4
+8037,Deshidratación,6.7,false,10
+8038,Acné,5.9,true,14
+8039,Ojeras,8.7,true,2
+8040,Poros Dilatados,6.3,false,9
+8041,Rojeces,6.9,true,12
+8042,Acné,8.6,true,5
+8043,Envejecimiento,9.0,false,8
+8043,Deshidratación,6.0,false,8
+8044,Deshidratación,6.8,true,3
+8044,Envejecimiento,6.5,false,13
+8045,Envejecimiento,8.8,false,14
+8046,Deshidratación,6.3,true,11
+8046,Rojeces,8.5,false,12
+8047,Rojeces,6.7,false,5
+8047,Deshidratación,7.2,false,2

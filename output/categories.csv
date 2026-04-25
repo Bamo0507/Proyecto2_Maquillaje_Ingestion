@@ -1,0 +1,21 @@
+name,description,isForMakeup,subcategories
+Hidratante,Cremas y lociones que hidratan y fortalecen la barrera cutánea.,false,crema rica|gel hidratante|loción corporal|bálsamo
+Sérum,Tratamientos concentrados con activos de alta eficacia para concerns específicos.,false,sérum vitamina C|sérum retinol|sérum hialurónico|sérum niacinamida
+Limpiador,"Productos para remover impurezas, maquillaje y exceso de sebo del rostro.",false,gel limpiador|espuma limpiadora|aceite limpiador|agua micelar
+Mascarilla,Tratamientos intensivos de uso ocasional.,false,mascarilla arcilla|mascarilla hidratante|mascarilla exfoliante|mascarilla de tela
+Protector Solar,Filtros UV para proteger la piel de radiación UVA y UVB.,false,SPF mineral|SPF químico|SPF color|SPF gel
+Contorno de Ojos,Formulaciones especializadas para el área periocular.,false,crema de ojos|sérum de ojos|parches de ojos
+Exfoliante,Productos que remueven células muertas física o químicamente.,false,exfoliante químico AHA|exfoliante químico BHA|scrub físico|peeling
+Tónico,Preparadores de piel que equilibran pH y potencian la absorción de activos.,false,tónico hidratante|tónico exfoliante|essence|agua termal
+Base de Maquillaje,Productos que unifican y cubren el tono de piel con pigmentación.,true,base líquida|base en polvo|BB cream|CC cream|tinte de piel
+BB Cream,Crema con pigmento ligero que unifica el tono y ofrece hidratación.,true,BB cream SPF|BB cream cobertura media|CC cream
+Corrector,"Cobertura concentrada y productos de color para ojos, pómulos y labios.",true,corrector líquido|corrector en barra|paleta de sombras|delineador|iluminador|rubor
+Labial,Productos de color y/o tratamiento para los labios.,true,labial cremoso|labial matte|labial líquido|gloss
+Bálsamo Labial,Productos hidratantes y protectores para los labios.,false,bálsamo sin fragancia|bálsamo con SPF|bálsamo de noche
+Esmalte de Uñas,Lacas de color para uñas de manos y pies.,true,esmalte gel|esmalte clásico|base coat|top coat
+Champú,Productos de limpieza capilar.,false,champú antigrasa|champú hidratante|champú anticaspa
+Acondicionador,Tratamientos capilares que suavizan y nutren.,false,acondicionador clásico|mascarilla capilar|leave-in
+Gel de Ducha,Limpiadores corporales en gel para uso en ducha.,false,gel hidratante|gel exfoliante|gel antibacterial
+Crema Corporal,Hidratantes para el cuerpo.,false,crema de manos|loción corporal|aceite corporal|mantequilla corporal
+Desodorante,Productos que controlan el olor y la transpiración axilar.,false,desodorante roll-on|desodorante spray|desodorante stick
+Perfume,Fragancias para el cuerpo.,false,eau de parfum|eau de toilette|eau de cologne|body mist
