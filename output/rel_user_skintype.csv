@@ -1,138 +1,150 @@
 username,skinTypeName,confirmedAt,selfDiagnosed,sensitivity,area
-maria_glow,Seca,2022-09-21,true,high,zona T
-sofia_beauty,Normal,2023-10-24,true,high,zona T
-valeria_skin,Grasa,2025-04-07,true,high,facial completo
-valeria_skin,Normal,2022-10-25,true,high,
-isabella_care,Sensible,2023-04-03,true,high,zona T
-camila_glow,Mixta,2024-06-07,true,low,
-camila_glow,Grasa,2023-09-22,true,high,
-daniela_face,Sensible,2022-09-06,true,low,facial completo
-andrea_beauty,Seca,2025-06-01,false,low,mejillas
-andrea_beauty,Grasa,2023-05-18,true,low,facial completo
-fernanda_skin,Seca,2023-02-09,true,high,
-fernanda_skin,Grasa,2022-03-07,true,high,
-lucia_glow,Normal,2025-06-21,false,medium,
-paula_care,Sensible,2025-12-11,false,medium,facial completo
-gabriela_skin,Sensible,2022-11-26,true,low,facial completo
-adriana_glow,Grasa,2022-12-10,false,high,zona T
-adriana_glow,Mixta,2023-03-06,true,high,zona T
-natalia_beauty,Seca,2023-10-22,true,medium,zona T
-natalia_beauty,Sensible,2023-03-30,false,high,
-carolina_skin,Sensible,2023-01-27,true,medium,facial completo
-carolina_skin,Seca,2023-01-04,true,low,zona T
-alejandra_glow,Seca,2023-09-22,true,high,
-alejandra_glow,Normal,2025-06-10,true,high,
-monica_care,Grasa,2022-05-18,true,low,zona T
-monica_care,Seca,2023-06-06,false,high,facial completo
-cristina_skin,Seca,2022-06-19,true,low,
-jessica_beauty,Sensible,2023-04-07,true,low,mejillas
-vanessa_glow,Seca,2023-04-18,true,medium,
-patricia_skin,Seca,2022-05-26,false,medium,facial completo
-patricia_skin,Sensible,2023-03-14,true,medium,mejillas
-rosa_care,Grasa,2023-08-30,true,high,facial completo
-rosa_care,Seca,2024-11-29,true,medium,mejillas
-elena_beauty,Sensible,2024-07-01,true,medium,mejillas
-diana_glow,Seca,2024-10-29,true,low,mejillas
-laura_skin,Normal,2023-02-25,true,low,
-marta_care,Seca,2023-04-14,true,high,mejillas
-jennifer_beauty,Seca,2023-09-04,true,medium,
-jennifer_beauty,Grasa,2024-03-27,true,low,mejillas
-claudia_glow,Seca,2025-07-12,true,medium,zona T
-silvia_skin,Normal,2022-01-23,true,low,mejillas
-beatriz_care,Seca,2025-04-17,true,high,facial completo
-ana_beauty,Seca,2024-06-12,false,high,mejillas
-karla_glow,Sensible,2022-07-07,true,medium,zona T
-karla_glow,Seca,2025-03-01,true,high,
-ximena_skin,Grasa,2024-09-12,true,low,facial completo
-priya_care,Normal,2023-07-02,true,low,
-aisha_beauty,Grasa,2025-07-03,true,medium,facial completo
-yuki_glow,Grasa,2023-07-03,false,high,mejillas
-yuki_glow,Mixta,2024-07-26,true,medium,mejillas
-mei_skin,Mixta,2023-02-24,true,high,
-mei_skin,Normal,2022-08-21,true,high,zona T
-fatima_care,Normal,2022-09-28,true,medium,
-fatima_care,Grasa,2025-04-12,true,low,zona T
-amelia_beauty,Mixta,2024-05-20,true,high,mejillas
-amelia_beauty,Normal,2024-07-02,true,low,mejillas
-olivia_glow,Grasa,2022-04-26,false,medium,facial completo
-emma_skin,Normal,2024-09-05,true,high,zona T
-charlotte_care,Normal,2024-06-14,true,low,facial completo
-mia_beauty,Normal,2022-03-28,true,medium,mejillas
-harper_glow,Sensible,2023-03-21,true,low,zona T
-evelyn_skin,Seca,2024-10-12,false,high,
-abigail_care,Seca,2024-09-23,true,high,zona T
-emily_beauty,Seca,2024-03-15,true,medium,facial completo
-ella_glow,Normal,2025-08-01,true,medium,mejillas
-ella_glow,Grasa,2024-12-01,true,low,
-scarlett_skin,Grasa,2025-07-06,true,medium,
-luna_care,Mixta,2023-08-14,true,low,zona T
-luna_care,Seca,2023-12-09,false,high,mejillas
-nora_beauty,Normal,2024-10-27,true,high,
-chloe_glow,Normal,2025-04-21,true,high,facial completo
-penelope_skin,Seca,2025-09-22,true,medium,facial completo
-leila_care,Grasa,2022-10-02,false,high,mejillas
-leila_care,Sensible,2025-11-18,false,medium,mejillas
-zoe_beauty,Normal,2024-09-17,true,low,mejillas
-zoe_beauty,Sensible,2024-03-30,true,low,facial completo
-lily_glow,Mixta,2022-10-30,false,low,mejillas
-lily_glow,Seca,2025-08-23,false,high,
-grace_skin,Sensible,2022-06-11,false,medium,zona T
-grace_skin,Seca,2023-06-20,true,low,zona T
-victoria_beauty,Grasa,2023-02-09,true,medium,facial completo
-hannah_glow,Grasa,2025-04-13,true,low,zona T
-hannah_glow,Mixta,2022-09-16,true,low,facial completo
-alice_skin,Normal,2024-01-20,true,high,zona T
-user_gtm_01,Sensible,2025-08-20,false,low,mejillas
-user_gtm_02,Mixta,2025-04-12,false,high,zona T
-user_gtm_03,Normal,2025-09-21,false,medium,
-user_gtm_04,Seca,2022-08-09,false,low,
-user_gtm_04,Sensible,2022-08-19,false,low,
-user_gtm_05,Sensible,2025-03-10,true,high,zona T
-user_mex_01,Mixta,2024-01-02,true,medium,zona T
-user_mex_01,Seca,2023-05-18,true,medium,facial completo
-user_mex_02,Sensible,2022-03-15,false,medium,mejillas
-user_mex_03,Normal,2025-05-18,true,high,
-user_mex_03,Sensible,2024-02-11,false,low,facial completo
-user_mex_04,Sensible,2024-04-19,true,medium,mejillas
-user_mex_05,Seca,2022-09-06,false,medium,zona T
-user_col_01,Mixta,2023-02-01,false,high,
-user_col_02,Sensible,2022-11-06,false,medium,facial completo
-user_col_03,Normal,2025-07-07,false,low,
-user_col_03,Seca,2022-02-18,true,high,mejillas
-user_col_04,Grasa,2024-10-18,true,low,mejillas
-user_col_05,Mixta,2023-01-17,true,medium,
-user_col_05,Sensible,2024-11-03,true,high,
-user_per_01,Sensible,2024-07-25,false,low,zona T
-user_per_02,Normal,2023-07-07,false,medium,mejillas
-user_per_02,Sensible,2024-07-28,true,high,mejillas
-user_per_03,Sensible,2025-04-12,true,medium,zona T
-user_per_03,Normal,2025-07-27,false,low,facial completo
-user_per_04,Mixta,2022-01-20,true,high,zona T
-user_per_04,Normal,2024-06-22,true,high,zona T
-user_per_05,Seca,2025-06-23,true,low,mejillas
-user_arg_01,Normal,2022-03-27,false,medium,mejillas
-user_arg_02,Seca,2022-01-06,false,high,facial completo
-user_arg_03,Mixta,2025-07-08,true,low,facial completo
-user_arg_04,Mixta,2025-11-17,true,high,mejillas
-user_arg_04,Normal,2023-02-28,false,high,facial completo
-user_arg_05,Grasa,2025-11-12,true,low,zona T
-user_arg_05,Mixta,2022-07-19,true,low,mejillas
-user_chi_01,Seca,2024-02-19,false,medium,zona T
-user_chi_01,Sensible,2024-05-06,true,medium,facial completo
-user_chi_02,Grasa,2025-10-11,false,low,
-user_chi_02,Normal,2023-02-21,true,low,facial completo
-user_chi_03,Normal,2022-10-02,false,low,zona T
-user_chi_04,Normal,2025-11-18,false,low,facial completo
-user_chi_04,Mixta,2023-11-10,false,medium,
-user_chi_05,Mixta,2024-09-08,true,medium,zona T
-user_chi_05,Normal,2023-04-03,false,high,zona T
-user_usa_01,Normal,2025-01-31,true,medium,zona T
-user_usa_02,Grasa,2023-10-11,false,low,zona T
-user_usa_02,Sensible,2023-08-11,true,low,mejillas
-user_usa_03,Seca,2023-08-21,true,low,
-user_usa_04,Mixta,2023-07-06,false,medium,facial completo
-user_usa_05,Mixta,2024-08-28,true,low,mejillas
-user_usa_05,Grasa,2022-05-01,true,high,mejillas
-admin_beauty,Normal,2023-07-01,false,medium,
-admin_hub,Sensible,2025-11-19,true,high,
-admin_hub,Mixta,2022-05-16,true,high,facial completo
+maria_glow,Grasa,2024-06-30,true,low,mejillas
+maria_glow,Sensible,2023-06-03,false,high,mejillas
+sofia_beauty,Sensible,2024-04-03,false,high,zona T
+valeria_skin,Mixta,2022-05-22,true,low,mejillas
+valeria_skin,Sensible,2025-09-29,true,medium,zona T
+isabella_care,Grasa,2024-09-01,true,high,facial completo
+isabella_care,Normal,2022-08-11,true,low,zona T
+camila_glow,Normal,2024-04-16,true,low,
+camila_glow,Grasa,2022-11-09,true,high,
+daniela_face,Normal,2022-08-01,true,medium,zona T
+daniela_face,Grasa,2025-07-13,true,high,
+andrea_beauty,Seca,2023-08-29,false,low,
+andrea_beauty,Sensible,2022-08-07,true,high,facial completo
+fernanda_skin,Normal,2024-03-27,false,low,facial completo
+fernanda_skin,Mixta,2022-05-07,true,medium,zona T
+lucia_glow,Normal,2022-04-21,true,medium,mejillas
+paula_care,Grasa,2022-07-17,true,medium,
+paula_care,Seca,2023-01-23,true,low,zona T
+gabriela_skin,Seca,2025-03-26,false,high,mejillas
+gabriela_skin,Normal,2023-06-01,true,low,mejillas
+adriana_glow,Mixta,2023-11-25,true,high,
+adriana_glow,Grasa,2022-12-06,true,low,zona T
+natalia_beauty,Normal,2023-11-08,true,low,mejillas
+carolina_skin,Sensible,2024-02-23,true,high,
+carolina_skin,Grasa,2025-09-10,true,low,
+alejandra_glow,Seca,2022-05-24,true,low,mejillas
+monica_care,Mixta,2025-05-10,true,low,zona T
+cristina_skin,Normal,2023-01-23,true,high,
+jessica_beauty,Mixta,2022-01-10,true,low,facial completo
+jessica_beauty,Sensible,2023-01-06,true,high,zona T
+vanessa_glow,Sensible,2025-06-06,true,low,mejillas
+patricia_skin,Mixta,2022-09-03,true,medium,zona T
+rosa_care,Sensible,2022-10-23,true,medium,
+rosa_care,Normal,2022-10-09,true,low,mejillas
+elena_beauty,Normal,2025-10-12,true,low,
+elena_beauty,Mixta,2025-02-18,true,high,
+diana_glow,Sensible,2022-10-03,false,medium,facial completo
+diana_glow,Mixta,2024-02-13,false,medium,zona T
+laura_skin,Sensible,2025-11-10,true,high,facial completo
+marta_care,Grasa,2025-01-22,true,low,facial completo
+jennifer_beauty,Sensible,2024-01-14,false,high,
+claudia_glow,Grasa,2023-05-08,false,low,mejillas
+silvia_skin,Grasa,2025-06-17,true,low,mejillas
+silvia_skin,Sensible,2023-11-28,true,medium,zona T
+beatriz_care,Seca,2025-08-28,true,high,zona T
+beatriz_care,Mixta,2022-05-22,true,low,
+ana_beauty,Mixta,2024-03-03,true,low,facial completo
+ana_beauty,Grasa,2024-02-15,true,high,mejillas
+karla_glow,Sensible,2022-03-06,false,high,facial completo
+karla_glow,Seca,2022-12-06,false,medium,mejillas
+ximena_skin,Grasa,2025-06-21,false,high,
+ximena_skin,Normal,2024-10-20,true,medium,
+priya_care,Seca,2022-05-06,false,low,
+aisha_beauty,Normal,2023-06-18,false,medium,mejillas
+yuki_glow,Seca,2022-09-19,true,high,facial completo
+yuki_glow,Grasa,2022-07-03,false,low,
+mei_skin,Seca,2022-07-27,true,high,mejillas
+mei_skin,Normal,2024-12-21,true,high,
+fatima_care,Sensible,2022-06-25,true,medium,mejillas
+fatima_care,Seca,2022-08-28,true,high,
+amelia_beauty,Sensible,2025-01-27,true,low,facial completo
+amelia_beauty,Grasa,2025-08-22,false,high,facial completo
+olivia_glow,Seca,2023-04-27,true,low,zona T
+emma_skin,Mixta,2023-08-22,true,medium,
+charlotte_care,Normal,2025-07-26,true,high,zona T
+mia_beauty,Mixta,2022-02-13,false,high,mejillas
+mia_beauty,Sensible,2024-09-13,true,medium,
+harper_glow,Seca,2023-10-27,false,medium,zona T
+harper_glow,Normal,2023-06-02,false,medium,facial completo
+evelyn_skin,Normal,2022-07-20,true,low,zona T
+abigail_care,Normal,2022-08-17,true,low,zona T
+emily_beauty,Seca,2023-07-14,true,low,
+ella_glow,Grasa,2022-09-24,true,medium,
+scarlett_skin,Seca,2025-06-27,false,medium,facial completo
+luna_care,Seca,2025-09-15,true,medium,mejillas
+nora_beauty,Normal,2022-11-12,false,medium,facial completo
+nora_beauty,Seca,2022-02-23,true,high,zona T
+chloe_glow,Normal,2025-04-19,true,low,facial completo
+chloe_glow,Mixta,2025-12-28,false,low,zona T
+penelope_skin,Seca,2024-10-02,true,low,zona T
+leila_care,Grasa,2024-09-02,true,medium,
+leila_care,Mixta,2024-12-13,true,high,
+zoe_beauty,Normal,2024-03-14,true,high,mejillas
+lily_glow,Normal,2025-10-15,true,medium,zona T
+lily_glow,Seca,2024-02-20,false,medium,zona T
+grace_skin,Mixta,2022-03-31,true,high,zona T
+grace_skin,Sensible,2025-05-05,false,low,zona T
+victoria_beauty,Sensible,2023-01-22,true,low,mejillas
+victoria_beauty,Seca,2023-08-24,false,high,facial completo
+hannah_glow,Sensible,2024-12-19,true,high,
+hannah_glow,Normal,2023-06-14,true,high,
+alice_skin,Seca,2025-10-08,false,medium,
+alice_skin,Grasa,2023-04-05,true,high,facial completo
+user_gtm_01,Sensible,2025-12-10,false,medium,facial completo
+user_gtm_02,Sensible,2025-08-05,true,low,
+user_gtm_03,Sensible,2025-05-24,true,low,mejillas
+user_gtm_04,Sensible,2022-06-29,true,high,
+user_gtm_04,Mixta,2024-12-14,false,high,
+user_gtm_05,Mixta,2025-12-17,true,low,zona T
+user_gtm_05,Normal,2025-03-20,true,high,facial completo
+user_mex_01,Grasa,2022-01-24,true,medium,mejillas
+user_mex_02,Normal,2023-07-30,true,medium,
+user_mex_02,Sensible,2024-12-09,true,high,
+user_mex_03,Seca,2022-06-13,true,medium,mejillas
+user_mex_04,Normal,2022-06-04,false,medium,
+user_mex_04,Mixta,2025-05-09,false,low,facial completo
+user_mex_05,Mixta,2024-10-02,true,medium,facial completo
+user_col_01,Sensible,2025-09-05,true,low,
+user_col_01,Seca,2023-08-26,true,high,facial completo
+user_col_02,Grasa,2024-09-05,true,high,facial completo
+user_col_03,Mixta,2023-02-04,true,medium,facial completo
+user_col_04,Normal,2023-11-08,true,medium,
+user_col_04,Sensible,2024-01-18,true,low,
+user_col_05,Sensible,2023-08-03,true,medium,zona T
+user_per_01,Sensible,2023-12-28,true,low,facial completo
+user_per_01,Normal,2023-04-30,false,medium,facial completo
+user_per_02,Mixta,2024-08-25,true,low,
+user_per_02,Sensible,2025-10-03,true,medium,mejillas
+user_per_03,Seca,2024-06-20,true,low,facial completo
+user_per_03,Normal,2023-10-19,false,high,mejillas
+user_per_04,Mixta,2024-05-10,true,low,
+user_per_05,Sensible,2024-11-05,true,medium,zona T
+user_per_05,Normal,2024-03-10,true,low,facial completo
+user_arg_01,Seca,2024-11-13,true,low,zona T
+user_arg_02,Seca,2024-01-29,true,high,
+user_arg_02,Sensible,2025-07-18,true,medium,facial completo
+user_arg_03,Seca,2024-04-02,true,low,mejillas
+user_arg_03,Normal,2024-11-23,true,low,mejillas
+user_arg_04,Sensible,2024-06-09,false,low,mejillas
+user_arg_04,Seca,2024-05-08,true,high,zona T
+user_arg_05,Mixta,2025-04-07,true,high,facial completo
+user_arg_05,Seca,2022-10-25,true,high,
+user_chi_01,Grasa,2023-04-03,true,high,zona T
+user_chi_01,Mixta,2024-06-07,true,low,
+user_chi_02,Sensible,2023-09-22,true,high,
+user_chi_02,Seca,2022-09-06,true,low,facial completo
+user_chi_03,Normal,2025-06-01,false,low,mejillas
+user_chi_04,Grasa,2023-05-18,true,low,facial completo
+user_chi_05,Sensible,2023-02-09,true,high,
+user_chi_05,Seca,2022-03-07,true,high,
+user_usa_01,Sensible,2025-06-21,false,medium,
+user_usa_02,Normal,2025-12-11,false,medium,facial completo
+user_usa_02,Grasa,2022-11-26,true,low,facial completo
+user_usa_03,Grasa,2022-12-10,false,high,zona T
+user_usa_04,Normal,2023-03-06,true,high,zona T
+user_usa_05,Normal,2023-10-22,true,medium,zona T
+admin_beauty,Normal,2023-03-30,false,high,
+admin_beauty,Sensible,2023-01-27,true,medium,facial completo
+admin_hub,Mixta,2023-01-04,true,low,zona T

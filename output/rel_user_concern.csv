@@ -1,195 +1,192 @@
 username,concernName,severity,isPrimary,since
-maria_glow,Manchas,1,true,2021-03-14
-maria_glow,Rojeces,5,false,2021-08-07
-sofia_beauty,Manchas,3,true,2020-09-09
-sofia_beauty,Deshidratación,1,false,2021-07-16
-sofia_beauty,Ojeras,4,false,2021-12-15
-valeria_skin,Deshidratación,2,true,2020-08-18
-valeria_skin,Rojeces,5,false,2020-12-06
-isabella_care,Ojeras,2,true,2022-09-20
-isabella_care,Poros Dilatados,5,false,2022-08-21
-camila_glow,Ojeras,5,true,2020-06-04
-camila_glow,Acné,1,false,2024-04-08
-daniela_face,Poros Dilatados,3,true,2021-08-13
-daniela_face,Acné,5,false,2022-04-03
-daniela_face,Deshidratación,2,false,2024-03-28
-andrea_beauty,Acné,2,true,2022-06-02
-fernanda_skin,Ojeras,2,true,2022-07-08
-fernanda_skin,Deshidratación,1,false,2020-05-14
-fernanda_skin,Envejecimiento,4,false,2020-12-11
-lucia_glow,Poros Dilatados,5,true,2020-01-29
-lucia_glow,Deshidratación,5,false,2023-04-14
-paula_care,Acné,2,true,2022-05-21
-gabriela_skin,Envejecimiento,1,true,2021-06-09
-gabriela_skin,Ojeras,3,false,2023-06-13
-gabriela_skin,Deshidratación,4,false,2020-09-02
-adriana_glow,Rojeces,1,true,2020-03-22
-adriana_glow,Ojeras,5,false,2024-06-23
-natalia_beauty,Acné,3,true,2023-11-11
-natalia_beauty,Rojeces,2,false,2021-03-12
-natalia_beauty,Manchas,3,false,2024-05-06
-carolina_skin,Deshidratación,2,true,2020-05-16
-carolina_skin,Rojeces,3,false,2021-10-22
-alejandra_glow,Poros Dilatados,4,true,2020-11-02
-monica_care,Manchas,5,true,2022-11-20
-monica_care,Envejecimiento,5,false,2022-02-17
-cristina_skin,Manchas,2,true,2022-11-11
-cristina_skin,Ojeras,5,false,2024-12-09
-cristina_skin,Poros Dilatados,2,false,2024-12-24
-jessica_beauty,Acné,3,true,2020-12-25
-jessica_beauty,Deshidratación,5,false,2023-05-23
-vanessa_glow,Manchas,4,true,2022-06-18
-patricia_skin,Envejecimiento,3,true,2024-10-06
-patricia_skin,Poros Dilatados,2,false,2021-04-27
-patricia_skin,Manchas,1,false,2020-11-20
-rosa_care,Deshidratación,3,true,2021-01-21
-rosa_care,Manchas,2,false,2020-06-09
-rosa_care,Rojeces,2,false,2023-07-04
-elena_beauty,Deshidratación,2,true,2020-02-23
-elena_beauty,Manchas,3,false,2020-08-12
-diana_glow,Rojeces,3,true,2020-01-22
-diana_glow,Poros Dilatados,5,false,2024-04-03
-laura_skin,Envejecimiento,5,true,2022-09-27
-laura_skin,Poros Dilatados,2,false,2020-04-05
-laura_skin,Deshidratación,3,false,2024-02-02
-marta_care,Acné,3,true,2022-10-13
-marta_care,Deshidratación,1,false,2022-05-08
-jennifer_beauty,Ojeras,5,true,2020-04-12
-jennifer_beauty,Rojeces,3,false,2020-10-26
-jennifer_beauty,Acné,2,false,2024-03-23
-claudia_glow,Envejecimiento,3,true,2022-04-08
-silvia_skin,Rojeces,5,true,2022-09-08
-beatriz_care,Poros Dilatados,2,true,2020-10-03
-beatriz_care,Deshidratación,4,false,2023-11-15
-ana_beauty,Envejecimiento,5,true,2020-04-21
-ana_beauty,Deshidratación,1,false,2021-10-30
-karla_glow,Envejecimiento,5,true,2020-05-03
-karla_glow,Ojeras,5,false,2020-12-15
-karla_glow,Poros Dilatados,3,false,2024-12-13
-ximena_skin,Manchas,5,true,2020-10-18
-priya_care,Deshidratación,3,true,2023-08-29
-priya_care,Envejecimiento,3,false,2024-09-04
-aisha_beauty,Rojeces,4,true,2022-10-12
-aisha_beauty,Acné,3,false,2020-03-27
-yuki_glow,Rojeces,5,true,2022-10-02
-yuki_glow,Acné,2,false,2022-11-30
-yuki_glow,Manchas,1,false,2020-10-05
-mei_skin,Manchas,1,true,2022-10-13
-mei_skin,Deshidratación,3,false,2020-04-25
-fatima_care,Acné,3,true,2022-11-05
-fatima_care,Deshidratación,4,false,2023-07-14
-amelia_beauty,Envejecimiento,3,true,2021-02-26
-amelia_beauty,Manchas,1,false,2021-05-05
-amelia_beauty,Acné,5,false,2020-04-02
-olivia_glow,Manchas,2,true,2021-07-19
-olivia_glow,Acné,1,false,2022-07-22
-olivia_glow,Deshidratación,2,false,2022-07-01
-emma_skin,Envejecimiento,4,true,2020-05-13
-emma_skin,Poros Dilatados,5,false,2020-11-23
-emma_skin,Acné,1,false,2022-11-28
-charlotte_care,Acné,3,true,2020-11-11
-mia_beauty,Ojeras,1,true,2024-11-10
-mia_beauty,Acné,3,false,2022-08-10
-harper_glow,Poros Dilatados,3,true,2020-06-11
-harper_glow,Acné,5,false,2023-04-19
-evelyn_skin,Acné,1,true,2023-03-15
-evelyn_skin,Rojeces,3,false,2021-12-20
-evelyn_skin,Poros Dilatados,4,false,2023-05-29
-abigail_care,Poros Dilatados,2,true,2021-09-26
-emily_beauty,Deshidratación,2,true,2024-01-14
-emily_beauty,Poros Dilatados,4,false,2023-10-11
-ella_glow,Poros Dilatados,3,true,2024-09-11
-scarlett_skin,Envejecimiento,5,true,2020-10-28
-scarlett_skin,Deshidratación,3,false,2023-06-01
-scarlett_skin,Ojeras,3,false,2022-08-08
-luna_care,Manchas,1,true,2024-07-11
-luna_care,Envejecimiento,3,false,2020-10-30
-nora_beauty,Ojeras,5,true,2024-12-14
-chloe_glow,Manchas,4,true,2023-06-28
-penelope_skin,Manchas,1,true,2021-04-16
-penelope_skin,Ojeras,3,false,2021-01-06
-leila_care,Manchas,3,true,2024-12-31
-leila_care,Rojeces,1,false,2023-02-01
-zoe_beauty,Ojeras,1,true,2024-04-30
-zoe_beauty,Acné,2,false,2024-11-25
-zoe_beauty,Deshidratación,1,false,2023-04-15
-lily_glow,Deshidratación,1,true,2022-07-03
-lily_glow,Acné,3,false,2020-01-18
-lily_glow,Rojeces,4,false,2021-01-16
-grace_skin,Deshidratación,1,true,2023-03-04
-grace_skin,Acné,3,false,2021-10-28
-grace_skin,Rojeces,3,false,2024-04-20
-victoria_beauty,Rojeces,4,true,2020-04-09
-hannah_glow,Poros Dilatados,1,true,2022-12-13
-alice_skin,Acné,5,true,2020-03-19
-alice_skin,Envejecimiento,4,false,2021-09-21
-alice_skin,Deshidratación,1,false,2024-12-08
-user_gtm_01,Rojeces,5,true,2022-07-28
-user_gtm_01,Deshidratación,3,false,2022-08-06
-user_gtm_01,Ojeras,4,false,2020-12-27
-user_gtm_02,Acné,5,true,2020-05-08
-user_gtm_02,Deshidratación,3,false,2020-11-24
-user_gtm_02,Rojeces,4,false,2021-02-11
-user_gtm_03,Manchas,5,true,2021-09-20
-user_gtm_03,Acné,2,false,2021-03-16
-user_gtm_04,Manchas,4,true,2023-03-20
-user_gtm_05,Manchas,3,true,2024-12-31
-user_mex_01,Poros Dilatados,5,true,2020-11-12
-user_mex_01,Acné,1,false,2021-11-26
-user_mex_01,Ojeras,3,false,2024-05-21
-user_mex_02,Envejecimiento,4,true,2022-08-15
-user_mex_02,Acné,1,false,2023-05-30
-user_mex_03,Deshidratación,4,true,2021-09-06
-user_mex_03,Manchas,5,false,2021-12-10
-user_mex_03,Rojeces,2,false,2020-04-15
-user_mex_04,Acné,1,true,2021-07-27
-user_mex_04,Rojeces,3,false,2020-05-08
-user_mex_05,Deshidratación,1,true,2023-07-12
-user_mex_05,Poros Dilatados,2,false,2022-09-03
-user_mex_05,Acné,2,false,2023-04-10
-user_col_01,Acné,4,true,2022-10-02
-user_col_02,Poros Dilatados,3,true,2024-10-18
-user_col_02,Rojeces,2,false,2023-11-21
-user_col_03,Ojeras,4,true,2020-03-08
-user_col_04,Envejecimiento,4,true,2020-07-13
-user_col_05,Ojeras,2,true,2024-08-20
-user_col_05,Deshidratación,2,false,2024-11-25
-user_col_05,Rojeces,1,false,2021-10-23
-user_per_01,Rojeces,2,true,2020-07-19
-user_per_01,Deshidratación,5,false,2021-01-01
-user_per_01,Acné,3,false,2020-01-18
-user_per_02,Envejecimiento,2,true,2021-10-15
-user_per_02,Acné,5,false,2021-06-01
-user_per_02,Ojeras,3,false,2021-01-21
-user_per_03,Manchas,2,true,2021-05-20
-user_per_03,Acné,1,false,2022-02-16
-user_per_03,Rojeces,2,false,2020-01-10
-user_per_04,Rojeces,5,true,2022-04-17
-user_per_05,Deshidratación,3,true,2023-11-06
-user_per_05,Envejecimiento,2,false,2020-06-04
-user_per_05,Rojeces,1,false,2023-05-21
-user_arg_01,Acné,5,true,2024-02-02
-user_arg_02,Manchas,3,true,2022-06-14
-user_arg_02,Deshidratación,1,false,2023-08-06
-user_arg_03,Rojeces,5,true,2024-01-14
-user_arg_03,Deshidratación,4,false,2020-11-18
-user_arg_04,Deshidratación,5,true,2021-09-27
-user_arg_05,Envejecimiento,2,true,2024-07-02
-user_chi_01,Manchas,3,true,2020-03-13
-user_chi_02,Deshidratación,1,true,2024-01-05
-user_chi_03,Manchas,4,true,2023-10-21
-user_chi_03,Acné,3,false,2023-11-15
-user_chi_03,Envejecimiento,4,false,2022-04-23
-user_chi_04,Acné,4,true,2020-03-21
-user_chi_05,Rojeces,4,true,2024-10-29
-user_usa_01,Rojeces,5,true,2021-09-19
-user_usa_01,Envejecimiento,2,false,2022-02-10
-user_usa_01,Manchas,1,false,2024-02-26
-user_usa_02,Ojeras,3,true,2024-09-03
-user_usa_03,Rojeces,1,true,2021-10-27
-user_usa_04,Rojeces,3,true,2024-10-05
-user_usa_04,Ojeras,2,false,2020-11-26
-user_usa_05,Acné,4,true,2021-09-14
-user_usa_05,Deshidratación,3,false,2023-03-27
-admin_beauty,Ojeras,1,true,2023-02-17
-admin_hub,Ojeras,4,true,2021-12-18
+maria_glow,Poros Dilatados,3,true,2020-12-10
+maria_glow,Rojeces,3,false,2023-09-11
+sofia_beauty,Acné,4,true,2023-06-10
+sofia_beauty,Deshidratación,3,false,2020-11-08
+valeria_skin,Deshidratación,5,true,2023-10-21
+valeria_skin,Acné,4,false,2020-05-17
+isabella_care,Envejecimiento,4,true,2022-11-28
+isabella_care,Deshidratación,2,false,2022-11-07
+isabella_care,Manchas,2,false,2024-04-26
+camila_glow,Ojeras,3,true,2024-02-19
+camila_glow,Poros Dilatados,1,false,2020-06-18
+daniela_face,Ojeras,1,true,2021-10-25
+andrea_beauty,Envejecimiento,1,true,2022-10-10
+fernanda_skin,Ojeras,2,true,2020-12-16
+fernanda_skin,Rojeces,1,false,2021-09-20
+fernanda_skin,Acné,2,false,2023-08-02
+lucia_glow,Ojeras,1,true,2022-01-10
+paula_care,Envejecimiento,4,true,2020-05-25
+paula_care,Deshidratación,4,false,2024-07-21
+gabriela_skin,Acné,1,true,2024-12-07
+gabriela_skin,Deshidratación,2,false,2020-11-22
+adriana_glow,Poros Dilatados,4,true,2022-05-01
+natalia_beauty,Acné,3,true,2021-08-29
+natalia_beauty,Poros Dilatados,2,false,2023-03-20
+natalia_beauty,Deshidratación,1,false,2024-09-22
+carolina_skin,Manchas,5,true,2021-06-11
+carolina_skin,Poros Dilatados,2,false,2021-06-13
+alejandra_glow,Ojeras,5,true,2021-10-20
+alejandra_glow,Manchas,4,false,2022-12-08
+alejandra_glow,Envejecimiento,1,false,2022-04-06
+monica_care,Manchas,3,true,2022-10-29
+cristina_skin,Deshidratación,4,true,2021-04-04
+cristina_skin,Envejecimiento,3,false,2024-11-26
+jessica_beauty,Ojeras,2,true,2023-10-24
+jessica_beauty,Acné,5,false,2020-02-18
+vanessa_glow,Ojeras,4,true,2021-04-13
+patricia_skin,Acné,1,true,2023-04-09
+patricia_skin,Manchas,5,false,2021-12-13
+rosa_care,Rojeces,3,true,2020-02-20
+rosa_care,Manchas,2,false,2021-06-15
+rosa_care,Envejecimiento,4,false,2024-03-09
+elena_beauty,Envejecimiento,4,true,2023-04-01
+diana_glow,Ojeras,1,true,2022-01-23
+diana_glow,Rojeces,1,false,2021-04-12
+diana_glow,Manchas,4,false,2020-10-23
+laura_skin,Deshidratación,1,true,2020-07-12
+laura_skin,Rojeces,4,false,2020-08-27
+marta_care,Acné,3,true,2023-04-17
+jennifer_beauty,Envejecimiento,2,true,2024-01-15
+jennifer_beauty,Manchas,1,false,2022-06-12
+jennifer_beauty,Acné,3,false,2024-02-26
+claudia_glow,Ojeras,3,true,2020-07-06
+claudia_glow,Poros Dilatados,2,false,2024-07-13
+silvia_skin,Manchas,4,true,2020-12-28
+silvia_skin,Poros Dilatados,5,false,2020-12-31
+beatriz_care,Ojeras,5,true,2024-09-29
+beatriz_care,Rojeces,5,false,2022-06-25
+ana_beauty,Manchas,4,true,2020-11-14
+ana_beauty,Rojeces,1,false,2020-04-08
+ana_beauty,Ojeras,3,false,2020-02-26
+karla_glow,Acné,2,true,2022-03-28
+ximena_skin,Manchas,5,true,2023-05-30
+ximena_skin,Acné,3,false,2022-01-02
+priya_care,Ojeras,1,true,2021-07-02
+priya_care,Deshidratación,3,false,2024-09-02
+priya_care,Envejecimiento,5,false,2023-03-15
+aisha_beauty,Envejecimiento,3,true,2022-07-26
+yuki_glow,Ojeras,2,true,2020-09-06
+mei_skin,Envejecimiento,4,true,2023-06-17
+mei_skin,Poros Dilatados,5,false,2023-02-04
+mei_skin,Rojeces,3,false,2021-02-23
+fatima_care,Acné,4,true,2023-03-27
+fatima_care,Rojeces,4,false,2020-08-20
+fatima_care,Envejecimiento,1,false,2020-06-02
+amelia_beauty,Envejecimiento,2,true,2020-09-27
+olivia_glow,Deshidratación,2,true,2021-02-16
+olivia_glow,Acné,3,false,2023-07-14
+olivia_glow,Ojeras,4,false,2023-04-12
+emma_skin,Deshidratación,3,true,2020-03-01
+emma_skin,Manchas,1,false,2023-02-03
+emma_skin,Poros Dilatados,2,false,2022-05-20
+charlotte_care,Poros Dilatados,3,true,2020-07-31
+mia_beauty,Envejecimiento,3,true,2022-07-02
+mia_beauty,Manchas,4,false,2021-09-16
+harper_glow,Rojeces,1,true,2024-01-03
+harper_glow,Envejecimiento,3,false,2020-04-25
+evelyn_skin,Ojeras,4,true,2020-08-08
+evelyn_skin,Envejecimiento,4,false,2020-09-10
+abigail_care,Poros Dilatados,2,true,2024-06-01
+emily_beauty,Acné,4,true,2021-07-18
+ella_glow,Manchas,4,true,2020-05-09
+ella_glow,Acné,1,false,2020-03-27
+ella_glow,Poros Dilatados,5,false,2023-02-27
+scarlett_skin,Acné,4,true,2022-02-04
+luna_care,Manchas,2,true,2021-11-05
+luna_care,Deshidratación,1,false,2020-09-02
+luna_care,Poros Dilatados,2,false,2024-05-06
+nora_beauty,Ojeras,4,true,2024-05-29
+nora_beauty,Manchas,5,false,2023-10-04
+nora_beauty,Envejecimiento,5,false,2024-01-11
+chloe_glow,Poros Dilatados,4,true,2022-09-23
+chloe_glow,Manchas,2,false,2022-05-08
+penelope_skin,Envejecimiento,5,true,2020-11-22
+leila_care,Acné,4,true,2022-05-30
+leila_care,Rojeces,3,false,2023-07-05
+leila_care,Manchas,5,false,2020-08-08
+zoe_beauty,Manchas,3,true,2022-03-11
+zoe_beauty,Poros Dilatados,3,false,2021-06-14
+zoe_beauty,Deshidratación,5,false,2023-08-25
+lily_glow,Deshidratación,1,true,2022-02-07
+lily_glow,Ojeras,4,false,2020-10-04
+lily_glow,Manchas,3,false,2022-09-16
+grace_skin,Deshidratación,3,true,2022-09-16
+grace_skin,Envejecimiento,4,false,2021-04-07
+grace_skin,Ojeras,2,false,2021-12-08
+victoria_beauty,Rojeces,5,true,2023-09-22
+victoria_beauty,Poros Dilatados,3,false,2022-10-27
+victoria_beauty,Acné,5,false,2020-07-16
+hannah_glow,Ojeras,5,true,2024-07-16
+hannah_glow,Rojeces,5,false,2024-03-11
+alice_skin,Ojeras,4,true,2023-04-21
+alice_skin,Poros Dilatados,5,false,2024-07-21
+user_gtm_01,Envejecimiento,5,true,2020-01-12
+user_gtm_01,Manchas,4,false,2021-06-22
+user_gtm_02,Manchas,1,true,2020-10-01
+user_gtm_02,Ojeras,5,false,2024-11-20
+user_gtm_03,Rojeces,5,true,2023-07-22
+user_gtm_03,Deshidratación,3,false,2023-11-18
+user_gtm_03,Manchas,5,false,2022-10-09
+user_gtm_04,Rojeces,3,true,2022-09-17
+user_gtm_05,Ojeras,2,true,2022-03-11
+user_mex_01,Deshidratación,2,true,2021-12-11
+user_mex_02,Ojeras,4,true,2022-09-06
+user_mex_02,Manchas,1,false,2020-06-02
+user_mex_02,Envejecimiento,2,false,2023-10-14
+user_mex_03,Deshidratación,1,true,2021-10-31
+user_mex_03,Acné,2,false,2023-10-16
+user_mex_03,Envejecimiento,4,false,2020-06-10
+user_mex_04,Acné,4,true,2024-07-09
+user_mex_04,Poros Dilatados,3,false,2020-11-13
+user_mex_04,Deshidratación,3,false,2023-08-10
+user_mex_05,Ojeras,2,true,2020-11-02
+user_mex_05,Manchas,2,false,2024-05-24
+user_mex_05,Rojeces,2,false,2022-07-08
+user_col_01,Envejecimiento,1,true,2021-09-03
+user_col_02,Deshidratación,1,true,2024-03-03
+user_col_02,Acné,5,false,2022-08-25
+user_col_02,Ojeras,5,false,2024-04-20
+user_col_03,Deshidratación,1,true,2023-03-12
+user_col_04,Manchas,5,true,2020-10-05
+user_col_05,Rojeces,2,true,2023-05-20
+user_col_05,Envejecimiento,2,false,2020-08-29
+user_per_01,Envejecimiento,3,true,2023-09-23
+user_per_01,Rojeces,5,false,2021-05-17
+user_per_02,Ojeras,2,true,2020-08-30
+user_per_02,Poros Dilatados,3,false,2023-04-12
+user_per_03,Rojeces,5,true,2021-01-13
+user_per_03,Envejecimiento,5,false,2021-10-30
+user_per_03,Manchas,4,false,2024-11-10
+user_per_04,Envejecimiento,1,true,2020-07-18
+user_per_05,Acné,4,true,2020-08-18
+user_per_05,Rojeces,4,false,2020-08-24
+user_per_05,Poros Dilatados,5,false,2022-09-10
+user_arg_01,Deshidratación,5,true,2022-07-01
+user_arg_02,Ojeras,5,true,2024-08-09
+user_arg_02,Poros Dilatados,2,false,2022-01-01
+user_arg_03,Acné,1,true,2023-10-08
+user_arg_03,Rojeces,3,false,2024-10-17
+user_arg_04,Ojeras,2,true,2021-05-17
+user_arg_04,Rojeces,1,false,2024-12-09
+user_arg_05,Ojeras,3,true,2020-07-29
+user_chi_01,Acné,1,true,2020-07-05
+user_chi_01,Rojeces,3,false,2021-12-07
+user_chi_02,Poros Dilatados,5,true,2020-01-09
+user_chi_03,Ojeras,4,true,2024-06-10
+user_chi_03,Poros Dilatados,4,false,2021-07-15
+user_chi_04,Poros Dilatados,2,true,2023-04-30
+user_chi_05,Rojeces,5,true,2022-11-24
+user_chi_05,Manchas,5,false,2020-01-12
+user_chi_05,Acné,4,false,2020-08-21
+user_usa_01,Deshidratación,5,true,2021-11-27
+user_usa_02,Deshidratación,3,true,2020-09-05
+user_usa_02,Manchas,3,false,2024-04-02
+user_usa_02,Ojeras,2,false,2024-09-22
+user_usa_03,Manchas,2,true,2024-07-11
+user_usa_03,Deshidratación,2,false,2023-03-23
+user_usa_04,Envejecimiento,4,true,2020-11-05
+user_usa_05,Deshidratación,4,true,2020-02-24
+admin_beauty,Deshidratación,1,true,2024-01-15
+admin_beauty,Manchas,5,false,2022-12-29
+admin_hub,Envejecimiento,4,true,2020-02-18

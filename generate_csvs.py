@@ -4,7 +4,6 @@ CC3089 Base de Datos 2, Proyecto No. 2
 
 Single source: dataIngestion/product_info.csv
 """
-
 import ast, csv, re, random
 from datetime import date, timedelta
 from pathlib import Path
@@ -701,8 +700,26 @@ before = len(unique_products)
 unique_products = [p for p in unique_products if p["brand"] in selected_brand_set]
 print(f"{len(unique_products)} productos después del filtro de marcas ({before - len(unique_products)} eliminados)")
 
-# Paso 5 — Usuarios
-print("Paso 5: Generando usuarios ...")
+# Paso 5 — Filtrar categorías e ingredientes huérfanos para garantizar grafo conexo
+print("Paso 5: Filtrando nodos huérfanos ...")
+used_categories = set()
+used_ingredients = set()
+for p in unique_products:
+    used_categories.add(p["category"])
+    valid_ingrs = [i for i in p["ingredients"] if i in top_ingredient_set][:8]
+    used_ingredients.update(valid_ingrs)
+
+before_cats = len(CANONICAL_CATEGORIES)
+CANONICAL_CATEGORIES = [c for c in CANONICAL_CATEGORIES if c["name"] in used_categories]
+print(f"Categorías: {before_cats - len(CANONICAL_CATEGORIES)} huérfanas eliminadas, quedan {len(CANONICAL_CATEGORIES)}")
+
+before_ingrs = len(top_ingredients)
+top_ingredients = [i for i in top_ingredients if i in used_ingredients]
+top_ingredient_set = set(top_ingredients)
+print(f"Ingredientes: {before_ingrs - len(top_ingredients)} huérfanos eliminados, quedan {len(top_ingredients)}")
+
+# Paso 6 — Usuarios
+print("Paso 6: Generando usuarios ...")
 # Admins always get isPremium; the first 20 regular users also get it.
 regular_users = [u for u in USERNAMES if not u.startswith("admin_")]
 premium_set = set(regular_users[:20]) | {u for u in USERNAMES if u.startswith("admin_")}
@@ -711,7 +728,7 @@ users = [
     {
         "username":    uname,
         "email":       f"{uname}@beautymail.com",
-        "password":    f"pass_{uname}_2024",
+        "password":    f"pass_{uname}_2026",
         "age":         random.randint(18, 55),
         "country":     random.choice(COUNTRIES),
         "preferences": random.choice(PREFS_OPTIONS),
@@ -722,8 +739,8 @@ users = [
 ]
 print(f"{len(users)} usuarios ({len(premium_set)} premium)")
 
-# Paso 6 — Rutinas (1–5 por usuario)
-print("Paso 6: Generando rutinas ...")
+# Paso 7 — Rutinas (1–5 por usuario)
+print("Paso 7: Generando rutinas ...")
 routines = []
 routine_id = 1
 for user in users:
@@ -741,7 +758,7 @@ for user in users:
 print(f"{len(routines)} rutinas")
 
 # Seccion 4: Escribir CSVs de nodos
-print("\nPaso 7: Escribiendo CSVs de nodos ...")
+print("\nPaso 8: Escribiendo CSVs de nodos ...")
 
 with open(OUT / "products.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
@@ -821,7 +838,7 @@ with open(OUT / "routines.csv", "w", newline="", encoding="utf-8") as f:
 print(f"routines.csv: {len(routines)}")
 
 # Seccion 5: relaciones
-print("\nPaso 8: Escribiendo CSVs de relaciones ...")
+print("\nPaso 9: Escribiendo CSVs de relaciones ...")
 valid_cat_names = {c["name"] for c in CANONICAL_CATEGORIES}
 valid_skin_names = {s["name"] for s in SKIN_TYPES}
 valid_concern_names = {s["name"] for s in SKIN_CONCERNS}
